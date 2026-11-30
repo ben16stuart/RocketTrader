@@ -2341,3 +2341,30 @@ All: 25% trailing stop placed after fill. No targets; exits on stop, thesis brea
 ## 2026-11-28 — weekly_review (W48): no trades
 - Rank decay (11/27 data): CAKE 38 and INTA 77 > 25 → Mon 11/30 REPLACE CAKE → ELF (#14, 3 sh) and INTA → VIA (#10, 7 sh). VIX closed 23.81 → full size; re-read live at the open. See research_log W49.
 - ✅ CLOSED: ELF 8-K 5.02 (11/16) = CAO named principal accounting officer, CFO stays (benign). NIQ = Irish plc → hard VETO. The "ELF −21% guide disappoints" search hit is the Nov 2025 print.
+
+## 2026-11-30 — CAKE SELL
+- 3 sh @ ~$110.6 (entry $117.25, ≈ -5.7%). Rank decay 38 > 25 (W48 review). Stop cancelled first. Proceeds fund ELF.
+
+## 2026-11-30 — INTA SELL
+- 3 sh @ ~$45.4 (entry $43.65, ≈ +4.1%). Rank decay 77 > 25 (W48 review). Stop cancelled first. Proceeds fund VIA.
+
+## 2026-11-30 — VIA BUY
+- Shares: 7 @ $48.44 (Fri close $48.14, +0.6%, no gap)
+- Rank at pick: 10 | Sector: Tech
+- Catalyst / story: Q3 beat 11/09, Q4 platform-rev guide +26–28%; DE; no S-1/S-3/424B since 10-Q.
+- Stop: 25% trailing (~$36.3). No targets; exits on stop, thesis break, or weekly rank > 25
+- Thesis: Rank 10 momentum with a clean filing record. Break: guide cut, dilution, secondary.
+- VIX 23.60 live (<25, full size). Sized via `size` (7 sh, 11.4%); funded by CAKE/INTA proceeds, no IWM sale needed.
+
+## 2026-11-30 — ELF BUY
+- Shares: 3 @ $111.06 (Fri close $112.98, -1.7%, no gap)
+- Rank at pick: 14 | Sector: Consumer Defensive
+- Catalyst / story: FQ2 FY27 beat and raised FY outlook (11/04); DE; no S-1/S-3/424B. Earnings 2027-02-03.
+- Stop: 25% trailing (~$83.3). No targets; exits on stop, thesis break, or weekly rank > 25
+- Thesis: Rank 14 momentum (+106% over 6 months) with a fresh raise. Break: guide cut, dilution, tariff margin reset.
+
+## 2026-11-30 — IWM SELL (CORE REBALANCE)
+- 0.33 sh @ ~$274 (~$90), entry $265.70 (+3.2%). Satellites 93% of slice, target_core ≤ 0, IWM over by 3.1% of slice (> 3% band). No stop on IWM. Floor met. A duplicate sell was rejected (422, no position) — no double order.
+
+## 2026-11-30 — market_close
+- Held all 8 satellites (AMPL, APPN, CBRL, CDNA, ELF, IOVA, TXG, VIA), 93% of slice (floor met), all 25% stops live. Own book +0.04% vs IWM +0.09%. Bull positions not touched.

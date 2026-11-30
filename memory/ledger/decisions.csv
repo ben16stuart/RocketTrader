@@ -67,3 +67,12 @@ date,time,sym,decision,rank,reason
 2026-11-23,04:21,UTZ,VETO,7,pending going-private deal pins the price
 2026-11-23,07:46,PAYS,EXIT,29,rank decay 29 > 25 at W47 review
 2026-11-23,07:46,INTA,BUY,10,"Q1 FY27 beat, DE, no dilution/S-3; replaces PAYS; half size (VIX 26.8)"
+2026-11-30,04:22,RCEL,VETO,1,HC sector cap: CDNA/TXG/IOVA hold 3 HC satellites
+2026-11-30,04:22,ATRC,VETO,3,HC sector cap: CDNA/TXG/IOVA hold 3 HC satellites
+2026-11-30,04:22,ECO,VETO,4,gate FAIL: non-US HQ (Greece)
+2026-11-30,04:22,XNCR,VETO,7,HC sector cap: CDNA/TXG/IOVA hold 3 HC satellites
+2026-11-30,04:22,SLN,VETO,8,gate FAIL: non-US HQ (United Kingdom)
+2026-11-30,07:46,CAKE,EXIT,38,rank decay 38 > 25 at W48 review
+2026-11-30,07:46,INTA,EXIT,77,rank decay 77 > 25 at W48 review
+2026-11-30,07:46,VIA,BUY,10,"Q3 beat, Q4 guide +26-28%, DE, no dilution filings"
+2026-11-30,07:46,ELF,BUY,14,"FQ2 beat+raise FY outlook, DE, no dilution filings"

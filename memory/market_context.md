@@ -20,4 +20,6 @@ These are **Fri 2026-11-27 settled closes** (`market_data.py macro`). The prior 
 **Week's shape:** a relief rally after the W47 capitulation. Monday was the big leg (IWM +3.56%, VIX 35.89 → 26.62). Small caps then beat large caps on Tue, Wed and Fri as growth/AI kept wobbling (NQ −2.4% live Wed premarket). VIX was in the 25–30 band all week until Friday.
 Rocket's book matched IWM (+6.60%). There is no bearish-cash thesis.
 
+**Mon 11/30 premarket (live, NOT closes):** VIX 23.44 (close 23.81 on 11/27), under 25, so full size. RTY +0.43%, ES +0.52%, NQ +1.05% vs the 11/27 closes. Brent 88.77 (roll-corrected +0.82%; its 11/27 close is **88.05** on the new BZH27 contract, which explains the 95.44 above). Gold 3,690.90. No major US data today. One search returned a calendar that mixed 2025 and 2026 dates, so the W49 dates are unconfirmed: ISM Manufacturing is likely Tue 12/01, ISM Services Thu 12/03, the jobs report Fri 12/04.
+
 **Week 49 calendar:** CBRL earnings Tue 12/02 (held). Macro: November jobs report Fri 12/04 (confirm at premarket). Check ISM and JOLTS at premarket. 10-yr at 4.94% is the rate risk to watch for small caps.
