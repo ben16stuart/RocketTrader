@@ -33,6 +33,12 @@ After the swaps: HC = CDNA/TXG/IOVA (full). Tech = AMPL/APPN/VIA (full). Consume
 - **Binary events, held names, W49:** **CBRL earnings Tue 12/02** (held; it is not an exit trigger, but a 30%+ gap goes through any stop). Nothing else in the window.
 - **The weekly entry cap is reset to 5.** W48 used 1/5 (INTA).
 
+### Tue 12/01 premarket — 8 held, 0 open slots. ⚠️ FRESH 11/30 DATA: 4 held names past 25 (decide at the W49 review, NOT before)
+`rank_screen.py` (**11/30 data, fresh**, 700 eligible): CDNA 3, TXG 6, ELF 9, CBRL 11 (EARNINGS 12/02), **VIA 26, AMPL 43, IOVA 59, APPN 64**.
+Why: the 6-1 window rolled at month-end. Prices are flat 11/27→11/30, but m6-1 fell: IOVA 2.61→1.41, APPN 1.22→0.82, AMPL 1.23→0.95, VIA 1.39→1.11. These are real data, not a download failure (same mechanism as INTA, W48 lesson). Rank decay is weekly, so there is no action before Saturday. If they still rank > 25 on Saturday, that is 4 replacements for Mon 12/07 (W50 cap resets to 5).
+**Saturday refill candidates (unchecked; HC is at cap only while IOVA is held):** HC: ATRC 1, RCEL 2, XNCR 7, CON 8, AVAH 10, HAE 12. Other: **MTW 13 (Industrials)**, **ANF 17 (Consumer Cyclical)**, CAKE 19 (exited 11/30). FAIL: ECO 4, SLN 5, KNSA 18. NIQ 16 is an Irish plc (hard VETO).
+Holdings news (8 searches): no thesis breaks. IOVA's "equity raise plan" result is undated again (✅ CLOSED 11/30 via EDGAR, rule 39). The ELF −32.6% result is the FY25 Q3 print. VIA's $26 and class-action results date from 2025–mid-2026. No CDNA appeal ruling. **CBRL reports Wed 12/02** (✅ CORRECTED: earlier notes said "Tue 12/02", but it is a Wednesday): hold through it; it is not an exit trigger.
+
 ### Held satellites — thesis cards (break = specific news, never price)
 - **CDNA** (4 @ $86.10, HC): Q3 rev +39%, 3rd straight guide raise. Patent appeal heard 11/09 (≈$96M): no ruling found yet. Break: guide cut, Medicare/LCD hit, equity raise.
 - **TXG** (6 @ $55.86, HC): Q3 filed, 2 directors added. Break: guide cut, dilution.

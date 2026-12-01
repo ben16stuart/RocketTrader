@@ -1,6 +1,6 @@
 # Portfolio State
 
-**Last Updated**: 2026-11-30 20:58 UTC
+**Last Updated**: 2026-12-01 20:58 UTC
 **Account**: Alpaca Paper Trading — SHARED with Bull (merged 2026-07-20)
 
 ---
@@ -9,26 +9,26 @@
 
 | Metric | Value |
 |--------|-------|
-| Shared Account Value (Bull + Rocket) | $9,727.93 |
-| Rocket's Allocated Slice (30%) | $2,918.38 |
-| Cash Available (shared, pooled) | $544.75 |
-| Total Invested (both agents) | $9,183.18 |
+| Shared Account Value (Bull + Rocket) | $9,709.65 |
+| Rocket's Allocated Slice (30%) | $2,912.89 |
+| Cash Available (shared, pooled) | $544.72 |
+| Total Invested (both agents) | $9,164.93 |
 | Unrealized P&L (shared) | $+0.00 |
-| **Rocket own book TODAY** | **+$1 (+0.04%)** vs IWM +0.09% · daily loss cap $146: OK |
-| **Rocket own book since 7/20** | **+1.20%** vs IWM -6.25% → **+7.45 pts** |
-| **Rocket own book since 10/6 (new rules)** | **+4.36%** vs IWM -2.59% → **+6.95 pts** |
-| **Rocket own book this week** | **+0.04%** vs IWM +0.09% → **-0.06 pts** |
-| Rocket return since rebase (SHARED account, not own book) | -3.74% |
-| IWM return since rebase | -5.98% |
-| Shared account vs IWM (not Rocket's own — use the bold rows) | +2.24% |
+| **Rocket own book TODAY** | **+$48 (+1.66%)** vs IWM +0.58% · daily loss cap $146: OK |
+| **Rocket own book since 7/20** | **+2.80%** vs IWM -5.86% → **+8.66 pts** |
+| **Rocket own book since 10/6 (new rules)** | **+6.01%** vs IWM -2.19% → **+8.20 pts** |
+| **Rocket own book this week** | **+1.62%** vs IWM +0.51% → **+1.11 pts** |
+| Rocket return since rebase (SHARED account, not own book) | -3.92% |
+| IWM return since rebase | -5.61% |
+| Shared account vs IWM (not Rocket's own — use the bold rows) | +1.69% |
 
 ### Deployment — Satellite Floor
 
 | Sleeve | % of slice | Rule |
 |--------|-----------|------|
-| **Satellites (stock picks)** | 92.9% | must be >= 50.0% |
+| **Satellites (stock picks)** | 94.7% | must be >= 50.0% |
 | Core (IWM) | 0.0% | absorbs the leftover (no cap since 2026-10-06) |
-| Cash | 7.1% | buffer only (<= 10%) |
+| Cash | 5.3% | buffer only (<= 10%) |
 
 ✅ **Satellite floor met.**
 
@@ -47,22 +47,22 @@ Ownership is reconciled below — do not re-derive it from the trade log.
 
 | Symbol | Shares | Entry Price | Price (LIVE, session open) | Prior Settled Close | Unrealized P&L | P&L % |
 |--------|--------|-------------|---------------|---------------------|----------------|-------|
-| AMPL | 20 ($350) | $17.15 | $17.52 | $17.64 | $+7.40 | +2.2% |
-| APPN | 6 ($329) | $51.73 | $54.89 | $56.13 | $+18.96 | +6.1% |
-| CBRL | 5 ($379) | $67.16 | $75.84 | $76.59 | $+43.40 | +12.9% |
-| CDNA | 4 ($316) | $86.10 | $78.92 | $77.16 | $-28.72 | -8.3% |
-| CVX | 4 ($852) | $210.70 | $212.92 | $212.45 | $+8.88 | +1.1% |
-| ELF | 3 ($348) | $111.06 | $115.87 | $112.98 | $+14.43 | +4.3% |
-| ILMN | 4 ($852) | $195.98 | $213.03 | $205.74 | $+68.18 | +8.7% |
-| IOVA | 44 ($316) | $7.70 | $7.17 | $7.12 | $-22.97 | -6.8% |
-| JNJ | 3 ($814) | $277.80 | $271.50 | $275.51 | $-18.90 | -2.3% |
-| KO | 8 ($770) | $95.22 | $96.28 | $97.40 | $+8.47 | +1.1% |
-| MRK | 5 ($710) | $148.46 | $141.94 | $141.32 | $-32.59 | -4.4% |
-| PANW | 2 ($808) | $318.08 | $403.83 | $366.76 | $+171.50 | +27.0% |
-| TGT | 5 ($856) | $152.86 | $171.24 | $171.97 | $+91.90 | +12.0% |
-| TXG | 6 ($350) | $55.86 | $58.26 | $56.53 | $+14.40 | +4.3% |
-| VIA | 7 ($325) | $48.44 | $46.38 | $48.14 | $-14.42 | -4.3% |
-| XOM | 5 ($809) | $164.24 | $161.77 | $160.18 | $-12.35 | -1.5% |
+| AMPL | 20 ($388) | $17.15 | $19.38 | $17.50 | $+44.60 | +13.0% |
+| APPN | 6 ($332) | $51.73 | $55.25 | $54.93 | $+21.12 | +6.8% |
+| CBRL | 5 ($383) | $67.16 | $76.61 | $75.73 | $+47.27 | +14.1% |
+| CDNA | 4 ($317) | $86.10 | $79.13 | $78.83 | $-27.88 | -8.1% |
+| CVX | 4 ($854) | $210.70 | $213.52 | $211.99 | $+11.28 | +1.3% |
+| ELF | 3 ($360) | $111.06 | $119.88 | $115.72 | $+26.46 | +7.9% |
+| ILMN | 4 ($832) | $195.98 | $208.08 | $212.99 | $+48.40 | +6.2% |
+| IOVA | 44 ($312) | $7.70 | $7.08 | $7.19 | $-26.93 | -8.0% |
+| JNJ | 3 ($798) | $277.80 | $266.00 | $270.96 | $-35.40 | -4.2% |
+| KO | 8 ($752) | $95.22 | $94.00 | $95.94 | $-9.73 | -1.3% |
+| MRK | 5 ($706) | $148.46 | $141.20 | $142.16 | $-36.29 | -4.9% |
+| PANW | 2 ($795) | $318.08 | $397.72 | $403.96 | $+159.28 | +25.0% |
+| TGT | 5 ($857) | $152.86 | $171.44 | $170.99 | $+92.90 | +12.2% |
+| TXG | 6 ($340) | $55.86 | $56.67 | $58.21 | $+4.86 | +1.5% |
+| VIA | 7 ($328) | $48.44 | $46.88 | $46.26 | $-10.88 | -3.2% |
+| XOM | 5 ($812) | $164.24 | $162.33 | $161.50 | $-9.55 | -1.2% |
 
 ---
 
@@ -71,8 +71,8 @@ Ownership is reconciled below — do not re-derive it from the trade log.
 ✅ **Balanced.** Every live position is attributed.
 
 - **Rocket's core** (0): none  — benchmark sleeve; no stop, exempt from position limits
-- **Rocket's satellites** (8): AMPL ($350), APPN ($329), CBRL ($379), CDNA ($316), ELF ($348), IOVA ($316), TXG ($350), VIA ($325)
-- **Bull's positions** (8): CVX ($852), ILMN ($852), JNJ ($814), KO ($770), MRK ($710), PANW ($808), TGT ($856), XOM ($809)
+- **Rocket's satellites** (8): AMPL ($388), APPN ($332), CBRL ($383), CDNA ($317), ELF ($360), IOVA ($312), TXG ($340), VIA ($328)
+- **Bull's positions** (8): CVX ($854), ILMN ($832), JNJ ($798), KO ($752), MRK ($706), PANW ($795), TGT ($857), XOM ($812)
 
 
 ---

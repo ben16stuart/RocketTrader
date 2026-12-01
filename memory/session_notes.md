@@ -3,6 +3,15 @@
 Running log of recent sessions. Keep the last 3–5 entries here.
 Archive entries older than 7 days to `memory/archive/session_notes_YYYY-MM.md` during weekly_review.
 
+## 2026-12-01 — PREMARKET (Tuesday, Week 49 day 2) — 8 held, 0 open slots; fresh 11/30 data puts VIA 26 / AMPL 43 / IOVA 59 / APPN 64 past the exit line (Saturday)
+
+- Book: 8 satellites (AMPL, APPN, CBRL, CDNA, ELF, IOVA, TXG, VIA), ~93% of the $2,910 slice. No IWM. **Floor met.** Weekly entries 2/5 (VIA, ELF). Own book this week −0.10% vs IWM −0.09% (snapshot, premarket prints, so not recorded as a result). Since 10/6 +6.98 pts.
+- Holdings check (8 searches): no thesis breaks, only stale items (IOVA undated "equity raise", already ✅ CLOSED 11/30; ELF FY25 Q3; VIA 2025 drawdown). No CDNA ruling. CBRL earnings **Wed 12/02** (held, not an exit trigger; ✅ CORRECTED: earlier notes said "Tue 12/02", but 12/02/2026 is a Wednesday).
+- `rank_screen.py` (**fresh 11/30 data**, 700 eligible): CDNA 3, TXG 6, ELF 9, CBRL 11, **VIA 26, AMPL 43, IOVA 59, APPN 64**. The cause is the month-end roll of the 6-1 window (m6-1 fell on flat prices), not a data failure. Rank decay is weekly, so there is no action today. W49 review: up to 4 swaps. Saved `ledger/ranks/2026-11-30.csv`. 0 slots, so no picks and no VETOs owed (precedent 11/25–11/27).
+- Macro (`macro`): **VIX 20.62 live** (21.96 close 11/30), under 25, so full size. RTY +0.56%, ES +0.67%, NQ +0.97% live. IWM 273.60 (−0.07% 11/30), SPY 732.92 (+0.63%). 10-yr 4.92%. The data-calendar search was skipped: the 0-slot day has no entries to protect. No trades. No ntfy.
+
+---
+
 ## 2026-11-30 — PREMARKET (Monday, Week 49 day 1) — 8 held, 2 slots opening (CAKE, INTA rank decay) → VIA #10 + ELF #14 confirmed, full size
 
 - Book: 8 satellites (AMPL, APPN, CAKE, CBRL, CDNA, INTA, IOVA, TXG), ~87% of the $2,905 slice. IWM 0.33 sh. **Floor met.** Weekly entries 0/5. Own book "today" +0.91% vs IWM +0.47% is from **premarket prints**, so it is not recorded as a result.
@@ -80,3 +89,8 @@ Archive entries older than 7 days to `memory/archive/session_notes_YYYY-MM.md` d
 - 8 satellites (AMPL, APPN, CBRL, CDNA, ELF, IOVA, TXG, VIA) all have live 25% trailing stops; none fired. Satellite floor met (92.2%). Book -0.98% today vs IWM -0.01%.
 - News check on all 8: search returned only stale/undated items (prices quoted didn't match live), no dated thesis break. IOVA hit mentions an "equity raise plan"/governance drop but price cited ($5.00) is far below live $7.06, so it is old. No action. Worth a filings look at the close if IOVA weakens further (-8.3% from entry).
 - No slot opened, no trades, no ntfy.
+
+## 2026-12-01 MIDDAY
+- Snapshot synced. 8/8 satellites (AMPL, APPN, CBRL, CDNA, ELF, IOVA, TXG, VIA) each have a live 25% trailing stop; none fired. Own book +1.80% today vs IWM +0.97%; loss cap OK.
+- News check (8 inline searches): no offering, going-concern, guidance cut or other thesis break found. Search results were mostly stale/undated, so this is "nothing found", not a clean confirmation. VIA search resolved to Via Renewables preferred (VIASP), not clearly the held ticker, so it is unverified.
+- No exits, no new entries (no slot opened). No orders placed.

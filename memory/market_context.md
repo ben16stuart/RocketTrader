@@ -22,4 +22,6 @@ Rocket's book matched IWM (+6.60%). There is no bearish-cash thesis.
 
 **Mon 11/30 premarket (live, NOT closes):** VIX 23.44 (close 23.81 on 11/27), under 25, so full size. RTY +0.43%, ES +0.52%, NQ +1.05% vs the 11/27 closes. Brent 88.77 (roll-corrected +0.82%; its 11/27 close is **88.05** on the new BZH27 contract, which explains the 95.44 above). Gold 3,690.90. No major US data today. One search returned a calendar that mixed 2025 and 2026 dates, so the W49 dates are unconfirmed: ISM Manufacturing is likely Tue 12/01, ISM Services Thu 12/03, the jobs report Fri 12/04.
 
+**Tue 12/01 premarket:** closes on Mon 11/30 were VIX **21.96**, IWM **273.60** (−0.07%), SPY **732.92** (+0.63%) and 10-yr **4.92%**. Live: VIX 20.62, RTY +0.56%, ES +0.67%, NQ +0.97%. Brent 89.12 (BZH27, close 87.96). Large caps led Monday, and small caps were flat.
+
 **Week 49 calendar:** CBRL earnings Tue 12/02 (held). Macro: November jobs report Fri 12/04 (confirm at premarket). Check ISM and JOLTS at premarket. 10-yr at 4.94% is the rate risk to watch for small caps.
