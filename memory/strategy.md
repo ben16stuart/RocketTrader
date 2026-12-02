@@ -20,6 +20,13 @@
 > random twins: indistinguishable from chance so far. Floor met at every close since 10/19. HC sector cap
 > KEPT (research_log #8). Ledger now counts independent windows and distinct names, not rows.
 
+> **2026-12-02 desktop review #2 (no strategy change):** own book since 10/16 +13.4% vs IWM +2.4% (**+11.0 pts**;
+> since 11/11 +7.1 pts), 4 of 7 weeks ahead, daily-excess t +1.23; max DD −11.2% vs IWM −9.7%. Ranking sorts the
+> right way only weakly (top 8 − 26+ +1.6% at 10d over 3 windows, t +0.42). BUYs vs random twins 67th–70th pct:
+> inside chance. Vetoes help (−7.5% at 20d), exits help (−12.7%). Realized +$187, REPL +$338 of it. Fixes:
+> weekly-cap counter now counts Rocket's "SYM BUY" headers (it read 0/5 with 2 bought); `price` handles several
+> tickers; `trailing_stop` refuses < 25%; personal-information rule in CLAUDE.md.
+
 
 Last updated: 2026-10-10 (W41 review). **The binding constraint is still THROUGHPUT, specifically the
 SUPPLY of dated catalysts inside $50M–$2B.** Satellites averaged 8.8% (W39), 21.0% (W40), **0.0% (W41)**.

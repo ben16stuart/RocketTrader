@@ -66,6 +66,13 @@ ALPACA_BASE_URL   = os.environ.get("ALPACA_BASE_URL", "https://paper-api.alpaca.
 NTFY_TOPIC        = os.environ["NTFY_TOPIC"]
 ```
 
+**Never put Ben's personal information in code, commits, logs or requests to outside
+services** — no email address, name, phone or address. On 2026-09-01 Bull hardcoded Ben's
+email into `scripts/insider_count.py` as the SEC User-Agent contact; it was committed,
+pushed, and sent to SEC with every EDGAR call until 11/16. If a service demands contact
+details (SEC's www.sec.gov does; data.sec.gov does not), use an endpoint that doesn't, or
+stop and flag it for Ben. Never fill it in yourself.
+
 ---
 
 ## Model Selection — Always Use the Newest

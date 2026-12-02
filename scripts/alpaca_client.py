@@ -272,6 +272,11 @@ if __name__ == "__main__":
         # alpaca_client.py trailing_stop SYMBOL TRAIL_PCT
         sym       = args[1].upper()
         trail_pct = float(args[2]) if len(args) > 2 else SATELLITE_TRAIL_PCT
+        # Same trap Bull hit on 11/23 ("trailing_stop ILMN 3" = a 3% trail, sold next morning):
+        # the 2nd arg is the PERCENT, qty comes from the position. Never trail tighter than 25%.
+        if trail_pct < SATELLITE_TRAIL_PCT:
+            sys.exit(f"REFUSED: trail {trail_pct}% < {SATELLITE_TRAIL_PCT}%. The 2nd arg is the "
+                     f"PERCENT, not qty (qty comes from the position). Omit it for {SATELLITE_TRAIL_PCT:g}%.")
         pos       = get_position(sym)
         qty       = int(float(pos["qty"]))
         result    = place_trailing_stop(sym, qty, trail_pct)

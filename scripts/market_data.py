@@ -453,9 +453,12 @@ if __name__ == "__main__":
             print()
 
     elif cmd == "price":
-        sym = args[1].upper()
-        price = get_current_price(sym)
-        print(f"{sym}: ${price:.2f}")
+        # Every ticker given, not just the first (2026-12-02: a 4-ticker call silently returned 1).
+        for sym in (a.upper() for a in args[1:]):
+            try:
+                print(f"{sym}: ${get_current_price(sym):.2f}")
+            except Exception as exc:
+                print(f"{sym}: price unavailable ({exc})")
 
     elif cmd == "fundamentals":
         sym = args[1].upper()

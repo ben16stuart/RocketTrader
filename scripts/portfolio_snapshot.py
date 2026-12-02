@@ -38,27 +38,34 @@ def get_benchmark_return_since_inception() -> float:
 
 
 def count_weekly_trades(trade_log_path: str) -> int:
-    """Count trades placed this calendar week from trade_log.md."""
+    """New satellite positions opened this calendar week, from trade_log.md BUY headers.
+
+    Rewritten 2026-12-02. The old parser required three "—"-separated header parts, which
+    matches Bull's "## date — SYM — BUY" but never Rocket's "## date — SYM BUY", so Rocket's
+    weekly-cap count read 0 while it had bought 2 (VIA, ELF on 11/30). It also counted core
+    (SPY/IWM) rebalances, which are exempt from the weekly cap.
+    """
+    import re
+    from datetime import date, timedelta
+    hdr = re.compile(r"^## (\d{4}-\d{2}-\d{2}) — (.*)$")
+    week_start = date.today() - timedelta(days=date.today().weekday())
+    count = 0
     try:
-        from datetime import date
-        today = date.today()
-        week_start = today - __import__("datetime").timedelta(days=today.weekday())
-        count = 0
         with open(trade_log_path) as f:
             for line in f:
-                if line.startswith("## "):
-                    parts = line.split("—")
-                    if len(parts) >= 3 and "BUY" in line:
-                        try:
-                            trade_date = __import__("datetime").date.fromisoformat(parts[0].strip("## ").strip())
-                            if trade_date >= week_start:
-                                count += 1
-                        except ValueError:
-                            pass
+                m = hdr.match(line.strip())
+                if not m:
+                    continue
+                try:
+                    d = date.fromisoformat(m.group(1))
+                except ValueError:
+                    continue
+                rest = m.group(2)
+                if d >= week_start and re.search(r"\bBUY\b", rest) and not re.search(r"\b(CORE|SPY|IWM)\b", rest):
+                    count += 1
         return count
     except Exception:
         return 0
-
 
 
 def own_book_rows(agent, bench):
