@@ -3,6 +3,16 @@
 Running log of recent sessions. Keep the last 3–5 entries here.
 Archive entries older than 7 days to `memory/archive/session_notes_YYYY-MM.md` during weekly_review.
 
+## 2026-12-02 — PREMARKET (Wednesday, Week 49 day 3) — 8 held, 0 open slots; 12/01 data: IOVA 127 / APPN 59 / AMPL 31 past 25, VIA back to 11
+
+- Book: 8 satellites (AMPL, APPN, CBRL, CDNA, ELF, IOVA, TXG, VIA), 93.8% of the $2,915 slice. No IWM, cash 6.2%. **Floor met.** Weekly entries 2/5 (VIA, ELF). ⚠️ The snapshot prints "Trades placed this week: 0 / 5"; trade_log shows 2 (11/30). Trust the log. Own-book figures are from premarket prints, so they are not recorded as results.
+- Holdings check (8 searches): no thesis breaks, all stale (IOVA 2023–24 offerings; AMPL Feb-2026 president exit; APPN May-2026 guide; ELF FY25 Q3; VIA 2025 $26/class actions; CDNA Feb-2026 CFO/LCD; TXG product PRs). Still no CDNA appeal ruling. TXG prints $52.31 premarket vs $56.72 close (−7.8%) with no news found. That is price only, so it is the stop's job.
+- **CBRL earnings date CONFLICT:** `rank_screen` says 2026-12-02 (gate EARNINGS 0d). The search (earningswhispers) says **Dec 23 BMO** with a "$0.00" consensus, which may be a placeholder or a stale year. It is held, so this is not an exit trigger either way. market_close: check whether an 8-K 2.02 was filed today. Sept FY26 print: big beat, FY27 comps +3–5%, so the thesis is intact.
+- `rank_screen.py` (**12/01 data**, 695 eligible): CDNA 1, ELF 9, VIA 11, CBRL 16, TXG 25, **AMPL 31, APPN 59, IOVA 127**. VIA recovered from 26. TXG sits on the line. Rank decay is weekly, so there is no action before Saturday. Saved `ledger/ranks/2026-12-01.csv`. 0 slots, so no picks and no VETOs owed (precedent 11/25–12/01).
+- Macro (`macro`): **VIX 19.68 live** (19.26 close 12/01), under 22, so full size. RTY −0.14%, ES −0.18%, NQ −0.96% live. **10-yr 5.05% (close 12/01, +13bp)**, near the 5.15% cycle high: the rate risk for small caps. Brent 96.21. IWM 275.52 (+0.70% 12/01). Data-calendar search skipped (0-slot day). No trades. No ntfy.
+
+---
+
 ## 2026-12-01 — PREMARKET (Tuesday, Week 49 day 2) — 8 held, 0 open slots; fresh 11/30 data puts VIA 26 / AMPL 43 / IOVA 59 / APPN 64 past the exit line (Saturday)
 
 - Book: 8 satellites (AMPL, APPN, CBRL, CDNA, ELF, IOVA, TXG, VIA), ~93% of the $2,910 slice. No IWM. **Floor met.** Weekly entries 2/5 (VIA, ELF). Own book this week −0.10% vs IWM −0.09% (snapshot, premarket prints, so not recorded as a result). Since 10/6 +6.98 pts.

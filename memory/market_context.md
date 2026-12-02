@@ -24,4 +24,6 @@ Rocket's book matched IWM (+6.60%). There is no bearish-cash thesis.
 
 **Tue 12/01 premarket:** closes on Mon 11/30 were VIX **21.96**, IWM **273.60** (−0.07%), SPY **732.92** (+0.63%) and 10-yr **4.92%**. Live: VIX 20.62, RTY +0.56%, ES +0.67%, NQ +0.97%. Brent 89.12 (BZH27, close 87.96). Large caps led Monday, and small caps were flat.
 
+**Wed 12/02 premarket:** closes on **Tue 12/01** were VIX **19.26**, IWM **275.52** (+0.70%), SPY **739.05** (+0.84%), **10-yr 5.05%** (+13bp, near the 5.15% 11/13 high, the rate risk to watch). Brent 94.79 / WTI 86.41 (12/01 closes). Live: VIX 19.68, RTY −0.14%, ES −0.18%, NQ −0.96%. VIX is under 20 for the first time since the W47 spike, so size is full.
+
 **Week 49 calendar:** CBRL earnings Tue 12/02 (held). Macro: November jobs report Fri 12/04 (confirm at premarket). Check ISM and JOLTS at premarket. 10-yr at 4.94% is the rate risk to watch for small caps.

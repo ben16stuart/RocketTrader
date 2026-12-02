@@ -2371,3 +2371,10 @@ All: 25% trailing stop placed after fill. No targets; exits on stop, thesis brea
 
 ## 2026-12-01 — market_close: no trades
 - Held all 8 satellites (AMPL, APPN, CBRL, CDNA, ELF, IOVA, TXG, VIA), 94.7% of slice (floor met), all 25% stops live. No IWM held, target_core ≤ 0 → no rebalance. Own book +1.66% vs IWM +0.58%. Bull positions not touched.
+
+## 2026-12-02 — midday: no trades
+- All 8 satellites (AMPL, APPN, CBRL, CDNA, ELF, IOVA, TXG, VIA) hold live 25% trailing stops (verified via Alpaca open orders); none fired, no slot opened, no refill. Own book +2.55% today vs IWM +0.48%. Bull/STT positions (15% stops) not touched.
+- News check (IOVA, VIA, CDNA, ELF inline): results stale/undated (old IOVA offerings 2023-24; VIA/ELF quote pages show prices inconsistent with Alpaca, so ignored). No fresh dilution, going-concern, guide cut or takeover found. VIA class-action notices are old IPO-era ads (rule 62), not a thesis break. IOVA -5.6% and VIA -1.5% vs entry are the stop's job. AMPL/APPN/CBRL/TXG not searched (all green, no flags).
+
+## 2026-12-02 — market_close: no trades
+- Held all 8 satellites (AMPL, APPN, CBRL, CDNA, ELF, IOVA, TXG, VIA), 95.9% of slice (floor met), all 25% stops live. No IWM held, target_core ≤ 0 → no rebalance. Own book +3.11% vs IWM +0.53%. Bull positions not touched.

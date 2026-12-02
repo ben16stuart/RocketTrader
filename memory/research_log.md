@@ -39,6 +39,11 @@ Why: the 6-1 window rolled at month-end. Prices are flat 11/27→11/30, but m6-1
 **Saturday refill candidates (unchecked; HC is at cap only while IOVA is held):** HC: ATRC 1, RCEL 2, XNCR 7, CON 8, AVAH 10, HAE 12. Other: **MTW 13 (Industrials)**, **ANF 17 (Consumer Cyclical)**, CAKE 19 (exited 11/30). FAIL: ECO 4, SLN 5, KNSA 18. NIQ 16 is an Irish plc (hard VETO).
 Holdings news (8 searches): no thesis breaks. IOVA's "equity raise plan" result is undated again (✅ CLOSED 11/30 via EDGAR, rule 39). The ELF −32.6% result is the FY25 Q3 print. VIA's $26 and class-action results date from 2025–mid-2026. No CDNA appeal ruling. **CBRL reports Wed 12/02** (✅ CORRECTED: earlier notes said "Tue 12/02", but it is a Wednesday): hold through it; it is not an exit trigger.
 
+### Wed 12/02 premarket — 8 held, 0 open slots. 12/01 data: AMPL 31, APPN 59, IOVA 127 past 25; VIA back to 11, TXG 25 on the line
+`rank_screen.py` (**12/01 data**, 695 eligible): CDNA 1, ELF 9, VIA 11, CBRL 16, TXG 25, AMPL 31, APPN 59, IOVA 127. Decide at the W49 review (Sat 12/05), not before. If the review ranks match, that is **3–4 replacements for Mon 12/07**.
+**Saturday refill pool (unchecked):** HC: ATRC 2, RCEL 3, XNCR 6, CON 7, VSTM 8, AVAH 10, AMRX 12, HAE 13, KOD 15. The HC cap frees up only if IOVA (and TXG) exit; HC would still hold CDNA. Non-HC: **CAKE 17 (Cons Cyc, exited 11/30)**, **ANF 20 (Cons Cyc)**; go past 20 in the rank file for Tech and Industrials. FAIL: ECO 4, SLN 5. NIQ 14 is an Irish plc (hard VETO).
+Holdings news (8 searches): no thesis breaks, all stale. **CBRL earnings date conflict:** the screen says 12/02 and earningswhispers says Dec 23 BMO. Hold either way, and check at the close for an 8-K 2.02.
+
 ### Held satellites — thesis cards (break = specific news, never price)
 - **CDNA** (4 @ $86.10, HC): Q3 rev +39%, 3rd straight guide raise. Patent appeal heard 11/09 (≈$96M): no ruling found yet. Break: guide cut, Medicare/LCD hit, equity raise.
 - **TXG** (6 @ $55.86, HC): Q3 filed, 2 directors added. Break: guide cut, dilution.
