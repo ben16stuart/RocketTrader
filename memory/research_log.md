@@ -44,6 +44,12 @@ Holdings news (8 searches): no thesis breaks. IOVA's "equity raise plan" result 
 **Saturday refill pool (unchecked):** HC: ATRC 2, RCEL 3, XNCR 6, CON 7, VSTM 8, AVAH 10, AMRX 12, HAE 13, KOD 15. The HC cap frees up only if IOVA (and TXG) exit; HC would still hold CDNA. Non-HC: **CAKE 17 (Cons Cyc, exited 11/30)**, **ANF 20 (Cons Cyc)**; go past 20 in the rank file for Tech and Industrials. FAIL: ECO 4, SLN 5. NIQ 14 is an Irish plc (hard VETO).
 Holdings news (8 searches): no thesis breaks, all stale. **CBRL earnings date conflict:** the screen says 12/02 and earningswhispers says Dec 23 BMO. Hold either way, and check at the close for an 8-K 2.02.
 
+### Thu 12/03 premarket — 8 held, 0 open slots. 12/02 data: IOVA 131, TXG 85, APPN 33, AMPL 31 past 25 → up to 4 swaps at the W49 review
+`rank_screen.py` (**12/02 data**, 695 eligible): CDNA 1, VIA 9, ELF 10, CBRL 13, **AMPL 31, APPN 33, TXG 85, IOVA 131**. TXG fell 25 → 85 in one day (−7.8% premarket 12/02, no news; EDGAR since 11/23 = Forms 4/144 only, i.e. insider sales, no 8-K/S-3/424B). Price only → the stop's job. Rank decay is weekly: decide Sat 12/05.
+**✅ CLOSED (rule 39): CBRL earnings date.** 8-K 2.02 filed **2026-12-02** (ex-99.1 read): FQ1 FY27 rev $827.0M (+3.7%), comps +5.8%, adj EPS $0.60 vs ($0.74); **FY27 outlook INCREASED**: rev $3.35–3.425B (was $3.325–3.4B, ≈ +0.7% midpoint), adj EBITDA $195–210M (was $180–200M, **+7.7% midpoint**). Thesis strengthened. The earningswhispers "Dec 23" was wrong.
+**Saturday refill pool (12/02 data, unchecked):** HC (opens only if TXG and/or IOVA exit; CDNA stays): RCEL 2, ATRC 3, XNCR 5, VSTM 6, CON 7, HAE 12, AVAH 15, HNGE 16, KOD 18. Non-HC: **BLKB 14 (Tech — slot opens only if AMPL/APPN exit)**, CAKE 17 (Cons Cyc, exited 11/30), **SLDE 19 (Financial)**, **HNI 20 (Cons Cyc)**. FAIL: SLN 4, ECO 8. NIQ 11 = Irish plc (hard VETO).
+Holdings news (8 searches + EDGAR for CBRL/TXG): no thesis breaks. IOVA "equity raise" undated again (✅ CLOSED 11/30). ELF/APPN/AMPL/VIA/CDNA results are 2025–mid-2026 items.
+
 ### Held satellites — thesis cards (break = specific news, never price)
 - **CDNA** (4 @ $86.10, HC): Q3 rev +39%, 3rd straight guide raise. Patent appeal heard 11/09 (≈$96M): no ruling found yet. Break: guide cut, Medicare/LCD hit, equity raise.
 - **TXG** (6 @ $55.86, HC): Q3 filed, 2 directors added. Break: guide cut, dilution.
@@ -51,7 +57,7 @@ Holdings news (8 searches): no thesis breaks, all stale. **CBRL earnings date co
 - **AMPL** (20 @ $17.15, Tech): Q3 rev +25%, FY guide +1.9%. Break: guide cut, equity raise.
 - **APPN** (6 @ $51.73, Tech): Q3 beat + FY raise (8-K 2.02 11/05). **DE, verified 11/21 on the 10-Q cover** (EDGAR JSON field blank). Break: dilution, guide cut. (Bought at full size with VIX > 30. See W47 review.)
 - Exiting Mon 11/30: **CAKE** (3 @ $117.25, rank 38) and **INTA** (3 @ $43.65, rank 77).
-- **CBRL** (5 @ $67.16, Consumer): 11/19 meeting uncontested. Earnings **12/02** (confirmed 11/23). Break: guide cut, issuance, contested-control event.
+- **CBRL** (5 @ $67.16, Consumer): 11/19 meeting uncontested. **FQ1 FY27 (8-K 2.02, 12/02): beat, comps +5.8%, FY27 EBITDA guide raised +7.7% midpoint.** Next earnings ~2027-03-03. Break: guide cut, issuance, contested-control event.
 - ~~PAYS~~ (rank decay 11/23 @ $10.10, +7.7%; $11.15 by 11/27, so the exit cost ≈ 7 pts vs IWM).
 - ~~GTLB~~ (stop 11/20 @ $43.365, −23.6%), ~~NSIT~~ / ~~PBF~~ / ~~OABI~~ / ~~REPL~~ (rank decay 11/16). Older exits: see archive.
 - ✅ **CLOSED, do not carry forward (rule 39):** "CDNA 11/5 8-K" (a Form 144), "REPL FQ2 11/6" (a 10-Q/A), "REPL earnings 11/13 BMO" (no filing).

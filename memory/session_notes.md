@@ -3,6 +3,15 @@
 Running log of recent sessions. Keep the last 3–5 entries here.
 Archive entries older than 7 days to `memory/archive/session_notes_YYYY-MM.md` during weekly_review.
 
+## 2026-12-03 — PREMARKET (Thursday, Week 49 day 4) — 8 held, 0 open slots; 12/02 data: IOVA 131 / TXG 85 / APPN 33 / AMPL 31 past 25; CBRL beat-and-raise
+
+- Book: 8 satellites (AMPL, APPN, CBRL, CDNA, ELF, IOVA, TXG, VIA), ~96% of the $2,979 slice (12/02 close). No IWM, cash ~4%. **Floor met.** Weekly entries 2/5 (VIA, ELF, per trade_log; the snapshot counter is broken, rule 24). Own-book "today" figures are premarket prints, so they are not recorded as results.
+- Holdings check (8 searches + EDGAR JSON for CBRL and TXG): no thesis breaks. **CBRL reported 12/02 (8-K 2.02, ex-99.1 read): beat, comps +5.8%, FY27 adj EBITDA guide raised to $195–210M (+7.7% midpoint).** The date conflict is ✅ CLOSED; earningswhispers' Dec 23 was wrong. TXG's only filings since 11/23 are Forms 4/144 (insider sales), so its drop is price-only. Every other search result was stale (2025 to mid-2026).
+- `rank_screen.py` (**12/02 data**, 695 eligible): CDNA 1, VIA 9, ELF 10, CBRL 13, **AMPL 31, APPN 33, TXG 85, IOVA 131**. TXG went from 25 to 85 in one day. Rank decay is weekly, so there is no action before Saturday; the W49 review may make up to 4 swaps for Mon 12/07 (the W50 cap resets to 5). Refill pool in research_log (HC opens only if TXG/IOVA exit; non-HC: BLKB 14, SLDE 19, HNI 20). Saved `ledger/ranks/2026-12-02.csv`. 0 slots, so no picks and no VETOs owed (precedent 11/25–12/02).
+- Macro (`macro`): **VIX 20.42 live** (18.38 close 12/02), under 22, so full size. RTY −0.38%, ES −0.72%, NQ −0.61% live. 10-yr 5.08% (12/02 close). IWM 276.97 (+0.53%). Data-calendar search skipped (0-slot day). No trades. No ntfy.
+
+---
+
 ## 2026-12-02 — PREMARKET (Wednesday, Week 49 day 3) — 8 held, 0 open slots; 12/01 data: IOVA 127 / APPN 59 / AMPL 31 past 25, VIA back to 11
 
 - Book: 8 satellites (AMPL, APPN, CBRL, CDNA, ELF, IOVA, TXG, VIA), 93.8% of the $2,915 slice. No IWM, cash 6.2%. **Floor met.** Weekly entries 2/5 (VIA, ELF). ⚠️ The snapshot prints "Trades placed this week: 0 / 5"; trade_log shows 2 (11/30). Trust the log. Own-book figures are from premarket prints, so they are not recorded as results.
