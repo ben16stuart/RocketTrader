@@ -28,4 +28,6 @@ Rocket's book matched IWM (+6.60%). There is no bearish-cash thesis.
 
 **Thu 12/03 premarket:** closes on **Wed 12/02** were VIX **18.38**, IWM **276.97** (+0.53%), SPY **739.05→738.86** (−0.03%), **10-yr 5.08%** (+3bp, 7bp under the 5.15% 11/13 high), Brent 92.66 (BZH27) / WTI 86.99, gold 3,679.50. Small caps beat large caps for a second day. Live: VIX 20.42 (+11%), RTY −0.38%, ES −0.72%, NQ −0.61%, gold +2.4%. VIX under 22, so full size. Data-calendar search skipped (0-slot day); ISM Services is likely today, the jobs report Fri 12/04.
 
+**Fri 12/04 premarket:** closes on **Thu 12/03** were VIX **18.46**, IWM **276.71** (−0.09%), SPY **739.18** (+0.04%), 10-yr **5.08%** (flat), Brent 92.94 / WTI 84.36, gold 3,770.90, RTY 2,782.60. Live: VIX 20.45 (+11%), RTY −0.33%, ES −0.62%, **NQ −1.82%** (growth/AI wobble again), gold −2.6%, Brent −2.1%. VIX under 22, so full size. Data-calendar search skipped (0-slot day); the November jobs report is expected today.
+
 **Week 49 calendar:** CBRL earnings Tue 12/02 (held). Macro: November jobs report Fri 12/04 (confirm at premarket). Check ISM and JOLTS at premarket. 10-yr at 4.94% is the rate risk to watch for small caps.

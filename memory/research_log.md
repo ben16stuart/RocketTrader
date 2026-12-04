@@ -50,6 +50,11 @@ Holdings news (8 searches): no thesis breaks, all stale. **CBRL earnings date co
 **Saturday refill pool (12/02 data, unchecked):** HC (opens only if TXG and/or IOVA exit; CDNA stays): RCEL 2, ATRC 3, XNCR 5, VSTM 6, CON 7, HAE 12, AVAH 15, HNGE 16, KOD 18. Non-HC: **BLKB 14 (Tech — slot opens only if AMPL/APPN exit)**, CAKE 17 (Cons Cyc, exited 11/30), **SLDE 19 (Financial)**, **HNI 20 (Cons Cyc)**. FAIL: SLN 4, ECO 8. NIQ 11 = Irish plc (hard VETO).
 Holdings news (8 searches + EDGAR for CBRL/TXG): no thesis breaks. IOVA "equity raise" undated again (✅ CLOSED 11/30). ELF/APPN/AMPL/VIA/CDNA results are 2025–mid-2026 items.
 
+### Fri 12/04 premarket — 8 held, 0 open slots. 12/03 data: IOVA 130, TXG 70, APPN 39 past 25; AMPL back to 20 → likely 3 swaps at the W49 review
+`rank_screen.py` (**12/03 data**, 686 eligible): CDNA 1, ELF 8, VIA 11, CBRL 14, **AMPL 20** (back inside), **APPN 39, TXG 70, IOVA 130**. Rank decay is weekly: decide Sat 12/05. If Saturday's file matches, that is 3 swaps (TXG, IOVA → frees 2 HC slots; APPN → frees 1 Tech slot) for Mon 12/07.
+**Saturday refill pool (12/03 data, unchecked):** HC: ATRC 2, RCEL 3, XNCR 5, CON 9, VSTM 10, AVAH 12, KOD 18. Non-HC: **BLKB 16 (Tech — the APPN slot)**, **HGTY 15 (Financial)**, **SLDE 17 (Financial)**, CAKE 19 (Cons Cyc, exited 11/30). FAIL: BUUU 4 (Hong Kong), SLN 6, ECO 7. **NIQ 13 = Irish plc (hard VETO; gate shows VERIFY today).**
+Holdings news (9 searches): no thesis breaks. ⚠️ **"CDNA" searches return Cardiff Oncology (ticker CRDF), not CareDx** — search "CareDx" by name. CareDx: only the Nov KOAR publication; no appeal ruling. IOVA's "Dec 18, 2026 inducement grants at $2.46" is a stale item (future date, price ≠ $7.18). VIA's "$26.02, −41% y/y" is the stale 2025 quote page again. CBRL/ELF/APPN/AMPL/TXG: nothing after the Q3 prints.
+
 ### Held satellites — thesis cards (break = specific news, never price)
 - **CDNA** (4 @ $86.10, HC): Q3 rev +39%, 3rd straight guide raise. Patent appeal heard 11/09 (≈$96M): no ruling found yet. Break: guide cut, Medicare/LCD hit, equity raise.
 - **TXG** (6 @ $55.86, HC): Q3 filed, 2 directors added. Break: guide cut, dilution.

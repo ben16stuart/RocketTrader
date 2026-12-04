@@ -3,6 +3,15 @@
 Running log of recent sessions. Keep the last 3–5 entries here.
 Archive entries older than 7 days to `memory/archive/session_notes_YYYY-MM.md` during weekly_review.
 
+## 2026-12-04 — PREMARKET (Friday, Week 49 day 5) — 8 held, 0 open slots; 12/03 data: IOVA 130 / TXG 70 / APPN 39 past 25, AMPL back to 20
+
+- Book: 8 satellites (AMPL, APPN, CBRL, CDNA, ELF, IOVA, TXG, VIA), ~94% of the $2,984 slice (snapshot 11:20 UTC). No IWM, cash ~6%. **Floor met.** Weekly entries 2/5 (VIA, ELF per trade_log). Own-book "today" is a premarket print, so it is not recorded as a result.
+- Holdings check (9 searches): no thesis breaks. **Search trap:** a "CDNA" query returns Cardiff Oncology (CRDF). Re-searched as "CareDx": only the Nov KOAR paper, no appeal ruling. IOVA "Dec 18 2026 inducement grants @ $2.46" is stale (the date is in the future and the price doesn't match). VIA's $26 page is stale (2025).
+- `rank_screen.py` (**12/03 data**, 686 eligible): CDNA 1, ELF 8, VIA 11, CBRL 14, AMPL 20, **APPN 39, TXG 70, IOVA 130**. Rank decay is weekly, so the W49 review (Sat 12/05) decides; likely 3 swaps for Mon 12/07. Refill pool is in research_log. Saved `ledger/ranks/2026-12-03.csv`. 0 slots, so no picks and no VETOs owed.
+- Macro (`macro`): **VIX 20.45 live** (18.46 close 12/03), under 22, so full size. RTY −0.33%, ES −0.62%, **NQ −1.82%** live. 10-yr 5.08%. IWM 276.71 (−0.09%). Jobs report expected today; calendar search skipped (0-slot day). No trades. No ntfy.
+
+---
+
 ## 2026-12-03 — PREMARKET (Thursday, Week 49 day 4) — 8 held, 0 open slots; 12/02 data: IOVA 131 / TXG 85 / APPN 33 / AMPL 31 past 25; CBRL beat-and-raise
 
 - Book: 8 satellites (AMPL, APPN, CBRL, CDNA, ELF, IOVA, TXG, VIA), ~96% of the $2,979 slice (12/02 close). No IWM, cash ~4%. **Floor met.** Weekly entries 2/5 (VIA, ELF, per trade_log; the snapshot counter is broken, rule 24). Own-book "today" figures are premarket prints, so they are not recorded as results.
