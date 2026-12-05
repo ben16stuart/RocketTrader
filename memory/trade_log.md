@@ -2392,3 +2392,7 @@ All: 25% trailing stop placed after fill. No targets; exits on stop, thesis brea
 
 ## 2026-12-04 — market_close: no trades
 - Held all 8 satellites (AMPL, APPN, CBRL, CDNA, ELF, IOVA, TXG, VIA), 93.8% of slice (floor met), all 25% stops live. No IWM held, target_core ≤ 0 → no rebalance. Own book -0.18% vs IWM -0.16%. Bull positions not touched.
+
+## 2026-12-05 — weekly_review (W49): no trades
+- ✅ CORRECTED (rule 39, Alpaca `filled_avg_price`): **INTA SELL 11/30 filled 3 @ $45.00** (+$4.05, +3.1%), not "~$45.4, +4.1%". **CAKE SELL 11/30 filled 3 @ $110.49** (−$20.28, −5.8%). IWM SELL 0.33 @ $274.102.
+- Rank decay (12/04 data): APPN 42, TXG 45, IOVA 162 > 25 → Mon 12/07 REPLACE IOVA → RCEL (#2, 22 sh), TXG → ATRC (#4, 5 sh), APPN → OPRT (#8, 31 sh). XNCR #3 VETO (XENITH-UC blinded interim ~year-end 2026). VIX closed 21.67 → full size; re-read the VIX at the open. See research_log W50.

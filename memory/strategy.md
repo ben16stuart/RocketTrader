@@ -79,7 +79,8 @@ construction.** Every basis point of "Rocket vs IWM" comes from satellites plus 
 | **W46 (11/09–11/13)** | **+1.61%** | **+1.41%** | **+0.20%** | **103.2%** | Book ≈ IWM. 2 rank-decay swaps (CLDT +12% realized, PD −5%), no stops. AMPL/PBF ≈ +1% from entry |
 | **W47 (11/16–11/20)** | **−5.80%** | **−7.54%** | **+1.74%** | **92.4%** | Risk-off week (VIX 19 → 36). Mon rotation paid: 4 exits −7.1% avg after sale vs 4 buys −2.0%. GTLB stop −$80. ~7.6% cash buffer ≈ +0.6 pts |
 | **W48 (11/23–11/27)** | **+6.60%** | **+6.69%** | **−0.10%** | **86.5%** | Relief rally (VIX 36 → 24). Book = beta. PAYS exit +$27, then +10% after the sale (≈ −7 pts on that name). CDNA/IOVA still red from entry; CBRL +14%, APPN +8.5%. ~10% cash buffer ≈ −0.7 pts in a +6.7% week |
-| Since rebase 7/20 | −5.10% | −12.21% | **+7.12%** | | `agent_performance.py` (from fills). Since 10/06: −2.14% vs −8.79% = +6.65 pts |
+| **W49 (11/30–12/04)** | **+2.99%** | **+0.73%** | **+2.25%** | **94.3%** | Real excess in a flat tape. CBRL beat-and-raise (FY27 EBITDA +7.7% midpoint), AMPL +14% and ELF +11% from entry. NQ −2.6% Fri and the book held. CAKE exit +2.4 pts vs holding, INTA exit −5.4 pts. Realized −$16 |
+| Since rebase 7/20 | +4.19% | −5.65% | **+9.84%** | | `agent_performance.py` (from fills, as of 12/04). Since 10/06: +7.44% vs −1.97% = +9.41 pts |
 
 Pre-W36 attribution vs SPY (W30–W35) lives in `archive/strategy_history.md`. Stock picking
 was +0.68% cumulative through W35, ≈ −0.24% in W39, ≈ +0.54% in W40 (RARE + AGEN).
@@ -175,6 +176,9 @@ median ADV (46) · issuer filing over any secondary source (57b/65) · 8-K Item 
   Judgment: BUY 5d +0.96% (20 names), 10d −0.14% (15), **20d +1.94% (9)**; VETO +0.50% (17), −0.92% (15), **20d −6.97% (10)**. EXIT 5d −4.02% (10), 10d −8.12% (6), 20d −12.32% (1).
   Random twins: BUY 5d 64th pct, 10d 51st, **20d 70th (n=9)**. Indistinguishable from chance. Vetoes are still helping (VETO 20d < BUY at 10 names), so there is no case to loosen.
   🧪 **TESTING (W48): edge-of-band churn.** INTA was bought at rank 10 and was at 77 five sessions later. PAYS was sold at 29 and then ran +10% vs IWM +3%. Watch whether EXITs of names held < 10 sessions beat IWM after the sale. If they do over ≥ 10 distinct names at 20d, consider a wider exit rank for young holdings. **No change now.**
+- 🧪 **Ledger W49 (no change):** Signal 5d top 8 +1.25% / 9–25 −0.33% / 26+ −0.03% (w=6); top8−26+ +1.28%, **t +0.49**. 10d w=3 (t +0.42), 20d w=1. **Bar not met.**
+  Judgment: BUY 5d +0.77% (22 names), 10d +1.82%, **20d +0.61% (13)**; VETO 20d **−8.25% (12 names)**; EXIT 10d −4.99% (10), 20d −12.69% (4). Twins: 5d 64th, 10d 75th, **20d 61st (n=13)**: chance.
+  Vetoes keep helping (VETO < BUY at ≥ 10 names), so there is nothing to loosen. Edge-of-band churn tally: INTA (+5.4 pts vs IWM after its 5-session hold) and PAYS (+7). 2 names against the early exit; bar ≥ 10. **No change.**
 - ✅ **Ruled W44: the cap gate is entry-only.** CLAUDE.md's exits are stop / thesis break / rank >25 / below 200d. Selling the #1 name for growing past $10B would sell a winner for winning. (TXG drifted back to $9.1B anyway.)
 
 - 32a: RARE held 9/25, 9/28, 9/29 with the stop <2% away; recovered to +0.9%. First data point positive.

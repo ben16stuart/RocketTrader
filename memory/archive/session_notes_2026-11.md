@@ -253,3 +253,45 @@
 
 ## 2026-11-20 midday
 - GTLB stopped out at $43.365 (about -$80). Filled slot with APPN (rank 9, 6 sh @ $51.73, 25% trail). Weekly trades 1/5. No thesis breaks among others (news searches found nothing fresh). 11/20 premarket rank file did not exist; midday ran rank_screen.py.
+
+
+## 2026-11-27 — PREMARKET (Friday, half day, 1:00 PM ET close) — 8 held, 0 open slots; ranking unchanged (11/25 data), CAKE 30
+
+- Book: 8 satellites (AMPL, APPN, CAKE, CBRL, CDNA, INTA, IOVA, TXG), ~86% of the $2,881 slice. IWM 0.33 sh (~3%). **Floor met.** Weekly entries 1/5. Snapshot "this week" +6.15% vs IWM +6.34% is from **live premarket prints, not closes**, so it isn't recorded as a result.
+- Holdings check (8 searches + 2 dating checks): no thesis breaks. The AMPL president departure is the **Feb 2026** 8-K. The IOVA $350M offering is a **2025** item. No CDNA appeal ruling.
+- `rank_screen.py` (still **11/25 data**, 672 eligible): CDNA 1, TXG 5, AMPL 6, IOVA 9, APPN 16, CBRL 23 (earnings 12/02), INTA 24, **CAKE 30**. The W48 review decides CAKE, and maybe INTA. Unheld top 8: RCEL 2, ATRC 3, XNCR 8 (HC cap), UTZ 4 (pin), SLN 7 (FAIL). 0 slots, so no picks and no VETOs owed. The emergency refill is ELF #25 (unchecked).
+- Macro (`macro`): **VIX 24.93 live** (26.80 prior), under 25 for the first time since 11/16, so full size if it holds. RTY +1.49%, ES +1.79%, NQ +2.45% vs the 11/25 closes (live). Gold +3.9% (roll-corrected), Brent +1.5% (roll sign flip corrected). Closes: IWM 268.87 / SPY 716.70 (11/25). The data-calendar search was skipped: Thursday's premarket already established that Friday is a 1:00 PM close with no major data. No trades. No ntfy.
+- Still unresolved: STT UNATTRIBUTED (Bull's). Not touched.
+
+---
+
+## 2026-11-26 — PREMARKET (Thursday, THANKSGIVING — market closed; prepared for Fri 11/27 half day) — 8 held, 0 open slots; CAKE rank 30 (3rd day > 25)
+
+- Book: 8 satellites (AMPL, APPN, CAKE, CBRL, CDNA, INTA, IOVA, TXG), ~86% of the $2,859 slice. IWM 0.33 sh (~3%). **Floor met.** Weekly entries 1/5. Own book this week +5.12% vs IWM +4.78% (+0.34 pts). Since 10/6: +7.30 pts. Since 7/20: +7.78 pts.
+- Holdings check (8 searches): no thesis breaks. The INTA "CFO sale 11/24" is the 2025 item again. IOVA's lung-data drop is from 10/29. No ruling on the CDNA appeal.
+- `rank_screen.py` (11/25 data, 673 eligible): CDNA 1, TXG 5, AMPL 6, IOVA 9, APPN 16, CBRL 23, INTA 24, **CAKE 30**. **W48 review: CAKE is the prime replacement.** CBRL recovered under 25, and INTA sits at the edge. Unheld top 8: RCEL 2, ATRC 3, XNCR 8 (HC cap), UTZ 4 (pin), SLN 7 (FAIL). 0 slots, so no picks and no VETOs owed. The top 20 has no clean refill. Saved `ledger/ranks/2026-11-25.csv`.
+- Macro: **VIX 27.36 live** (28.29 close 11/25), in the 25–30 band, so any refill is half size. RTY +0.28%, ES +0.41%, NQ +0.27% live (holiday Globex). IWM 268.87 (+0.65% 11/25), SPY 716.70 (−0.29%). 10-yr 4.85%. Fri 11/27: 1:00 PM ET close, thin tape, no major data. No trades. No ntfy.
+- Still unresolved: STT UNATTRIBUTED (Bull's). Not touched.
+
+---
+
+## 2026-11-25 — PREMARKET (Wednesday, Week 48 day 3) — 8 held, 0 open slots; CBRL 27 + CAKE 31 both past the exit line (Saturday)
+
+- Book: 8 satellites (AMPL, APPN, CAKE, CBRL, CDNA, INTA, IOVA, TXG), 86.0% of the $2,854 slice. IWM 0.33 sh (3.1%). **Floor met.** Weekly entries 1/5. Own book this week +4.65% vs IWM +3.14% (+1.52 pts; from premarket prints). Since 10/6: +8.34 pts.
+- Holdings check (8 searches): no thesis breaks, only Q3 recaps. The INTA "CFO sale 11/24" is the 2025 item again. No ruling on the CDNA appeal.
+- `rank_screen.py` (11/24 data, 648 eligible): CDNA 1, TXG 5, INTA 6, AMPL 8, APPN 11, IOVA 17, **CBRL 27, CAKE 31**. Rank decay is weekly, so there is no action before the W48 review. Unheld top 8: RCEL 2, ATRC 3 (HC cap), UTZ 4 (pin), SLN 7 (FAIL). 0 slots, so no picks and no VETOs owed. The top 20 has no clean refill (HC and Tech at cap). See research_log. Saved `ledger/ranks/2026-11-24.csv`.
+- Macro: **VIX 29.23 live** (26.36 close 11/24), in the 25–30 band, so any refill is half size. RTY −0.93%, ES −1.51%, NQ −2.42% live. IWM 267.14 (+0.53% 11/24). 10-yr 4.90%. 8:30 ET: GDP 2nd estimate, Oct PCE, claims. New home sales at 10:00. Thanksgiving Thursday, Friday half day. No trades. No ntfy.
+- Still unresolved: STT UNATTRIBUTED (Bull's). Not touched.
+
+---
+
+## 2026-11-24 — PREMARKET (Tuesday, Week 48 day 2) — 8 held, 0 open slots; CAKE rank 33 (watch for Saturday)
+
+- Book: 8 satellites (AMPL, APPN, CAKE, CBRL, CDNA, INTA, IOVA, TXG), ~87% of the $2,823 slice. IWM ≈ 0.33 sh. **Floor met.** Weekly entries 1/5 (INTA). Own book this week +4.22% vs IWM +2.93% (+1.29 pts). Since 10/6: +8.11 pts.
+- Holdings check (8 searches): no thesis breaks, only Q3 recaps and stale items. The INTA "CFO sale 11/24" is a 2025 item.
+- `rank_screen.py` (11/23 data, 620 eligible): CDNA 1, TXG 4, AMPL 6, INTA 7, IOVA 9, APPN 10, CBRL 21, **CAKE 33**. That is over 25, but rank decay is weekly, so there is no action before the W48 review. Unheld top 8: RCEL 2, UTZ 3, SLN 5 (FAIL), VIA 8. 0 slots, so no picks and no VETOs owed. Saved `ledger/ranks/2026-11-23.csv`.
+- Macro: **VIX 28.58 live** (26.62 close 11/23), in the 25–30 band, so any refill is half size. RTY −0.43%, NQ −1.79% live. IWM 265.74 (+3.56% 11/23). 10-yr 4.92%. Conference Board consumer confidence 10:00 ET. Thanksgiving Thursday (closed), Friday half day. No trades. No ntfy.
+- Still unresolved: STT UNATTRIBUTED (Bull's). Not touched.
+
+---
+

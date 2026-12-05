@@ -749,3 +749,7 @@ Also archived at W44 (retired-checklist selection rules, advisory since 10/17; m
 
 <!-- archived at W48 review 2026-11-28 -->
 - **A handed-off check is owed by the routine it was handed to** (10/09: market_close was told to grade KOPN's close and didn't). If a plan says "checked at close", that close's session note must show the result. If it doesn't, the next session does the check first.
+
+
+## Archived 2026-12-05 (W49 review)
+- **W45 (11/02–11/06):** B−. Book **−3.02%** vs IWM −2.03% (**−0.99 pts**). Satellites **103.0%**, 0/5 breaches. **4/4 exits beat holding** (TXG and QMCO stops, NEO and KELYA rank decay; KELYA −16% after the exit). The −1 pt is Thursday beta (book ≈ −7.1% vs IWM −4.6%), not a bad pick. **A midday turned search snippets into filing claims** ("CDNA 8-K 11/05", "REPL FQ2 11/06"). EDGAR showed a Form 144 and a 10-Q/A adding 10b5-1 plans. This is rule 57: a filing claim needs the EDGAR row, form type and date. HC-cap VETO reached n=11 (6 names): +7.79% at 5d, but behind BUY at 10d. **Escalated to Ben, no change.** Lets through: nothing new; it closes a false-claim path.

@@ -1,18 +1,18 @@
 # Rocket learning ledger — scorecard
 
-Generated 2026-12-02 14:01. Excess return = stock minus IWM over the same window. **`w` = non-overlapping windows, `names` = distinct stocks — these are the sample sizes. Overlapping daily rows are NOT independent observations** (RESEARCH_GATES §1).
+Generated 2026-12-05 09:20. Excess return = stock minus IWM over the same window. **`w` = non-overlapping windows, `names` = distinct stocks — these are the sample sizes. Overlapping daily rows are NOT independent observations** (RESEARCH_GATES §1).
 
 ## 1. Signal — does the ranking work?
 
 | Bucket | 5d excess | 10d excess | 20d excess |
 |---|---|---|---|
 | top 8 |  +1.25% (w=6) |  +1.85% (w=3) | +10.05% (w=1) |
-| 9–25 |  -0.32% (w=6) |  +1.07% (w=3) |  -9.08% (w=1) |
-| 26+ |  -0.03% (w=6) |  +0.23% (w=3) |  +0.03% (w=1) |
+| 9–25 |  -0.33% (w=6) |  +1.07% (w=3) |  -9.08% (w=1) |
+| 26+ |  -0.03% (w=6) |  +0.23% (w=3) |  +0.04% (w=1) |
 
 - 5d top 8 minus 26+:  +1.28% over 6 window(s), t +0.49
 - 10d top 8 minus 26+:  +1.61% over 3 window(s), t +0.42
-- 20d top 8 minus 26+: +10.02% over 1 window(s) (t needs ≥3 windows)
+- 20d top 8 minus 26+: +10.01% over 1 window(s) (t needs ≥3 windows)
 
 **Rule:** change the score formula only with **≥ 6 non-overlapping 20-day windows** (~6 months) and |t| ≥ 2 on the top-8-minus-26+ spread. One bad (or good) month is one observation.
 
@@ -20,11 +20,11 @@ Generated 2026-12-02 14:01. Excess return = stock minus IWM over the same window
 
 | Decision | names | 5d excess | 10d excess | 20d excess | hit rate 20d |
 |---|---|---|---|---|---|
-| BUY | 22 |  +0.81% (21) |  +1.62% (19) |  +1.58% (12) | 42% |
-| VETO | 18 |  +0.50% (17) |  -0.92% (16) |  -7.53% (11) | 36% |
-| EXIT | 13 |  -2.62% (11) |  -4.99% (10) | -12.69% (4) | 0% |
+| BUY | 22 |  +0.77% (23) |  +1.82% (20) |  +0.61% (13) | 38% |
+| VETO | 18 |  +0.56% (19) |  -1.09% (17) |  -8.25% (12) | 33% |
+| EXIT | 13 |  -2.24% (13) |  -4.99% (10) | -12.69% (4) | 0% |
 
-**BUYs vs random twins** (random picks from the same morning's eligible list, same horizon): 5d: 67th pct (n=21) · 10d: 69th pct (n=19) · 20d: 70th pct (n=12). Above the 95th percentile = evidence of skill; inside 5th–95th = indistinguishable from chance.
+**BUYs vs random twins** (random picks from the same morning's eligible list, same horizon): 5d: 64th pct (n=23) · 10d: 75th pct (n=20) · 20d: 61th pct (n=13). Above the 95th percentile = evidence of skill; inside 5th–95th = indistinguishable from chance.
 
 - **BUY > 0** → the picks beat IWM.
 - **VETO < BUY** → vetoes are helping. **VETO > BUY** across **≥ 10 distinct names** at 20d → Rocket's judgment is subtracting value: loosen the rule behind those vetoes, in writing, citing this table.
