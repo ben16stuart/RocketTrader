@@ -1,6 +1,6 @@
 # Portfolio State
 
-**Last Updated**: 2026-12-07 17:15 UTC
+**Last Updated**: 2026-12-07 20:58 UTC
 **Account**: Alpaca Paper Trading — SHARED with Bull (merged 2026-07-20)
 
 ---
@@ -9,18 +9,18 @@
 
 | Metric | Value |
 |--------|-------|
-| Shared Account Value (Bull + Rocket) | $9,905.08 |
-| Rocket's Allocated Slice (30%) | $2,971.52 |
+| Shared Account Value (Bull + Rocket) | $9,886.73 |
+| Rocket's Allocated Slice (30%) | $2,966.02 |
 | Cash Available (shared, pooled) | $1,025.02 |
-| Total Invested (both agents) | $8,880.06 |
+| Total Invested (both agents) | $8,861.71 |
 | Unrealized P&L (shared) | $+0.00 |
-| **Rocket own book TODAY** | **-$59 (-1.99%)** vs IWM -1.12% · daily loss cap $149: OK |
-| **Rocket own book since 7/20** | **+2.12%** vs IWM -6.70% → **+8.82 pts** |
-| **Rocket own book since 10/6 (new rules)** | **+5.30%** vs IWM -3.06% → **+8.37 pts** |
-| **Rocket own book this week** | **-1.99%** vs IWM -1.12% → **-0.87 pts** |
-| Rocket return since rebase (SHARED account, not own book) | -1.99% |
-| IWM return since rebase | -6.46% |
-| Shared account vs IWM (not Rocket's own — use the bold rows) | +4.47% |
+| **Rocket own book TODAY** | **-$66 (-2.21%)** vs IWM -1.63% · daily loss cap $148: OK |
+| **Rocket own book since 7/20** | **+1.88%** vs IWM -7.19% → **+9.07 pts** |
+| **Rocket own book since 10/6 (new rules)** | **+5.06%** vs IWM -3.57% → **+8.63 pts** |
+| **Rocket own book this week** | **-2.21%** vs IWM -1.63% → **-0.58 pts** |
+| Rocket return since rebase (SHARED account, not own book) | -2.17% |
+| IWM return since rebase | -6.95% |
+| Shared account vs IWM (not Rocket's own — use the bold rows) | +4.78% |
 
 ### Deployment — Satellite Floor
 
@@ -47,22 +47,22 @@ Ownership is reconciled below — do not re-derive it from the trade log.
 
 | Symbol | Shares | Entry Price | Price (LIVE, session open) | Prior Settled Close | Unrealized P&L | P&L % |
 |--------|--------|-------------|---------------|---------------------|----------------|-------|
-| AMPL | 20 ($390) | $17.15 | $19.48 | $19.53 | $+46.60 | +13.6% |
-| ATRC | 5 ($306) | $63.68 | $61.12 | $66.02 | $-12.78 | -4.0% |
-| CBRL | 5 ($369) | $67.16 | $73.89 | $75.03 | $+33.65 | +10.0% |
-| CDNA | 4 ($335) | $86.10 | $83.83 | $83.24 | $-9.08 | -2.6% |
-| CVX | 4 ($854) | $210.70 | $213.40 | $212.31 | $+10.80 | +1.3% |
-| ELF | 3 ($365) | $111.06 | $121.55 | $123.65 | $+31.47 | +9.4% |
-| ILMN | 4 ($849) | $195.98 | $212.18 | $210.75 | $+64.80 | +8.3% |
-| JNJ | 3 ($805) | $277.80 | $268.17 | $268.29 | $-28.89 | -3.5% |
-| KO | 8 ($770) | $95.22 | $96.27 | $95.72 | $+8.39 | +1.1% |
-| MRK | 5 ($715) | $148.46 | $142.99 | $144.56 | $-27.36 | -3.7% |
-| OPRT | 31 ($352) | $11.48 | $11.34 | $11.39 | $-4.34 | -1.2% |
-| RCEL | 21 ($342) | $16.54 | $16.28 | $16.16 | $-5.46 | -1.6% |
-| TGT | 5 ($890) | $152.86 | $177.90 | $176.84 | $+125.20 | +16.4% |
-| V | 1 ($436) | $436.51 | $435.64 | $430.97 | $-0.87 | -0.2% |
-| VIA | 7 ($289) | $48.44 | $41.25 | $44.63 | $-50.33 | -14.8% |
-| XOM | 5 ($816) | $164.24 | $163.24 | $162.30 | $-5.01 | -0.6% |
+| AMPL | 20 ($389) | $17.15 | $19.45 | $19.53 | $+46.10 | +13.4% |
+| ATRC | 5 ($308) | $63.68 | $61.55 | $66.02 | $-10.68 | -3.4% |
+| CBRL | 5 ($369) | $67.16 | $73.76 | $75.03 | $+33.00 | +9.8% |
+| CDNA | 4 ($342) | $86.10 | $85.55 | $83.24 | $-2.20 | -0.6% |
+| CVX | 4 ($848) | $210.70 | $212.05 | $212.31 | $+5.40 | +0.6% |
+| ELF | 3 ($360) | $111.06 | $119.88 | $123.65 | $+26.46 | +7.9% |
+| ILMN | 4 ($848) | $195.98 | $212.12 | $210.75 | $+64.56 | +8.2% |
+| JNJ | 3 ($802) | $277.80 | $267.39 | $268.29 | $-31.23 | -3.7% |
+| KO | 8 ($771) | $95.22 | $96.37 | $95.72 | $+9.19 | +1.2% |
+| MRK | 5 ($716) | $148.46 | $143.27 | $144.56 | $-25.94 | -3.5% |
+| OPRT | 31 ($346) | $11.48 | $11.18 | $11.39 | $-9.46 | -2.7% |
+| RCEL | 21 ($337) | $16.54 | $16.07 | $16.16 | $-9.87 | -2.8% |
+| TGT | 5 ($891) | $152.86 | $178.27 | $176.84 | $+127.05 | +16.6% |
+| V | 1 ($434) | $436.51 | $433.51 | $430.97 | $-3.00 | -0.7% |
+| VIA | 7 ($289) | $48.44 | $41.29 | $44.63 | $-50.05 | -14.8% |
+| XOM | 5 ($810) | $164.24 | $162.06 | $162.30 | $-10.90 | -1.3% |
 
 ---
 
@@ -71,8 +71,8 @@ Ownership is reconciled below — do not re-derive it from the trade log.
 ✅ **Balanced.** Every live position is attributed.
 
 - **Rocket's core** (0): none  — benchmark sleeve; no stop, exempt from position limits
-- **Rocket's satellites** (8): AMPL ($390), ATRC ($306), CBRL ($369), CDNA ($335), ELF ($365), OPRT ($352), RCEL ($342), VIA ($289)
-- **Bull's positions** (8): CVX ($854), ILMN ($849), JNJ ($805), KO ($770), MRK ($715), TGT ($890), V ($436), XOM ($816)
+- **Rocket's satellites** (8): AMPL ($389), ATRC ($308), CBRL ($369), CDNA ($342), ELF ($360), OPRT ($346), RCEL ($337), VIA ($289)
+- **Bull's positions** (8): CVX ($848), ILMN ($848), JNJ ($802), KO ($771), MRK ($716), TGT ($891), V ($434), XOM ($810)
 
 
 ---

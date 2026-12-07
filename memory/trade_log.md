@@ -2430,3 +2430,6 @@ All: 25% trailing stop placed after fill. No targets; exits on stop, thesis brea
 ## 2026-12-07 — midday: no trades
 - All 8 satellites (AMPL, ATRC, CBRL, CDNA, ELF, OPRT, RCEL, VIA) hold live 25% trailing stops (verified via Alpaca open orders); none fired, no slot opened, no refill. Own book -1.99% today vs IWM -1.12%. Bull positions (15% stops) not touched.
 - News check (VIA, RCEL, OPRT inline): nothing fresh. VIA results stale/junk (Q2 date, old lawsuit ads, a price inconsistent with Alpaca, ignored). RCEL latest is the CMS payment-code item already in the thesis. OPRT latest is the 11/30 ABS (loan funding, not dilution). No dilution, going-concern, guide cut or takeover found. No thesis break. VIA -14.8% vs entry is the stop's job. Others not searched (no flags).
+
+## 2026-12-07 — market_close: no trades
+- Held all 8 satellites (AMPL, ATRC, CBRL, CDNA, ELF, OPRT, RCEL, VIA), 92.4% of slice (floor met), all 25% stops live. No IWM held, target_core ≤ 0 → no rebalance. Own book -2.21% vs IWM -1.63%. VIA -14.8% vs entry is the stop's job. Bull positions not touched.
