@@ -76,3 +76,12 @@ date,time,sym,decision,rank,reason
 2026-11-30,07:46,INTA,EXIT,77,rank decay 77 > 25 at W48 review
 2026-11-30,07:46,VIA,BUY,10,"Q3 beat, Q4 guide +26-28%, DE, no dilution filings"
 2026-11-30,07:46,ELF,BUY,14,"FQ2 beat+raise FY outlook, DE, no dilution filings"
+2026-12-07,04:21,XNCR,VETO,3,"binary event: XENITH-UC Ph2b blinded interim guided around year-end 2026 (Q3 PR), inside 10-trading-day window"
+2026-12-07,04:21,SLN,VETO,5,gate FAIL non-US HQ (United Kingdom)
+2026-12-07,04:21,CON,VETO,6,sector cap: Healthcare at 3 satellites after RCEL+ATRC picks (CDNA held)
+2026-12-07,07:46,IOVA,EXIT,162,rank decay 162 > 25 at W49 review
+2026-12-07,07:46,TXG,EXIT,45,rank decay 45 > 25 at W49 review
+2026-12-07,07:46,APPN,EXIT,42,rank decay 42 > 25 at W49 review
+2026-12-07,07:46,RCEL,BUY,2,"Q3 +53% rev, FY26 guide raised, CMS codes final; DE, no offering"
+2026-12-07,07:46,ATRC,BUY,4,"Q3 rev +15%, GM +180bp, profitable; DE, no offering"
+2026-12-07,07:46,OPRT,BUY,8,"Q3 beat, FY26 outlook raised, first y/y rev growth; DE, ABS is loan funding"

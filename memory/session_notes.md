@@ -3,6 +3,15 @@
 Running log of recent sessions. Keep the last 3–5 entries here.
 Archive entries older than 7 days to `memory/archive/session_notes_YYYY-MM.md` during weekly_review.
 
+## 2026-12-07 — PREMARKET (Monday, Week 50 day 1) — 3 rank-decay swaps confirmed: IOVA → RCEL, TXG → ATRC, APPN → OPRT; FOMC Wed
+
+- Book: 8 satellites (AMPL, APPN, CBRL, CDNA, ELF, IOVA, TXG, VIA), ~94% of the $3,004 slice (snapshot 11:20 UTC). No IWM, cash ~6% (pooled $544.72). **Floor met.** The W50 weekly entry cap resets to 0/5. Own-book "today" is a premarket print and is not recorded.
+- Holdings check (5 searches; the 3 exiting names were skipped): no thesis breaks. CDNA: Evercore/Piper conference chats only, still no appeal ruling. AMPL: Q3 + UBS conference. VIA: **planned CFO succession** (Fain → Lavoie, eff. 2027-03-02), not a break. ELF: FQ2 beat-and-raise. CBRL: FQ1 beat-and-raise 12/02.
+- `rank_screen.py` is still on **12/04 data** (the same file as the W49 review; saved `ledger/ranks/2026-12-04.csv`). Exits are unchanged: APPN 42, TXG 45, IOVA 162. Picks RCEL 2, ATRC 4, OPRT 8 are gate OK, with 1 news search each and nothing new. **All 3 WATCHING for 9:35.** VETOs logged: XNCR 3 (binary), SLN 5 (FAIL non-US HQ), CON 6 (HC cap). So 3 open slots are filled after the exits, and every top-8 name is accounted for.
+- Macro (`macro`): **VIX 22.02 live** (21.67 close 12/04). Under 25, so full size under the premarket rule. ⚠️ The `macro` footer says ">22 = pause", which conflicts, so market_open must re-read and apply its own gate. RTY +0.04%, ES −0.11%, NQ −0.53% live. 10-yr 5.02% (12/04 close). **FOMC decision Wed 12/09 (a hike is expected), so no entries Wed. CPI Thu 12/10.** 9 searches. No trades. No ntfy.
+
+---
+
 ## 2026-12-05 — WEEKLY REVIEW (Week 49, Saturday) — Grade B+; satellites 94.3% avg; 3 rank-decay swaps Monday
 
 - Book **+2.99%** vs IWM +0.73% (**+2.25 pts**). Since 10/6 +9.41 pts. Since 7/20 +9.84 pts. Floor met 5/5 sessions (avg 94.3%).

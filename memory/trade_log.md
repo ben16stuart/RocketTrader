@@ -2396,3 +2396,37 @@ All: 25% trailing stop placed after fill. No targets; exits on stop, thesis brea
 ## 2026-12-05 — weekly_review (W49): no trades
 - ✅ CORRECTED (rule 39, Alpaca `filled_avg_price`): **INTA SELL 11/30 filled 3 @ $45.00** (+$4.05, +3.1%), not "~$45.4, +4.1%". **CAKE SELL 11/30 filled 3 @ $110.49** (−$20.28, −5.8%). IWM SELL 0.33 @ $274.102.
 - Rank decay (12/04 data): APPN 42, TXG 45, IOVA 162 > 25 → Mon 12/07 REPLACE IOVA → RCEL (#2, 22 sh), TXG → ATRC (#4, 5 sh), APPN → OPRT (#8, 31 sh). XNCR #3 VETO (XENITH-UC blinded interim ~year-end 2026). VIX closed 21.67 → full size; re-read the VIX at the open. See research_log W50.
+
+## 2026-12-07 — IOVA SELL
+- 44 @ $7.22 (filled_avg_price), entry $7.70, −6.2%. Rank decay (162 > 25, W49 review). Stop cancelled first.
+
+## 2026-12-07 — TXG SELL
+- 6 @ $59.78 (filled_avg_price), entry $55.86, +7.0%. Rank decay (45 > 25). Stop cancelled first.
+
+## 2026-12-07 — APPN SELL
+- 6 @ $56.21 (filled_avg_price), entry $51.73, +8.7%. Rank decay (42 > 25). Stop cancelled first.
+
+## 2026-12-07 — RCEL BUY
+- Shares: 21 @ $16.54 (Fri close $16.16, +2.4%, no gap >8%)
+- Rank at pick: 2 | Sector: Healthcare
+- Catalyst / story: Q3 rev +53%, FY26 guide raised to $92–94M; CMS physician payment codes final. DE, no S-1/S-3/424B. Earnings 2027-02-11.
+- Stop: 25% trailing. No targets; exits on stop, thesis break, or weekly rank > 25
+- Thesis: Rank 2 momentum with beat-and-raise. Break: guide cut, equity raise, reimbursement reversal. VIX 22.49 → full size.
+
+## 2026-12-07 — ATRC BUY
+- Shares: 5 @ $63.68 (Fri close $66.02, −3.5%)
+- Rank at pick: 4 | Sector: Healthcare
+- Catalyst / story: Q3 rev +15%, GM 77.3%, net income $4.1M, FY26 guide $606–610M. DE, no offering. Earnings 2027-02-16.
+- Stop: 25% trailing. No targets; exits on stop, thesis break, or weekly rank > 25
+- Thesis: Rank 4 momentum with profitable growth. Break: guide cut, dilution.
+
+## 2026-12-07 — OPRT BUY
+- Shares: 31 @ $11.48 (Fri close $11.39, +0.8%)
+- Rank at pick: 8 | Sector: Financial
+- Catalyst / story: Q3 beat, FY26 outlook raised, first y/y revenue growth since Q4 2023. DE; 11/24 ABS is loan funding. Earnings 2027-02-25.
+- Stop: 25% trailing. No targets; exits on stop, thesis break, or weekly rank > 25
+- Thesis: Rank 8 with raised outlook. Break: guide cut, NCO spike, equity raise.
+
+## 2026-12-07 — midday: no trades
+- All 8 satellites (AMPL, ATRC, CBRL, CDNA, ELF, OPRT, RCEL, VIA) hold live 25% trailing stops (verified via Alpaca open orders); none fired, no slot opened, no refill. Own book -1.99% today vs IWM -1.12%. Bull positions (15% stops) not touched.
+- News check (VIA, RCEL, OPRT inline): nothing fresh. VIA results stale/junk (Q2 date, old lawsuit ads, a price inconsistent with Alpaca, ignored). RCEL latest is the CMS payment-code item already in the thesis. OPRT latest is the 11/30 ABS (loan funding, not dilution). No dilution, going-concern, guide cut or takeover found. No thesis break. VIA -14.8% vs entry is the stop's job. Others not searched (no flags).

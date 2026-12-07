@@ -19,4 +19,4 @@ These are **Fri 2026-12-04 settled closes** (`market_data.py macro`). The prior 
 
 **Week's shape:** a flat-to-up week for small caps, while large-cap growth wobbled (NQ fell sharply Wed premarket, Thu and Fri). VIX stayed under 22 all week. Small caps beat large caps by ~0.8 pts. Rocket's book +2.99% (+2.25 pts vs IWM). There is no bearish-cash thesis.
 
-**Week 50 calendar:** no held or incoming name reports before Feb 2027. Confirm the macro data dates at Monday's premarket (CPI is likely in the week of 12/07–12/11, FOMC is likely mid-December; **no entries on FOMC day**, rule 29).
+**Week 50 calendar (confirmed at Mon 12/07 premarket):** no held or incoming name reports before Feb 2027. **FOMC meets 12/08–12/09, with the decision Wed 12/09. Consensus expects a 25bp HIKE, so there are no entries Wednesday** (rule 29). **CPI is Thu 12/10.** The NFIB index and trade balance are Tue 12/08. Mon 12/07 premarket: VIX 22.02 live, RTY +0.04%, ES −0.11%, NQ −0.53% (live, not closes).
