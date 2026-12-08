@@ -33,14 +33,16 @@ After the swaps: HC = CDNA/RCEL/ATRC (full). Tech = AMPL/VIA. Financial = OPRT. 
 - **✅ Premarket re-check Mon 12/07 (04:20 ET):** `rank_screen.py` is still on **12/04 data** (686 eligible), the same file as Saturday's: RCEL 2, ATRC 4, OPRT 8 all gate OK, and the exits are still APPN 42, TXG 45, IOVA 162. News (1 search each): nothing new since Saturday. RCEL's latest is the Q3 beat-and-raise. ATRC's latest is the first dual-energy PFA/RFA patients. OPRT's latest is the 11/30 $372M ABS (loan funding) and the Unger board seat. No offering, going-concern, takeover or reverse split. **All 3 stay WATCHING.** VETOs logged 12/07: XNCR 3 (binary), SLN 5 (FAIL non-US HQ), CON 6 (HC cap).
 - **VIX at premarket: 22.02 LIVE** (21.67 close 12/04), between 22 and 25, so full size under the premarket rule (>25 half, >30 no new longs). `macro`'s footer says ">22 = pause new entries", which conflicts with CLAUDE.md. **market_open: re-read the VIX before buying and apply the routine's own gate.**
 - **⚠️ W50 calendar:** **FOMC decision Wed 12/09** (a 25bp HIKE is widely expected), so **no entries Wednesday** (rule 29). CPI is Thu 12/10. Monday's buys are not affected.
+- **Premarket Tue 12/08 (06:20 ET), 12/07 data, 648 eligible:** CDNA 1, RCEL 3, ATRC 5, VIA 8, ELF 13, OPRT 14, AMPL 20, **CBRL 25 (at the edge)**. All 8 held are ≤ 25, so 0 open slots and no picks or VETOs owed. The W50 entry count is 3/5. Not held in the top 8: XNCR 2 (binary), SLN 4 (FAIL non-US HQ), CERT 6 (HC, and HC is full), CON 7 (HC full). **Watch CBRL at the W50 review.** Non-HC refill pool if it decays: HGTY 9 (Financial), NIQ 12 (VERIFY HQ), COTY 17 (Cons Def), CRCT 18 (Tech).
 - VIA (held): CFO Clara Fain is stepping down, and Co-COO Alex Lavoie succeeds her effective 2027-03-02. This is a planned succession and not a thesis break.
 
 ### Held satellites — thesis cards (break = specific news, never price)
 - **CDNA** (4 @ $86.10, HC): Q3 rev +39%, 3rd straight guide raise. Patent appeal heard 11/09 (≈$96M): no ruling found yet. Break: guide cut, Medicare/LCD hit, equity raise.
-- **TXG** (6 @ $55.86, HC): **EXITING Mon 12/07 (rank 45).**
-- **IOVA** (44 @ $7.70, HC): **EXITING Mon 12/07 (rank 162).**
+- **RCEL** (21 @ $16.54, HC, bought 12/07): AVITA Medical. Q3 rev +53%, FY26 guide raised to $92–94M; CMS RECELL physician codes effective 1/1/27. Earnings 2027-02-11. Break: guide cut, equity raise, reimbursement reversal. ⚠️ **Search trap:** "RCEL" queries return Vericel (VCEL). Search "AVITA Medical".
+- **ATRC** (5 @ $63.68, HC, bought 12/07): AtriCure. Q3 rev +15%, profitable, FY26 guide $606–610M. Piper conference 12/01: open ablation up mid-teens YTD. Earnings 2027-02-16. Break: guide cut, dilution.
 - **AMPL** (20 @ $17.15, Tech): Q3 rev +25%, FY guide +1.9%. Break: guide cut, equity raise.
-- **APPN** (6 @ $51.73, Tech): **EXITING Mon 12/07 (rank 42).**
+- **OPRT** (31 @ $11.48, Financial, bought 12/07): Oportun. Q3 beat, FY26 outlook raised. The 11/30 $372M ABS is loan funding, not equity. Earnings 2027-02-25. Break: guide cut, NCO spike, equity raise.
+- ~~IOVA~~ (12/07 @ $7.22, −6.2%) · ~~TXG~~ (12/07 @ $59.78, +7.0%) · ~~APPN~~ (12/07 @ $56.21, +8.7%): rank decay at W49.
 - **VIA** (7 @ $48.44, Tech): Q3 beat 11/09, Q4 platform-rev guide +26–28%. Earnings 2027-02-26. Break: guide cut, dilution, secondary.
 - **ELF** (3 @ $111.06, Cons Def): FQ2 FY27 beat + raised FY outlook (11/04). Earnings 2027-02-03. Break: guide cut, dilution, tariff margin reset.
 - ~~CAKE~~ (rank decay 11/30 @ $110.49, −5.8%; $108.53 by 12/04, so the exit helped) · ~~INTA~~ (rank decay 11/30 @ $45.00, +3.1%; $47.69 by 12/04, so the exit cost ≈ 5 pts vs IWM).

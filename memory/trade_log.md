@@ -2433,3 +2433,6 @@ All: 25% trailing stop placed after fill. No targets; exits on stop, thesis brea
 
 ## 2026-12-07 — market_close: no trades
 - Held all 8 satellites (AMPL, ATRC, CBRL, CDNA, ELF, OPRT, RCEL, VIA), 92.4% of slice (floor met), all 25% stops live. No IWM held, target_core ≤ 0 → no rebalance. Own book -2.21% vs IWM -1.63%. VIA -14.8% vs entry is the stop's job. Bull positions not touched.
+
+## 2026-12-08 — market_close: no trades
+- Held all 8 satellites (AMPL, ATRC, CBRL, CDNA, ELF, OPRT, RCEL, VIA), 93.2% of slice (floor met), all 25% stops live. No IWM held, target_core ≤ 0 → no rebalance. Own book +1.35% vs IWM -0.35%. VIA -13.3% vs entry is the stop's job. Bull positions not touched.

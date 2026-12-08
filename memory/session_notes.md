@@ -3,6 +3,15 @@
 Running log of recent sessions. Keep the last 3–5 entries here.
 Archive entries older than 7 days to `memory/archive/session_notes_YYYY-MM.md` during weekly_review.
 
+## 2026-12-08 — PREMARKET (Tuesday, Week 50 day 2) — 8 held, 0 open slots; all held ≤ 25 (CBRL exactly 25); FOMC decision Wed
+
+- Book: 8 satellites (AMPL, ATRC, CBRL, CDNA, ELF, OPRT, RCEL, VIA), 92.4% of the $2,971 slice (12/07 close). No IWM, cash ~7.6%. **Floor met.** Weekly entries 3/5 (RCEL, ATRC, OPRT). Own book on 12/07 was −2.21% vs IWM −1.63%. Today's premarket figure (−0.19%) is not a result.
+- Holdings check (8 searches): no thesis breaks. VIA: planned CFO succession and the GovTech 100 list. AVITA (RCEL): latest is the Q3 beat-and-raise and the CMS codes. **Trap: an "RCEL" query returns Vericel (VCEL).** ATRC: Piper conference 12/01, nothing negative. OPRT: 11/30 ABS (loan funding) and the Unger board seat. CDNA: Evercore/Piper chats, still no appeal ruling. AMPL: Q3 and the UBS conference. ELF/CBRL not searched (both beat-and-raise in the last 5 weeks).
+- `rank_screen.py` (**12/07 data**, 648 eligible): CDNA 1, RCEL 3, ATRC 5, VIA 8, ELF 13, OPRT 14, AMPL 20, **CBRL 25**. 0 slots, so no picks and no VETOs owed. Saved `ledger/ranks/2026-12-07.csv`.
+- Macro (`macro`): **VIX closed 23.26 on 12/07 (22.43 live)**, between 22 and 25. No buys are planned, so the gate does not bind. RTY +0.14%, ES +0.31%, NQ +0.55% live. 10-yr 5.00%. IWM 271.44 (−1.58% 12/07). **The FOMC meeting starts today, with the decision Wed 12/09 at 2pm (a hike is expected), so no entries Wednesday. CPI Thu 12/10.** NFIB and trade balance are out today. 9 searches. No trades. No ntfy.
+
+---
+
 ## 2026-12-07 — PREMARKET (Monday, Week 50 day 1) — 3 rank-decay swaps confirmed: IOVA → RCEL, TXG → ATRC, APPN → OPRT; FOMC Wed
 
 - Book: 8 satellites (AMPL, APPN, CBRL, CDNA, ELF, IOVA, TXG, VIA), ~94% of the $3,004 slice (snapshot 11:20 UTC). No IWM, cash ~6% (pooled $544.72). **Floor met.** The W50 weekly entry cap resets to 0/5. Own-book "today" is a premarket print and is not recorded.
@@ -101,3 +110,7 @@ Archive entries older than 7 days to `memory/archive/session_notes_YYYY-MM.md` d
 - Snapshot synced. 8/8 satellites (AMPL, APPN, CBRL, CDNA, ELF, IOVA, TXG, VIA) each have a live 25% trailing stop; none fired. Own book +1.80% today vs IWM +0.97%; loss cap OK.
 - News check (8 inline searches): no offering, going-concern, guidance cut or other thesis break found. Search results were mostly stale/undated, so this is "nothing found", not a clean confirmation. VIA search resolved to Via Renewables preferred (VIASP), not clearly the held ticker, so it is unverified.
 - No exits, no new entries (no slot opened). No orders placed.
+
+## 2026-12-08 — midday: no trades
+- All 8 satellites (AMPL, ATRC, CBRL, CDNA, ELF, OPRT, RCEL, VIA) hold live 25% trailing stops (verified in Alpaca open orders); none fired, no slot opened, no refill. Own book +0.48% today vs IWM -0.71%. Bull positions not touched.
+- News (OPRT, VIA, ATRC inline): nothing fresh. OPRT result showed a $5.63 price inconsistent with Alpaca ($10.82), ignored as junk; VIA results were Dec-2025 stale; ATRC is at the Citizens conference only. No dilution, going-concern, guide cut or takeover found. VIA -13.0% vs entry is the stop's job.
