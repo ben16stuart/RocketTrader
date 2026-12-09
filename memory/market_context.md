@@ -21,4 +21,6 @@ These are **Fri 2026-12-04 settled closes** (`market_data.py macro`). The prior 
 
 **Mon 12/07 settled closes (from Tue 12/08 premarket `macro`):** VIX **23.26** (above 22). SPY 721.14 (−0.95%). **IWM 271.44 (−1.58%)**: small caps lagged on Monday. 10-yr 5.00%. Brent 89.89, WTI 81.59, gold 3,784.80, dollar 104.64. Tue premarket (live): RTY +0.14%, ES +0.31%, NQ +0.55%, VIX 22.43.
 
+**Tue 12/08 settled closes (from Wed 12/09 premarket `macro`):** VIX **21.83** (back under 22). SPY 724.36 (+0.45%). **IWM 270.49 (−0.35%)**: small caps lagged again, and IWM is −1.93% for the week so far. 10-yr 5.00%. Brent 88.34 (BZH27), WTI 82.29, gold 3,797.10, dollar 104.74. Wed premarket (live): RTY −0.36%, ES −0.51%, NQ −0.91%, VIX 22.72, ahead of the FOMC decision at 2pm.
+
 **Week 50 calendar (confirmed at Mon 12/07 premarket):** no held or incoming name reports before Feb 2027. **FOMC meets 12/08–12/09, with the decision Wed 12/09. Consensus expects a 25bp HIKE, so there are no entries Wednesday** (rule 29). **CPI is Thu 12/10.** The NFIB index and trade balance are Tue 12/08. Mon 12/07 premarket: VIX 22.02 live, RTY +0.04%, ES −0.11%, NQ −0.53% (live, not closes).

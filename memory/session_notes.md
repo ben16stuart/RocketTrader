@@ -3,6 +3,15 @@
 Running log of recent sessions. Keep the last 3–5 entries here.
 Archive entries older than 7 days to `memory/archive/session_notes_YYYY-MM.md` during weekly_review.
 
+## 2026-12-09 — PREMARKET (Wednesday, Week 50 day 3) — 8 held, 0 open slots; CBRL fell 25 → 51 (W50 review decides); FOMC today
+
+- Book: 8 satellites (AMPL, ATRC, CBRL, CDNA, ELF, OPRT, RCEL, VIA), ~93% of the $2,980 slice (snapshot 11:20 UTC). No IWM, cash ~7%. **Floor met.** Weekly entries 3/5 (RCEL, ATRC, OPRT). 12/08 close: own book +1.35% vs IWM −0.35%. Today's premarket figure (−0.47%) is not a result.
+- Holdings check (8 searches): no thesis breaks. CBRL: FQ1 beat-and-raise and the $0.25 dividend. One result quotes the old $180–200M guide, but the 8-K says $195–210M. CDNA: conferences only, still no appeal ruling. RCEL (searched as AVITA): Q3 and PermeaDerm data, nothing new. VIA: CFO succession and GovTech 100. ATRC: Piper conference. AMPL: Q3 and UBS conference. OPRT: ABS and board seat. ELF: "Bull of the Day", FQ2 beat-and-raise. No offering, going-concern, takeover or reverse split.
+- `rank_screen.py` (**12/08 data**, 643 eligible): CDNA 1, RCEL 2, VIA 7, ATRC 8, AMPL 10, ELF 13, OPRT 18, **CBRL 51** ⚠️. Rank decay is weekly, so the CBRL exit is decided Sat 12/12. Refill pool is in research_log. Saved `ledger/ranks/2026-12-08.csv`. 0 slots, so no picks and no VETOs owed.
+- Macro (`macro`): **VIX closed 21.83 on 12/08 (22.72 live).** No buys are planned, so the gate does not bind. RTY −0.36%, ES −0.51%, NQ −0.91% live. 10-yr 5.00%. IWM 270.49 (−0.35% 12/08), SPY 724.36 (+0.45%). **FOMC decision today at 2pm (a hike is expected), so no entries today. CPI Thu 12/10.** Calendar search skipped (it is already known). No trades. No ntfy.
+
+---
+
 ## 2026-12-08 — PREMARKET (Tuesday, Week 50 day 2) — 8 held, 0 open slots; all held ≤ 25 (CBRL exactly 25); FOMC decision Wed
 
 - Book: 8 satellites (AMPL, ATRC, CBRL, CDNA, ELF, OPRT, RCEL, VIA), 92.4% of the $2,971 slice (12/07 close). No IWM, cash ~7.6%. **Floor met.** Weekly entries 3/5 (RCEL, ATRC, OPRT). Own book on 12/07 was −2.21% vs IWM −1.63%. Today's premarket figure (−0.19%) is not a result.
