@@ -3,6 +3,15 @@
 Running log of recent sessions. Keep the last 3–5 entries here.
 Archive entries older than 7 days to `memory/archive/session_notes_YYYY-MM.md` during weekly_review.
 
+## 2026-12-10 — PREMARKET (Thursday, Week 50 day 4) — 8 held, 0 open slots; CBRL now rank 164 (W50 review decides); CPI today
+
+- Book: 8 satellites (AMPL, ATRC, CBRL, CDNA, ELF, OPRT, RCEL, VIA), ~93% of the $2,949 slice (snapshot 11:20 UTC). No IWM, cash ~7%. **Floor met.** Weekly entries 3/5 (RCEL, ATRC, OPRT, per trade_log). 12/09 close: own book −1.38% vs IWM +0.66%. Today's premarket print (+0.22%) is not a result.
+- Holdings check (8 searches): no thesis breaks, and nothing new since 12/09 (details in research_log).
+- `rank_screen.py` (**12/09 data**, 660 eligible): CDNA 2, RCEL 3, VIA 5, AMPL 9, ATRC 12, ELF 16, OPRT 18, **CBRL 164** ⚠️ (it was 25 → 51 → 164 over 3 days). Rank decay is weekly, so Sat 12/12 decides. KOD (HC, $7.5B) is new at #8, but HC is full. Saved `ledger/ranks/2026-12-09.csv`. 0 slots, so no picks and no VETOs owed.
+- Macro (`macro`): **VIX closed 20.73 on 12/09 (21.39 live).** RTY −0.60%, ES −0.48%, NQ −0.71% live. 10-yr 4.94% (12/09). IWM 272.44 (+0.72% 12/09). **CPI is today at 8:30 ET.** The calendar search was skipped (the date is already known, and no buys are planned). No trades. No ntfy.
+
+---
+
 ## 2026-12-09 — PREMARKET (Wednesday, Week 50 day 3) — 8 held, 0 open slots; CBRL fell 25 → 51 (W50 review decides); FOMC today
 
 - Book: 8 satellites (AMPL, ATRC, CBRL, CDNA, ELF, OPRT, RCEL, VIA), ~93% of the $2,980 slice (snapshot 11:20 UTC). No IWM, cash ~7%. **Floor met.** Weekly entries 3/5 (RCEL, ATRC, OPRT). 12/08 close: own book +1.35% vs IWM −0.35%. Today's premarket figure (−0.47%) is not a result.
