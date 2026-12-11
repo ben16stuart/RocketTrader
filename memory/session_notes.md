@@ -3,6 +3,15 @@
 Running log of recent sessions. Keep the last 3–5 entries here.
 Archive entries older than 7 days to `memory/archive/session_notes_YYYY-MM.md` during weekly_review.
 
+## 2026-12-11 — PREMARKET (Friday, Week 50 day 5) — 8 held, 0 open slots; ELF slips to 28, CBRL 186 (W50 review decides both); VIX closed 26.23
+
+- Book: 8 satellites (AMPL, ATRC, CBRL, CDNA, ELF, OPRT, RCEL, VIA), ~92% of the $2,871 slice (snapshot 11:20 UTC). No IWM, cash ~8%. **Floor met.** Weekly entries 3/5 (RCEL, ATRC, OPRT). 12/10 close: own book −3.00% vs IWM −3.06% (broad sell-off: SPY −2.93%). Week to date: own book −5.16% vs IWM −4.22% (−0.95 pts).
+- Holdings check (8 searches): no thesis breaks; nothing new since 12/10 (details in research_log).
+- `rank_screen.py` (**12/10 data**, 582 eligible): RCEL 1, CDNA 3, VIA 4, AMPL 9, ATRC 18, OPRT 19, **ELF 28 ⚠️, CBRL 186 ⚠️**. Rank decay is weekly, so Sat 12/12 decides; likely 1–2 swaps Monday. Refill pool in research_log (HC full). Saved `ledger/ranks/2026-12-10.csv`. 0 slots, so no picks and no VETOs owed.
+- Macro (`macro`): **VIX closed 26.23 on 12/10 (25.74 live), above 25**, so any Monday buy is half size unless the open reads < 25. SPY 703.50 (−2.93%), IWM 264.13 (−3.05%) on 12/10. 10-yr 4.93%. Live: RTY −0.09%, ES +0.01%, NQ +0.11%; Brent 83.37 (−5.4%, rolled), WTI 77.26 (−5.7%). Today: UMich prelim sentiment 10:00 ET (1 search). No trades. No ntfy.
+
+---
+
 ## 2026-12-10 — PREMARKET (Thursday, Week 50 day 4) — 8 held, 0 open slots; CBRL now rank 164 (W50 review decides); CPI today
 
 - Book: 8 satellites (AMPL, ATRC, CBRL, CDNA, ELF, OPRT, RCEL, VIA), ~93% of the $2,949 slice (snapshot 11:20 UTC). No IWM, cash ~7%. **Floor met.** Weekly entries 3/5 (RCEL, ATRC, OPRT, per trade_log). 12/09 close: own book −1.38% vs IWM +0.66%. Today's premarket print (+0.22%) is not a result.
@@ -132,3 +141,6 @@ Archive entries older than 7 days to `memory/archive/session_notes_YYYY-MM.md` d
 ## 2026-12-08 — midday: no trades
 - All 8 satellites (AMPL, ATRC, CBRL, CDNA, ELF, OPRT, RCEL, VIA) hold live 25% trailing stops (verified in Alpaca open orders); none fired, no slot opened, no refill. Own book +0.48% today vs IWM -0.71%. Bull positions not touched.
 - News (OPRT, VIA, ATRC inline): nothing fresh. OPRT result showed a $5.63 price inconsistent with Alpaca ($10.82), ignored as junk; VIA results were Dec-2025 stale; ATRC is at the Citizens conference only. No dilution, going-concern, guide cut or takeover found. VIA -13.0% vs entry is the stop's job.
+
+## 2026-12-11 — midday: no trades
+- 8 satellites, all 25% stops live, none fired. Own book +1.29% vs IWM +0.73%. News searches junk/stale; no thesis break.

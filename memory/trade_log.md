@@ -2450,3 +2450,10 @@ All: 25% trailing stop placed after fill. No targets; exits on stop, thesis brea
 
 ## 2026-12-10 — market_close: no trades
 - Held all 8 satellites (AMPL, ATRC, CBRL, CDNA, ELF, OPRT, RCEL, VIA), 91.9% of slice (floor met), all 25% stops live. No IWM held, target_core ≤ 0 → no rebalance. Own book -3.00% vs IWM -3.06%. VIA -14.6% and CDNA -8.5% vs entry are the stop's job. Bull positions not touched.
+
+## 2026-12-11 — midday: no trades
+- All 8 satellites (AMPL, ATRC, CBRL, CDNA, ELF, OPRT, RCEL, VIA) hold live 25% trailing stops (verified via snapshot open orders); none fired, no slot opened, no refill. Own book +1.29% today vs IWM +0.73%. Bull positions not touched.
+- News check (VIA, AMPL inline): nothing usable. VIA resolved to Virgin Atlantic / old 8-K; AMPL quote ($9.83) doesn't match Alpaca ($18.37), ignored (rules 33/34). No dilution, going-concern, guide cut or takeover found. No thesis break. VIA -12.9% vs entry is the stop's job.
+
+## 2026-12-11 — market_close: no trades
+- Held all 8 satellites (AMPL, ATRC, CBRL, CDNA, ELF, OPRT, RCEL, VIA), 92.8% of slice (floor met), all 25% stops live. No IWM held, target_core ≤ 0 → no rebalance. Own book -0.35% vs IWM -0.20%. VIA -15.2% vs entry is the stop's job. Bull positions not touched.
