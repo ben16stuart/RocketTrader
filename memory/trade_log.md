@@ -2457,3 +2457,7 @@ All: 25% trailing stop placed after fill. No targets; exits on stop, thesis brea
 
 ## 2026-12-11 — market_close: no trades
 - Held all 8 satellites (AMPL, ATRC, CBRL, CDNA, ELF, OPRT, RCEL, VIA), 92.8% of slice (floor met), all 25% stops live. No IWM held, target_core ≤ 0 → no rebalance. Own book -0.35% vs IWM -0.20%. VIA -15.2% vs entry is the stop's job. Bull positions not touched.
+
+## 2026-12-12 — weekly_review (W50): no trades
+- Week: 6 trades (12/07), 3 closed: IOVA −$21.12 (−0.25R), TXG +$23.52 (+0.28R), APPN +$26.88 (+0.35R). Realized +$29.28, win rate 2/3. Book −5.40% vs IWM −4.55%.
+- Rank decay (12/11 data): ELF 27, CBRL 186 > 25 → Mon 12/14 REPLACE CBRL → APPN (#13, 6 sh), ELF → MTW (#24, 14 sh). VIX closed 23.25 → full size; re-read the VIX at the open. See research_log W51.

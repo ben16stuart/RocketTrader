@@ -295,3 +295,32 @@
 
 ---
 
+
+## Archived at W50 review (2026-12-12)
+
+## 2026-11-28 — WEEKLY REVIEW (Week 48, Saturday) — Grade B−; satellites 86.5% avg; 2 rank-decay swaps Monday
+
+- Book **+6.60%** vs IWM +6.69% (**−0.10 pts**, ≈ +$180). Since 10/6 +7.00 pts. Since 7/20 +7.50 pts. Floor met 4/4 sessions (avg 86.5%; Thu closed).
+- 1 closed trade: PAYS +7.7% (+$27, +0.31R, rank decay). It then ran to $11.15 (+10.4% after the exit vs IWM ≈ +3%), so this exit cost money. No stops fired.
+- Ledger: Signal is unchanged from W47 (w=5, t +0.49). BUY 20d +1.94% (9 names) vs VETO −6.97% (10); twins 20d 70th pct. EXIT 10d −8.12% (6). Nothing at its bar. **No change.**
+- Rank (11/27 data, 716 eligible): CDNA 2, TXG 5, IOVA 6, CBRL 13 (earnings 12/02), APPN 15, AMPL 18, **CAKE 38, INTA 77 → replace Mon: CAKE → ELF #14, INTA → VIA #10.** Both are DE with no S-1/S-3/424B since 10/25. The ELF 8-K 5.02 (11/16) is read: the CAO was named principal accounting officer and the CFO stays. Benign, CLOSED. **NIQ #12 is Irish plc, a hard VETO.**
+- VIX closed **23.81** (11/27), under 25, so full size: ELF 3 sh, VIA 7 sh. Re-read the VIX at the open.
+
+---
+
+## 2026-11-30 — PREMARKET (Monday, Week 49 day 1) — 8 held, 2 slots opening (CAKE, INTA rank decay) → VIA #10 + ELF #14 confirmed, full size
+
+- Book: 8 satellites (AMPL, APPN, CAKE, CBRL, CDNA, INTA, IOVA, TXG), ~87% of the $2,905 slice. IWM 0.33 sh. **Floor met.** Weekly entries 0/5. Own book "today" +0.91% vs IWM +0.47% is from **premarket prints**, so it is not recorded as a result.
+- Holdings check (6 searches; CAKE and INTA exit today): no thesis breaks. IOVA's "equity raise plan, −14.9%" result is undated. EDGAR (11/30) shows **no S-3/424B** since 10/15 (only 8-Ks on 10/29 and 11/05, a 10-Q, a 13G and Form 4s), so it is ✅ CLOSED as a stale item. The CBRL results are the **Dec 2025** FQ1 print; its earnings are **Tue 12/02**. CDNA has no appeal ruling. TXG, AMPL and APPN returned only stale items.
+- `rank_screen.py` (**11/27 data** again, 715 eligible): CDNA 2, TXG 5, IOVA 6, CBRL 13, APPN 15, AMPL 18, CAKE 38, INTA 77. That matches the W48 review exactly. **market_open: sell CAKE 3 + INTA 3 → buy VIA 7 + ELF 3** (see research_log W49 for the order and the re-check). Both are DE with no dilution filings (EDGAR JSON 11/30). The bearish news results are stale (VIA's post-IPO 2025 drop; ELF's FY25 Q3 Feb 2025 print).
+- VETOs logged: RCEL 1, ATRC 3, XNCR 7 (HC cap); ECO 4, SLN 8 (FAIL non-US HQ).
+- Macro (`macro`): **VIX 23.44 live**, under 25, so full size. RTY +0.43%, ES +0.52%, NQ +1.05% live. No major data today; ISM Manufacturing is likely Tue 12/01 and the jobs report Fri 12/04 (calendar unconfirmed). No trades. No ntfy.
+- Reconciliation is ✅ balanced, and **STT is no longer in the account** (snapshot 11/30). The "STT UNATTRIBUTED" carry-forward line is ✅ CLOSED (rule 39).
+
+---
+
+## 2026-11-30 — midday
+- 8 satellites (AMPL, APPN, CBRL, CDNA, ELF, IOVA, TXG, VIA) all have live 25% trailing stops; none fired. Satellite floor met (92.2%). Book -0.98% today vs IWM -0.01%.
+- News check on all 8: search returned only stale/undated items (prices quoted didn't match live), no dated thesis break. IOVA hit mentions an "equity raise plan"/governance drop but price cited ($5.00) is far below live $7.06, so it is old. No action. Worth a filings look at the close if IOVA weakens further (-8.3% from entry).
+- No slot opened, no trades, no ntfy.
+

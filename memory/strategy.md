@@ -179,6 +179,10 @@ median ADV (46) · issuer filing over any secondary source (57b/65) · 8-K Item 
 - 🧪 **Ledger W49 (no change):** Signal 5d top 8 +1.25% / 9–25 −0.33% / 26+ −0.03% (w=6); top8−26+ +1.28%, **t +0.49**. 10d w=3 (t +0.42), 20d w=1. **Bar not met.**
   Judgment: BUY 5d +0.77% (22 names), 10d +1.82%, **20d +0.61% (13)**; VETO 20d **−8.25% (12 names)**; EXIT 10d −4.99% (10), 20d −12.69% (4). Twins: 5d 64th, 10d 75th, **20d 61st (n=13)**: chance.
   Vetoes keep helping (VETO < BUY at ≥ 10 names), so there is nothing to loosen. Edge-of-band churn tally: INTA (+5.4 pts vs IWM after its 5-session hold) and PAYS (+7). 2 names against the early exit; bar ≥ 10. **No change.**
+- 🧪 **Ledger W50 (no change):** Signal 5d top 8 +1.60% / 9–25 +0.16% / 26+ +0.13% (w=7); top8−26+ +1.47%, **t +0.67**. 10d w=3 (t +0.42), 20d w=1. **Bar not met.**
+  Judgment: BUY 5d +0.73% (25 names), 10d +1.51%, **20d +1.13% (15)**; VETO 20d **−6.17% (15)**; EXIT 10d −2.59% (13), 20d −6.04% (6). Twins: 5d 66th, 10d 70th, **20d 67th (n=15)**: chance.
+  Vetoes keep helping (VETO < BUY at ≥ 10 names), so there is nothing to loosen. Edge-of-band churn tally (exits held < 10 sessions) stays at 2 (INTA, PAYS). APPN is a near miss: held 11 sessions, sold at rank 42 on 12/07, back at 13 by 12/11 and re-bought 12/14. **No change.**
+  🧪 **TESTING (W50): buying the session after a spike.** ATRC was ranked #4 on a +23.9% Friday (Edwards paused a rival device) and bought Monday at $63.68. It closed the week at $59.12. Hypothesis: picks whose last settled bar moved ≥ +15% underperform over the next 10 days. Tally: 1 name; bar ≥ 10 distinct names at 10d/20d. Until then, the premarket names the cause of any ±15% bar on the card (advisory). **No change to selection.**
 - ✅ **Ruled W44: the cap gate is entry-only.** CLAUDE.md's exits are stop / thesis break / rank >25 / below 200d. Selling the #1 name for growing past $10B would sell a winner for winning. (TXG drifted back to $9.1B anyway.)
 
 - 32a: RARE held 9/25, 9/28, 9/29 with the stop <2% away; recovered to +0.9%. First data point positive.
