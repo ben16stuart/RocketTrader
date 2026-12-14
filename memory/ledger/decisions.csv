@@ -85,3 +85,14 @@ date,time,sym,decision,rank,reason
 2026-12-07,07:46,RCEL,BUY,2,"Q3 +53% rev, FY26 guide raised, CMS codes final; DE, no offering"
 2026-12-07,07:46,ATRC,BUY,4,"Q3 rev +15%, GM +180bp, profitable; DE, no offering"
 2026-12-07,07:46,OPRT,BUY,8,"Q3 beat, FY26 outlook raised, first y/y rev growth; DE, ABS is loan funding"
+2026-12-14,04:22,XNCR,VETO,2,"sector cap: Healthcare at 3 (CDNA, RCEL, ATRC held); XENITH-UC interim also pending ~year-end"
+2026-12-14,04:22,XERS,VETO,5,"sector cap: Healthcare at 3 (CDNA, RCEL, ATRC held)"
+2026-12-14,04:22,SLN,VETO,6,gate FAIL non-US HQ (United Kingdom)
+2026-12-14,04:22,PEPG,VETO,7,"sector cap: Healthcare at 3 (CDNA, RCEL, ATRC held)"
+2026-12-14,04:22,NIQ,VETO,10,"non-US incorporation (Irish plc, EDGAR L2)"
+2026-12-14,04:22,RSKD,VETO,11,"non-US incorporation (Israel, EDGAR L3)"
+2026-12-14,04:22,COTY,VETO,22,"judgment: -17% on 12/10 with no dated cause, near $3 floor, strategic-review outcome due by year-end"
+2026-12-14,07:46,CBRL,EXIT,186,rank decay 186 > 25 at W50 review
+2026-12-14,07:46,ELF,EXIT,27,rank decay 27 > 25 at W50 review
+2026-12-14,07:46,APPN,BUY,13,"Re-entry: Q3 NRR 120%, no offering; Tech sector"
+2026-12-14,07:46,MTW,BUY,24,"Q3 rev +10.9%, FY guide raised; no S-1/S-3"

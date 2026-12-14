@@ -20,3 +20,5 @@ These are **Fri 2026-12-11 settled closes** (`market_data.py macro`). The prior 
 **Week's shape:** a risk-off week. IWM fell on Mon (−1.58%) and Tue (−0.35%), bounced on FOMC Wednesday (+0.72%), then fell −3.05% on CPI Thursday as SPY lost −2.93%. Small caps trailed large caps by ~1.4 pts. The VIX peaked at a 26.23 close on 12/10. Rocket's book fell −5.40% (−0.85 pts vs IWM). There is no bearish-cash thesis: this was a broad drawdown, not a small-cap-specific break.
 
 **Week 51 calendar:** no held or incoming name reports before Feb 2027. Macro events (retail sales, PMIs, etc.) are not confirmed. Monday's premarket confirms the calendar with one search. Note that XNCR's blinded XENITH-UC interim ("around year-end 2026") is not held.
+
+**Mon 12/14 premarket (live, NOT closes):** VIX 23.61, RTY +0.35% and ES +0.28% (rolled to H27, corrected), NQ +0.08%, Brent 85.94, gold 3,705.60. **Week 51 calendar confirmed:** **Wed 12/16** has Nov retail sales, industrial production and the flash Dec PMIs (the busiest day); PPI is also this week; **Fri 12/18 is quarterly triple witching** (index rebalancing flows, expect volume noise into the close). No FOMC or CPI this week.

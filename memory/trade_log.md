@@ -2461,3 +2461,33 @@ All: 25% trailing stop placed after fill. No targets; exits on stop, thesis brea
 ## 2026-12-12 — weekly_review (W50): no trades
 - Week: 6 trades (12/07), 3 closed: IOVA −$21.12 (−0.25R), TXG +$23.52 (+0.28R), APPN +$26.88 (+0.35R). Realized +$29.28, win rate 2/3. Book −5.40% vs IWM −4.55%.
 - Rank decay (12/11 data): ELF 27, CBRL 186 > 25 → Mon 12/14 REPLACE CBRL → APPN (#13, 6 sh), ELF → MTW (#24, 14 sh). VIX closed 23.25 → full size; re-read the VIX at the open. See research_log W51.
+
+## 2026-12-14 — CBRL SELL (rank decay)
+- 5 @ ~$66.80 (entry $67.16, ≈ -0.5%). Rank 186 > 25 at W50 review. Trailing stop cancelled first.
+
+## 2026-12-14 — ELF SELL (rank decay)
+- 3 @ ~$117.20 (entry $111.06, ≈ +5.5%). Rank 27 > 25 at W50 review. Trailing stop cancelled first.
+
+## 2026-12-14 — APPN BUY
+- Shares: 6 @ $56.80
+- Rank at pick: 13 | Sector: Tech
+- Catalyst / story: re-entry; Q3 net ARR expansion 120%, no S-1/S-3/424B, only insider Form 4s
+- Stop: 25% trailing (~$42.60). No targets; exits on stop, thesis break, or weekly rank > 25
+- Thesis: Rank back to 13 after 12/07 rank-decay exit. Break: guide cut, equity raise.
+
+## 2026-12-14 — MTW BUY
+- Shares: 15 @ ~$23.19 fill (quote 22.90) | Sector: Industrials | Rank 24
+- Catalyst / story: Q3 rev +10.9%, FY guide raised; no S-1/S-3/424B
+- Stop: 25% trailing (~$17.40). No targets; exits on stop, thesis break, or weekly rank > 25
+- Thesis: Systematic momentum pick; rank 24 is on the exit line so may churn. Break: guide cut, dilution.
+- Note: first stop placed on partial fill (5/13); cancelled and replaced for full 6/15.
+
+## 2026-12-14 — market_open: 2 replacements
+- Funded from sale proceeds, no IWM sale needed. VIX 23.24 → full size.
+
+## 2026-12-14 — midday: no trades
+- All 8 satellites (AMPL, APPN, ATRC, CDNA, MTW, OPRT, RCEL, VIA) hold live 25% trailing stops (verified via snapshot open orders); none fired, no slot opened, no refill. Own book +0.49% today vs IWM -0.36%. Floor met (93.3%). Bull positions not touched.
+- News check (VIA, OPRT inline): nothing usable. VIA results were stale or ambiguous; OPRT resolved to OppFi (OPFI), wrong company (rules 33/34). No dilution, going-concern, guide cut or takeover found. No thesis break. VIA -15.3% and OPRT -9.1% vs entry are the stop's job.
+
+## 2026-12-14 — market_close: no further trades
+- Held all 8 satellites (AMPL, APPN, ATRC, CDNA, MTW, OPRT, RCEL, VIA), 93.5% of slice (floor met), all 25% stops live. No IWM held, target_core ≤ 0 → no rebalance. Own book +0.71% vs IWM -0.70%. VIA -13.3% and OPRT -9.1% vs entry are the stop's job. Bull positions not touched.

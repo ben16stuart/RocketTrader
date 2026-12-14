@@ -3,6 +3,15 @@
 Running log of recent sessions. Keep the last 3–5 entries here.
 Archive entries older than 7 days to `memory/archive/session_notes_YYYY-MM.md` during weekly_review.
 
+## 2026-12-14 — PREMARKET (Monday, Week 51 day 1) — 2 rank-decay swaps confirmed: CBRL → APPN (#13), ELF → MTW (#24); retail sales + PMIs Wed
+
+- Book: 8 satellites (AMPL, ATRC, CBRL, CDNA, ELF, OPRT, RCEL, VIA), ~93% of the $2,859 slice (snapshot 11:20 UTC). No IWM, cash ~7%. **Floor met.** The W51 weekly entry cap resets to 0/5. Own-book "today" is a premarket print and is not recorded.
+- Holdings check (6 searches; CBRL/ELF exiting, so skipped): no thesis breaks. CDNA: JPM conference (Jan) announced 12/10. AVITA (RCEL): nothing after the Q3 card. VIA: planned CFO transition (3/2/27). AMPL: UBS conference and one upgrade. ATRC: Piper 12/01. OPRT: Noble conference 12/16. No offering, going-concern, takeover or reverse split.
+- `rank_screen.py` is still on **12/11 data** (same as the W50 review; 577 eligible): RCEL 1, CDNA 3, VIA 4, AMPL 8, ATRC 15, OPRT 23, ELF 27, CBRL 186. **APPN 13 and MTW 24 re-checked:** `eligibility` PASS. EDGAR since Saturday: APPN filed only Form 4s/144s; MTW nothing since its 10-Q on 11/04. No S-1/S-3/424B. **Both WATCHING for 9:35.** VETOs logged: XNCR 2, XERS 5, PEPG 7 (HC cap), SLN 6 (FAIL), NIQ 10, RSKD 11 (non-US incorporation), COTY 22 (judgment).
+- Macro (`macro`): **VIX 23.61 live (23.25 close 12/11) → full size**; market_open re-reads it. RTY +0.35%, ES +0.28% (both rolled to the H27 contracts and corrected), NQ +0.08% live. 10-yr 4.88%. Brent 85.94 (+1.4%). **Calendar: Wed 12/16 has retail sales, industrial production and the flash PMIs; PPI is this week; Fri 12/18 is triple witching.** No FOMC/CPI. 10 searches. No trades. No ntfy.
+
+---
+
 ## 2026-12-12 — WEEKLY REVIEW (Week 50, Saturday) — Grade C+; satellites 92.6% avg; 2 rank-decay swaps Monday
 
 - Book **−5.40%** vs IWM −4.55% (**−0.85 pts**). Since 10/6 +8.07 pts. Since 7/20 +8.51 pts. Floor met 5/5 sessions (avg 92.6%).
