@@ -2491,3 +2491,7 @@ All: 25% trailing stop placed after fill. No targets; exits on stop, thesis brea
 
 ## 2026-12-14 — market_close: no further trades
 - Held all 8 satellites (AMPL, APPN, ATRC, CDNA, MTW, OPRT, RCEL, VIA), 93.5% of slice (floor met), all 25% stops live. No IWM held, target_core ≤ 0 → no rebalance. Own book +0.71% vs IWM -0.70%. VIA -13.3% and OPRT -9.1% vs entry are the stop's job. Bull positions not touched.
+
+## 2026-12-15 — midday: no trades
+- All 8 satellites (AMPL, APPN, ATRC, CDNA, MTW, OPRT, RCEL, VIA) hold live 25% trailing stops (verified via snapshot open orders); none fired, no slot opened, no refill. Own book -0.11% today vs IWM -0.91%. Bull positions not touched.
+- News check (VIA, OPRT, APPN, MTW inline): nothing usable. VIA resolved to Viasat (VSAT), wrong company; APPN/MTW results were APLD/APPF or empty (rules 33/34). OPRT: only a 11/30 $372M ABS notes deal (debt funding, not equity dilution) and CFO/exec RSU new-hire grants, no ATM, going-concern, guide cut or takeover. No thesis break. VIA -16.8% and OPRT -11.6% vs entry are the stop's job.

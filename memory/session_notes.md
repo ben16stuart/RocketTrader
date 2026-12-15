@@ -3,6 +3,29 @@
 Running log of recent sessions. Keep the last 3–5 entries here.
 Archive entries older than 7 days to `memory/archive/session_notes_YYYY-MM.md` during weekly_review.
 
+## 2026-12-15 — MARKET_CLOSE — DID NOT RUN [automated fallback, no LLM]
+
+The market_close routine produced no output: Claude session limit (resets 3pm (America/Denver)). It failed before doing any work: nothing was executed.
+A no-LLM fallback (`scripts/degraded_close.py`) ran instead. It placed **no orders** and touched no file except this note and `portfolio_state.md`.
+
+- **Done by the fallback:** portfolio snapshot synced, books reconciled, automated ntfy summary sent, memory commit and push attempted (the ntfy states the result).
+- **NOT done today:** stop review, core rebalance, fill logging in `trade_log.md`, lessons, and tomorrow's research priorities. Broker-side stops were unaffected.
+- Day (as of 13:58 MST): -1.53% (-$44) vs IWM -1.71%. Satellites 92.9% (floor 50% ✅) | Core 0.0% | Cash 7.1% of slice.
+- Books vs broker: ✅ Balanced.
+- Orders today: none.
+- Stops armed: AMPL, APPN, ATRC, CDNA, MTW, OPRT, RCEL, VIA.
+- Rebalance drift, informational and NOT executed: IWM $0 vs target $0 -> in band. The core rebalance only runs at `market_close`, so it is still owed if outside the band.
+
+---
+## 2026-12-15 — PREMARKET (Tuesday, Week 51 day 2) — 8 held, 0 open slots, no thesis breaks; PPI 8:30 today; VIX closed 24.61
+
+- Book: 8 satellites (AMPL, APPN, ATRC, CDNA, MTW, OPRT, RCEL, VIA), ~93.5% of the $2,855 slice (snapshot 11:20 UTC). No IWM, cash ~6.5%. **Floor met.** Weekly entries 2/5. Mon 12/14 close: own book +0.71% vs IWM −0.89%. Week to date +1.50 pts.
+- Holdings check (9 searches + EDGAR JSON): **no thesis breaks.** RCEL's 12/14 8-K is a board swap. OPRT's 12/08 8-K and 12/09 S-8 cover new-exec inducement RSUs, not an offering. The rest show Form 4/144 filings, conference appearances, or nothing.
+- `rank_screen.py` (**12/14 data**, 567 eligible): RCEL 1, CDNA 3, VIA 4, AMPL 6, APPN 9, ATRC 13, OPRT 21, MTW 23. All ≤ 25. Saved `ledger/ranks/2026-12-14.csv`. 0 slots, so no picks and no VETOs owed. Refill pool (HC/Tech full): CBC 30 (Financial) and EXPO 34 (Industrials), both unvetted. See research_log.
+- Macro (`macro`): **VIX closed 24.61 on 12/14** (23.85 live). That is under 25 (full size), but by only 0.39. Any routine placing a BUY re-reads it. RTY +0.33%, ES +0.47% live (H27, corrected). **PPI today at 8:30 ET.** Wed: retail sales/PMIs. Fri: triple witching. 10 searches. No trades. No ntfy.
+
+---
+
 ## 2026-12-14 — PREMARKET (Monday, Week 51 day 1) — 2 rank-decay swaps confirmed: CBRL → APPN (#13), ELF → MTW (#24); retail sales + PMIs Wed
 
 - Book: 8 satellites (AMPL, ATRC, CBRL, CDNA, ELF, OPRT, RCEL, VIA), ~93% of the $2,859 slice (snapshot 11:20 UTC). No IWM, cash ~7%. **Floor met.** The W51 weekly entry cap resets to 0/5. Own-book "today" is a premarket print and is not recorded.
@@ -83,3 +106,6 @@ Archive entries older than 7 days to `memory/archive/session_notes_YYYY-MM.md` d
 - `memory/archive/session_notes_2026-07.md` — July 2026
 - `memory/archive/session_notes_2026-06.md` — June 2026
 - `memory/archive/session_notes_may2026.md` — May 2026
+
+## 2026-12-15 — midday: no trades
+- 8 satellites, all 25% stops live, none fired, no refill. Own book -0.11% vs IWM -0.91%. News check inline (VIA/OPRT/APPN/MTW): no thesis break (see trade_log).

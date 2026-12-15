@@ -22,3 +22,6 @@ These are **Fri 2026-12-11 settled closes** (`market_data.py macro`). The prior 
 **Week 51 calendar:** no held or incoming name reports before Feb 2027. Macro events (retail sales, PMIs, etc.) are not confirmed. Monday's premarket confirms the calendar with one search. Note that XNCR's blinded XENITH-UC interim ("around year-end 2026") is not held.
 
 **Mon 12/14 premarket (live, NOT closes):** VIX 23.61, RTY +0.35% and ES +0.28% (rolled to H27, corrected), NQ +0.08%, Brent 85.94, gold 3,705.60. **Week 51 calendar confirmed:** **Wed 12/16** has Nov retail sales, industrial production and the flash Dec PMIs (the busiest day); PPI is also this week; **Fri 12/18 is quarterly triple witching** (index rebalancing flows, expect volume noise into the close). No FOMC or CPI this week.
+
+**Mon 12/14 settled closes (from Tue 12/15 premarket `macro`):** **VIX 24.61** (up from 23.25, **under 25 by only 0.39**), 10-yr 4.86%, **SPY 697.43 (−1.11%), IWM 260.92 (−0.89%)**. A second risk-off day, and the own book still finished +0.71%.
+**Tue 12/15 premarket (live, NOT closes):** VIX 23.85, RTY +0.33%, ES +0.47%, NQ +0.49% (all rolled to H27 and corrected), Brent 82.50 (−0.96%, rolled), gold 3,722.70. **Today, 8:30 ET: Nov PPI** (confirmed, one search). Wed 12/16: retail sales, IP, flash PMIs. Fri 12/18: triple witching.
