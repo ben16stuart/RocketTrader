@@ -3,6 +3,15 @@
 Running log of recent sessions. Keep the last 3–5 entries here.
 Archive entries older than 7 days to `memory/archive/session_notes_YYYY-MM.md` during weekly_review.
 
+## 2026-12-16 — PREMARKET (Wednesday, Week 51 day 3) — 8 held, 0 open slots, no thesis breaks; retail sales/IP/flash PMIs today; VIX 24.67 live
+
+- Book: 8 satellites (AMPL, APPN, ATRC, CDNA, MTW, OPRT, RCEL, VIA), 93.4% of the $2,821 slice (snapshot 11:20 UTC). No IWM, cash 6.6%. **Floor met.** Weekly entries 2/5. **Tue 12/15 close (snapshot): own book −0.92% vs IWM −1.66%.** Week to date −0.48% vs IWM −2.53% (+2.05 pts).
+- ⚠️ **Yesterday's market_close did not run** (session limit). The fallback placed no orders. Nothing is owed: there were no fills, no stop fired, and IWM target ≤ 0 means no rebalance.
+- Holdings check (8 searches): **no thesis breaks.** RCEL was added to the Russell 2000 effective 12/14. OPRT presents at Noble today. Everything else is conferences or known items (see research_log).
+- `rank_screen.py` is still on **12/14 data** (the 12/15 bar was dropped as a feed gap). Every held name is ≤ 25: RCEL 1, CDNA 3, VIA 4, AMPL 6, APPN 9, ATRC 13, OPRT 21, MTW 23. Saved `ledger/ranks/2026-12-14.csv` (overwrote it, same data). 0 slots, so no picks and no VETOs are owed.
+- Macro (`macro`): **VIX 24.67 live; the last close yfinance has is 24.61 (12/14), still under 25 but within 0.4.** The 12/15 VIX/SPY/IWM closes were not in the feed yet. RTY +0.22%, ES +0.56%, NQ +0.96% live (rolled to H27, corrected). Brent 82.77, gold 3,670 (−1.8%). **Today: Nov retail sales, IP and flash PMIs** (known, so the calendar search was skipped). Fri: triple witching. 8 searches. No trades. No ntfy.
+
+---
 ## 2026-12-15 — MARKET_CLOSE — DID NOT RUN [automated fallback, no LLM]
 
 The market_close routine produced no output: Claude session limit (resets 3pm (America/Denver)). It failed before doing any work: nothing was executed.

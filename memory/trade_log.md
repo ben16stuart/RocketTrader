@@ -2495,3 +2495,10 @@ All: 25% trailing stop placed after fill. No targets; exits on stop, thesis brea
 ## 2026-12-15 — midday: no trades
 - All 8 satellites (AMPL, APPN, ATRC, CDNA, MTW, OPRT, RCEL, VIA) hold live 25% trailing stops (verified via snapshot open orders); none fired, no slot opened, no refill. Own book -0.11% today vs IWM -0.91%. Bull positions not touched.
 - News check (VIA, OPRT, APPN, MTW inline): nothing usable. VIA resolved to Viasat (VSAT), wrong company; APPN/MTW results were APLD/APPF or empty (rules 33/34). OPRT: only a 11/30 $372M ABS notes deal (debt funding, not equity dilution) and CFO/exec RSU new-hire grants, no ATM, going-concern, guide cut or takeover. No thesis break. VIA -16.8% and OPRT -11.6% vs entry are the stop's job.
+
+## 2026-12-16 — midday: no trades
+- All 8 satellites (AMPL, APPN, ATRC, CDNA, MTW, OPRT, RCEL, VIA) hold live 25% trailing stops (verified in snapshot open orders); none fired, no slot opened, no refill. Own book +0.66% today vs IWM +0.29%. Bull positions not touched.
+- News check (VIA, OPRT inline, 2 searches): VIA resolved to Veritone (VERI), wrong company (rules 33/34). OPRT: only the 12/10 CFO/exec RSU inducement grants and the earlier $372M ABS deal; no ATM, going-concern, guide cut or takeover. No thesis break. VIA -20.4% and OPRT -14.2% vs entry are the stop's job.
+
+## 2026-12-16 — market_close: no trades
+- Held all 8 satellites (AMPL, APPN, ATRC, CDNA, MTW, OPRT, RCEL, VIA), 93.2% of slice (floor met), all 25% stops live. No IWM held, target_core ≤ 0 → no rebalance. Own book +1.38% vs IWM +0.86%. VIA -20.8% and OPRT -13.2% vs entry are the stop's job. Bull positions not touched.
