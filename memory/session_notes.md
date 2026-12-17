@@ -3,6 +3,14 @@
 Running log of recent sessions. Keep the last 3–5 entries here.
 Archive entries older than 7 days to `memory/archive/session_notes_YYYY-MM.md` during weekly_review.
 
+## 2026-12-17 — PREMARKET (Thursday, Week 51 day 4) — 8 held, 0 open slots, no thesis breaks; ⚠️ MTW dropped from the ranker on volume (W51 review decides); VIX closed 23.77
+
+- Book: 8 satellites (AMPL, APPN, ATRC, CDNA, MTW, OPRT, RCEL, VIA), ~93% of the $2,859 slice (snapshot 11:20 UTC). No IWM, cash ~7%. **Floor met.** Weekly entries 2/5. **Wed 12/16 close: own book +1.38% vs IWM +0.86%.** Week to date +1.16% vs IWM −1.72% (+2.89 pts).
+- Holdings check (8 searches): **no thesis breaks.** CDNA presented AlloHeme ASH data (12/15, positive, not binary). Everything else is known items (see research_log).
+- `rank_screen.py` on **fresh 12/16 data** (537 eligible): RCEL 1, VIA 2, CDNA 3, AMPL 5, APPN 7, ATRC 11, OPRT 21. **MTW is flagged "NOT ELIGIBLE (volume < 300k)" by the ranker, while `eligibility` shows a 395k average (PASS).** The two use different volume windows. Rank decay is weekly, so **Saturday's W51 review must decide MTW** (replace Monday if the ranker still excludes it). Saved `ledger/ranks/2026-12-16.csv`. 0 slots, so no picks and no VETOs are owed.
+- Macro (`macro`): **VIX closed 23.77 (12/16)**, 21.96 live. SPY +1.10%, IWM +0.77% on 12/16. RTY +0.59%, ES +1.28%, NQ +1.93% live (H27, corrected). Brent 86.11. Today: housing starts/permits, claims, BoE/ECB. Fri: triple witching. 9 searches. No trades. No ntfy.
+
+---
 ## 2026-12-16 — PREMARKET (Wednesday, Week 51 day 3) — 8 held, 0 open slots, no thesis breaks; retail sales/IP/flash PMIs today; VIX 24.67 live
 
 - Book: 8 satellites (AMPL, APPN, ATRC, CDNA, MTW, OPRT, RCEL, VIA), 93.4% of the $2,821 slice (snapshot 11:20 UTC). No IWM, cash 6.6%. **Floor met.** Weekly entries 2/5. **Tue 12/15 close (snapshot): own book −0.92% vs IWM −1.66%.** Week to date −0.48% vs IWM −2.53% (+2.05 pts).

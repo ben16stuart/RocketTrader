@@ -2502,3 +2502,7 @@ All: 25% trailing stop placed after fill. No targets; exits on stop, thesis brea
 
 ## 2026-12-16 — market_close: no trades
 - Held all 8 satellites (AMPL, APPN, ATRC, CDNA, MTW, OPRT, RCEL, VIA), 93.2% of slice (floor met), all 25% stops live. No IWM held, target_core ≤ 0 → no rebalance. Own book +1.38% vs IWM +0.86%. VIA -20.8% and OPRT -13.2% vs entry are the stop's job. Bull positions not touched.
+
+## 2026-12-17 — midday: no trades
+- All 8 satellites (AMPL, APPN, ATRC, CDNA, MTW, OPRT, RCEL, VIA) hold live 25% trailing stops (verified in snapshot open orders); none fired, no slot opened, no refill. Own book +2.05% today vs IWM +2.05%. Satellites 94.1% (floor met). Bull positions not touched.
+- News check (VIA, OPRT inline, 2 searches): VIA: 12/03 CFO transition (Fain steps down, Lavoie succeeds 3/2/27), Downtowner acquisition; no ATM, going-concern, guide cut or takeover, so not a thesis break. OPRT: only the 11/30 $372M ABS (debt) and 12/10 RSU inducement grants. VIA -19.0% and OPRT -10.8% vs entry are the stop's job.
