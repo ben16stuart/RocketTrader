@@ -2513,3 +2513,6 @@ All: 25% trailing stop placed after fill. No targets; exits on stop, thesis brea
 ## 2026-12-18 — midday: no trades
 - All 8 satellites (AMPL, APPN, ATRC, CDNA, MTW, OPRT, RCEL, VIA) hold live 25% trailing stops. CDNA's stop (2eba575a, hwm 91.26, stop 68.445) was absent from the snapshot's open-orders table but live at the broker: a trailing_stop re-place returned 403 "available 0, held_for_orders 4". Check `GET /v2/orders?symbols=X` before concluding a stop is missing. None fired, no slot opened, no refill. Own book +1.70% today vs IWM +1.16%. Bull positions not touched.
 - News check (VIA, OPRT inline, 2 searches): VIA returned only the Sept 2025 IPO (stale); OPRT query resolved to Open Lending/LPRO, wrong company (Oportun is OPRT; rules 33/34). Nothing usable, no thesis break. VIA -14.8% and OPRT -3.2% vs entry are the stop's job.
+
+## 2026-12-18 — market_close: no trades
+- Held all 8 satellites (AMPL, APPN, ATRC, CDNA, MTW, OPRT, RCEL, VIA), 94.3% of slice (floor met), all 25% stops live (CDNA's verified at broker at midday). No IWM held, target_core ≤ 0 → no rebalance. Own book +0.65% vs IWM +0.64%. VIA -13.0% and OPRT -7.1% vs entry are the stop's job. Bull positions not touched.
