@@ -3,6 +3,14 @@
 Running log of recent sessions. Keep the last 3–5 entries here.
 Archive entries older than 7 days to `memory/archive/session_notes_YYYY-MM.md` during weekly_review.
 
+## 2026-12-18 — PREMARKET (Friday, Week 51 day 5) — 8 held, 0 open slots, no thesis breaks; ⚠️ MTW dropped by the ranker for a 2nd day (W51 review decides); VIX closed 20.38
+
+- Book: 8 satellites (AMPL, APPN, ATRC, CDNA, MTW, OPRT, RCEL, VIA), **94.7%** of the $2,904 slice (snapshot 11:20 UTC). No IWM, cash 5.3%. **Floor met.** Weekly entries 2/5. **Thu 12/17 close: own book +2.71% vs IWM +2.36%.** Week to date **+3.58% vs IWM +0.58% (+3.00 pts)** (snapshot).
+- Holdings check (8 searches): **no thesis breaks.** Only known items (see research_log).
+- `rank_screen.py` on **fresh 12/17 data** (588 eligible): RCEL 1, VIA 2, APPN 5, CDNA 6, AMPL 8, ATRC 18, OPRT 21. **MTW "NOT ELIGIBLE (volume < 300k)" again**; `eligibility` still passes it. Saturday's W51 review decides. Refill pool: COTY 12 is the first non-capped name (standing judgment VETO), then EXPO 26 and CBC 35 (unvetted). 0 slots, so no picks and no VETOs are owed.
+- Macro (`macro`): **VIX closed 20.38 (12/17)**, 20.87 live → full size. **SPY +3.30%, IWM +2.47% on 12/17.** RTY −0.07%, ES −0.24%, NQ −0.52% live (H27, corrected; naive % flipped sign). Brent 86.89, gold 3,669 (−1.8%). **Today: quarterly triple witching + index rebalance** (known, so the calendar search was skipped). 8 searches. No trades. No ntfy.
+
+---
 ## 2026-12-17 — PREMARKET (Thursday, Week 51 day 4) — 8 held, 0 open slots, no thesis breaks; ⚠️ MTW dropped from the ranker on volume (W51 review decides); VIX closed 23.77
 
 - Book: 8 satellites (AMPL, APPN, ATRC, CDNA, MTW, OPRT, RCEL, VIA), ~93% of the $2,859 slice (snapshot 11:20 UTC). No IWM, cash ~7%. **Floor met.** Weekly entries 2/5. **Wed 12/16 close: own book +1.38% vs IWM +0.86%.** Week to date +1.16% vs IWM −1.72% (+2.89 pts).
