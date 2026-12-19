@@ -2516,3 +2516,7 @@ All: 25% trailing stop placed after fill. No targets; exits on stop, thesis brea
 
 ## 2026-12-18 — market_close: no trades
 - Held all 8 satellites (AMPL, APPN, ATRC, CDNA, MTW, OPRT, RCEL, VIA), 94.3% of slice (floor met), all 25% stops live (CDNA's verified at broker at midday). No IWM held, target_core ≤ 0 → no rebalance. Own book +0.65% vs IWM +0.64%. VIA -13.0% and OPRT -7.1% vs entry are the stop's job. Bull positions not touched.
+
+## 2026-12-19 — weekly_review (W51): no trades
+- Week: 4 trades (12/14), 2 closed. **Fill correction (Alpaca `filled_avg_price`; the 12/14 lines above quoted "~" prices):** CBRL 5 @ **$66.63** (not ~$66.80) → −$2.65, −0.8%, −0.03R; ELF 3 @ **$117.01** (not ~$117.20) → +$17.85, +5.4%, +0.21R. APPN 6 @ $56.80 and MTW 15 @ $23.19 confirmed. Realized +$15.20, win rate 1/2. Book +3.71% vs IWM +1.35% (+2.36 pts).
+- Rank decay (12/18 data): MTW 82, OPRT 35 > 25 → Mon 12/21 REPLACE MTW → EXPO (#20, 3 sh), OPRT → SBC (#32, 54 sh); alternate ARHS #34. VIX closed 17.39 → full size. See research_log W52.

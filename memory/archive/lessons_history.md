@@ -756,3 +756,7 @@ Also archived at W44 (retired-checklist selection rules, advisory since 10/17; m
 
 ## Archived 2026-12-12 (W50 review)
 - **W46 (11/09–11/13):** B. Book **+1.61%** vs IWM +1.41% (**+0.20 pts**). Satellites **103.2%**, 0/5 breaches. 2 rank-decay exits (CLDT +12%, PD −5%), both about neutral afterwards. **A correction must be written where the next routine reads.** The W45 review closed two false filing claims in session_notes. The midday/close routines copy `trade_log.md`, so they repeated the claims 9 times and added a third false one ("REPL earnings 11/13"; EDGAR shows no filing). Close a false claim with a dated ✅ CLOSED line in trade_log *and* research_log. Lets through: nothing; it closes the copy-forward path.
+
+
+# Archived at the W51 review (2026-12-19)
+- **W47 (11/16–11/20):** B. Book **−5.80%** vs IWM −7.54% (**+1.74 pts**). Satellites **92.4%**, 0/5 breaches. The Monday rotation paid (exits −7.1% avg after sale vs buys −2.0%). **A gate written in one routine does not bind the others.** The VIX rule (>25 half, >30 no new longs) lives only in premarket.md. Friday's premarket died (Mac slept), and midday refilled GTLB's slot with APPN at full size with VIX > 30 (close 35.89) and without the EDGAR incorporation check (DE, verified 11/21). Any routine that places a BUY reads the live VIX and applies 25/30 itself, and does the EDGAR check itself, whether or not premarket ran. Lets through: exits and rank-decay sells, which are never VIX-gated.

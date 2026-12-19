@@ -60,3 +60,56 @@ Archived from `memory/session_notes.md` at weekly reviews. Oldest first.
 - All 8 satellites (AMPL, ATRC, CBRL, CDNA, ELF, OPRT, RCEL, VIA) hold live 25% trailing stops (verified in Alpaca open orders); none fired, no slot opened, no refill. Own book +0.48% today vs IWM -0.71%. Bull positions not touched.
 - News (OPRT, VIA, ATRC inline): nothing fresh. OPRT result showed a $5.63 price inconsistent with Alpaca ($10.82), ignored as junk; VIA results were Dec-2025 stale; ATRC is at the Citizens conference only. No dilution, going-concern, guide cut or takeover found. VIA -13.0% vs entry is the stop's job.
 
+
+
+---
+
+# Archived at W51 review (2026-12-19)
+
+## 2026-12-11 — PREMARKET (Friday, Week 50 day 5) — 8 held, 0 open slots; ELF slips to 28, CBRL 186 (W50 review decides both); VIX closed 26.23
+
+- Book: 8 satellites (AMPL, ATRC, CBRL, CDNA, ELF, OPRT, RCEL, VIA), ~92% of the $2,871 slice (snapshot 11:20 UTC). No IWM, cash ~8%. **Floor met.** Weekly entries 3/5 (RCEL, ATRC, OPRT). 12/10 close: own book −3.00% vs IWM −3.06% (broad sell-off: SPY −2.93%). Week to date: own book −5.16% vs IWM −4.22% (−0.95 pts).
+- Holdings check (8 searches): no thesis breaks; nothing new since 12/10 (details in research_log).
+- `rank_screen.py` (**12/10 data**, 582 eligible): RCEL 1, CDNA 3, VIA 4, AMPL 9, ATRC 18, OPRT 19, **ELF 28 ⚠️, CBRL 186 ⚠️**. Rank decay is weekly, so Sat 12/12 decides; likely 1–2 swaps Monday. Refill pool in research_log (HC full). Saved `ledger/ranks/2026-12-10.csv`. 0 slots, so no picks and no VETOs owed.
+- Macro (`macro`): **VIX closed 26.23 on 12/10 (25.74 live), above 25**, so any Monday buy is half size unless the open reads < 25. SPY 703.50 (−2.93%), IWM 264.13 (−3.05%) on 12/10. 10-yr 4.93%. Live: RTY −0.09%, ES +0.01%, NQ +0.11%; Brent 83.37 (−5.4%, rolled), WTI 77.26 (−5.7%). Today: UMich prelim sentiment 10:00 ET (1 search). No trades. No ntfy.
+
+---
+
+## 2026-12-10 — PREMARKET (Thursday, Week 50 day 4) — 8 held, 0 open slots; CBRL now rank 164 (W50 review decides); CPI today
+
+- Book: 8 satellites (AMPL, ATRC, CBRL, CDNA, ELF, OPRT, RCEL, VIA), ~93% of the $2,949 slice (snapshot 11:20 UTC). No IWM, cash ~7%. **Floor met.** Weekly entries 3/5 (RCEL, ATRC, OPRT, per trade_log). 12/09 close: own book −1.38% vs IWM +0.66%. Today's premarket print (+0.22%) is not a result.
+- Holdings check (8 searches): no thesis breaks, and nothing new since 12/09 (details in research_log).
+- `rank_screen.py` (**12/09 data**, 660 eligible): CDNA 2, RCEL 3, VIA 5, AMPL 9, ATRC 12, ELF 16, OPRT 18, **CBRL 164** ⚠️ (it was 25 → 51 → 164 over 3 days). Rank decay is weekly, so Sat 12/12 decides. KOD (HC, $7.5B) is new at #8, but HC is full. Saved `ledger/ranks/2026-12-09.csv`. 0 slots, so no picks and no VETOs owed.
+- Macro (`macro`): **VIX closed 20.73 on 12/09 (21.39 live).** RTY −0.60%, ES −0.48%, NQ −0.71% live. 10-yr 4.94% (12/09). IWM 272.44 (+0.72% 12/09). **CPI is today at 8:30 ET.** The calendar search was skipped (the date is already known, and no buys are planned). No trades. No ntfy.
+
+---
+
+## 2026-12-09 — PREMARKET (Wednesday, Week 50 day 3) — 8 held, 0 open slots; CBRL fell 25 → 51 (W50 review decides); FOMC today
+
+- Book: 8 satellites (AMPL, ATRC, CBRL, CDNA, ELF, OPRT, RCEL, VIA), ~93% of the $2,980 slice (snapshot 11:20 UTC). No IWM, cash ~7%. **Floor met.** Weekly entries 3/5 (RCEL, ATRC, OPRT). 12/08 close: own book +1.35% vs IWM −0.35%. Today's premarket figure (−0.47%) is not a result.
+- Holdings check (8 searches): no thesis breaks. CBRL: FQ1 beat-and-raise and the $0.25 dividend. One result quotes the old $180–200M guide, but the 8-K says $195–210M. CDNA: conferences only, still no appeal ruling. RCEL (searched as AVITA): Q3 and PermeaDerm data, nothing new. VIA: CFO succession and GovTech 100. ATRC: Piper conference. AMPL: Q3 and UBS conference. OPRT: ABS and board seat. ELF: "Bull of the Day", FQ2 beat-and-raise. No offering, going-concern, takeover or reverse split.
+- `rank_screen.py` (**12/08 data**, 643 eligible): CDNA 1, RCEL 2, VIA 7, ATRC 8, AMPL 10, ELF 13, OPRT 18, **CBRL 51** ⚠️. Rank decay is weekly, so the CBRL exit is decided Sat 12/12. Refill pool is in research_log. Saved `ledger/ranks/2026-12-08.csv`. 0 slots, so no picks and no VETOs owed.
+- Macro (`macro`): **VIX closed 21.83 on 12/08 (22.72 live).** No buys are planned, so the gate does not bind. RTY −0.36%, ES −0.51%, NQ −0.91% live. 10-yr 5.00%. IWM 270.49 (−0.35% 12/08), SPY 724.36 (+0.45%). **FOMC decision today at 2pm (a hike is expected), so no entries today. CPI Thu 12/10.** Calendar search skipped (it is already known). No trades. No ntfy.
+
+---
+
+## 2026-12-08 — PREMARKET (Tuesday, Week 50 day 2) — 8 held, 0 open slots; all held ≤ 25 (CBRL exactly 25); FOMC decision Wed
+
+- Book: 8 satellites (AMPL, ATRC, CBRL, CDNA, ELF, OPRT, RCEL, VIA), 92.4% of the $2,971 slice (12/07 close). No IWM, cash ~7.6%. **Floor met.** Weekly entries 3/5 (RCEL, ATRC, OPRT). Own book on 12/07 was −2.21% vs IWM −1.63%. Today's premarket figure (−0.19%) is not a result.
+- Holdings check (8 searches): no thesis breaks. VIA: planned CFO succession and the GovTech 100 list. AVITA (RCEL): latest is the Q3 beat-and-raise and the CMS codes. **Trap: an "RCEL" query returns Vericel (VCEL).** ATRC: Piper conference 12/01, nothing negative. OPRT: 11/30 ABS (loan funding) and the Unger board seat. CDNA: Evercore/Piper chats, still no appeal ruling. AMPL: Q3 and the UBS conference. ELF/CBRL not searched (both beat-and-raise in the last 5 weeks).
+- `rank_screen.py` (**12/07 data**, 648 eligible): CDNA 1, RCEL 3, ATRC 5, VIA 8, ELF 13, OPRT 14, AMPL 20, **CBRL 25**. 0 slots, so no picks and no VETOs owed. Saved `ledger/ranks/2026-12-07.csv`.
+- Macro (`macro`): **VIX closed 23.26 on 12/07 (22.43 live)**, between 22 and 25. No buys are planned, so the gate does not bind. RTY +0.14%, ES +0.31%, NQ +0.55% live. 10-yr 5.00%. IWM 271.44 (−1.58% 12/07). **The FOMC meeting starts today, with the decision Wed 12/09 at 2pm (a hike is expected), so no entries Wednesday. CPI Thu 12/10.** NFIB and trade balance are out today. 9 searches. No trades. No ntfy.
+
+---
+
+## 2026-12-07 — PREMARKET (Monday, Week 50 day 1) — 3 rank-decay swaps confirmed: IOVA → RCEL, TXG → ATRC, APPN → OPRT; FOMC Wed
+
+- Book: 8 satellites (AMPL, APPN, CBRL, CDNA, ELF, IOVA, TXG, VIA), ~94% of the $3,004 slice (snapshot 11:20 UTC). No IWM, cash ~6% (pooled $544.72). **Floor met.** The W50 weekly entry cap resets to 0/5. Own-book "today" is a premarket print and is not recorded.
+- Holdings check (5 searches; the 3 exiting names were skipped): no thesis breaks. CDNA: Evercore/Piper conference chats only, still no appeal ruling. AMPL: Q3 + UBS conference. VIA: **planned CFO succession** (Fain → Lavoie, eff. 2027-03-02), not a break. ELF: FQ2 beat-and-raise. CBRL: FQ1 beat-and-raise 12/02.
+- `rank_screen.py` is still on **12/04 data** (the same file as the W49 review; saved `ledger/ranks/2026-12-04.csv`). Exits are unchanged: APPN 42, TXG 45, IOVA 162. Picks RCEL 2, ATRC 4, OPRT 8 are gate OK, with 1 news search each and nothing new. **All 3 WATCHING for 9:35.** VETOs logged: XNCR 3 (binary), SLN 5 (FAIL non-US HQ), CON 6 (HC cap). So 3 open slots are filled after the exits, and every top-8 name is accounted for.
+- Macro (`macro`): **VIX 22.02 live** (21.67 close 12/04). Under 25, so full size under the premarket rule. ⚠️ The `macro` footer says ">22 = pause", which conflicts, so market_open must re-read and apply its own gate. RTY +0.04%, ES −0.11%, NQ −0.53% live. 10-yr 5.02% (12/04 close). **FOMC decision Wed 12/09 (a hike is expected), so no entries Wed. CPI Thu 12/10.** 9 searches. No trades. No ntfy.
+
+---
+
+## 2026-12-11 — midday: no trades
+- 8 satellites, all 25% stops live, none fired. Own book +1.29% vs IWM +0.73%. News searches junk/stale; no thesis break.
