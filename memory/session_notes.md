@@ -3,6 +3,20 @@
 Running log of recent sessions. Keep the last 3–5 entries here.
 Archive entries older than 7 days to `memory/archive/session_notes_YYYY-MM.md` during weekly_review.
 
+## 2026-12-21 — MARKET_CLOSE — held all 8; no trades at the close
+
+- Today: MTW → EXPO and OPRT → SBC (rank decay, filled at the open). Realized -$17.78. W52 entries 2/5.
+- Book: satellites 92.8% (floor met), no IWM, cash 7.2%. All 8 25% stops verified open at the broker. Own book +0.50% vs IWM +0.29%.
+- Next: VIA (-13%) is left to its stop. Thu 12/24 closes 1pm ET; Fri 12/25 closed.
+
+## 2026-12-21 — PREMARKET (Monday, Week 52 day 1) — 2 rank-decay swaps confirmed: MTW → EXPO (#20, 3 sh), OPRT → SBC (#32, 54 sh); Thu 12/24 1pm close
+
+- Book: 8 satellites (AMPL, APPN, ATRC, CDNA, MTW, OPRT, RCEL, VIA), ~94% of the $2,925 slice (snapshot 11:20 UTC). No IWM, cash ~6%. **Floor met.** W52 entry cap resets to 0/5. The snapshot's "own book TODAY" is Friday's print; not recorded.
+- Holdings check (6 searches; MTW/OPRT exiting, so skipped): **no thesis breaks.** RCEL: board change (Foley in, Curnock Cook out, effective 1/1/27). CDNA: ASH AlloHeme data, TD Cowen Buy initiation. APPN: Barclays conference (85% of new customers on the AI tier). AMPL, ATRC: nothing new. VIA: the known CFO transition.
+- `rank_screen.py` is still on **12/18 data** (613 eligible), the same ranks the W51 review used: RCEL 1, VIA 2, APPN 3, CDNA 5, AMPL 6, ATRC 17, OPRT 35, MTW 82. **EXPO 20 and SBC 32 re-checked:** `eligibility` PASS, both DE, no EDGAR filings since Friday, no S-1/S-3/424B. **EXPO's Friday close is $94.04, not the $93.00 in the review card (fixed); still 3 sh.** SBC: 18% float, ADV 301k (at the floor). **Both WATCHING for 9:35**, with ARHS #34 as the alternate. 18 VETOs logged (ranks 4–25: HC/Tech caps, SLN/LILAK/LILA non-US HQ, RSKD Israel, COTY judgment).
+- Macro (`macro`): **VIX 17.71 live (17.39 close 12/18) → full size.** RTY +0.24%, ES +0.42%, NQ +0.56% live (H27, corrected). Brent 88.06. **Thu 12/24 closes at 1pm ET, Fri 12/25 closed (confirmed).** 9 searches + EDGAR JSON. No trades. No ntfy.
+
+---
 ## 2026-12-19 — WEEKLY REVIEW (Week 51, Saturday) — Grade B+; satellites 93.7% avg; 2 rank-decay swaps Monday
 
 - Book **+3.71%** vs IWM +1.35% (**+2.36 pts**). Since 10/6 +10.58 pts. Since 7/20 +10.95 pts. Floor met 5/5 sessions (avg 93.7%).

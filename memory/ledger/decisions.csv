@@ -96,3 +96,25 @@ date,time,sym,decision,rank,reason
 2026-12-14,07:46,ELF,EXIT,27,rank decay 27 > 25 at W50 review
 2026-12-14,07:46,APPN,BUY,13,"Re-entry: Q3 NRR 120%, no offering; Tech sector"
 2026-12-14,07:46,MTW,BUY,24,"Q3 rev +10.9%, FY guide raised; no S-1/S-3"
+2026-12-21,04:22,XERS,VETO,4,HC sector cap: RCEL/CDNA/ATRC held
+2026-12-21,04:22,XNCR,VETO,7,HC sector cap: RCEL/CDNA/ATRC held; XENITH-UC interim pending ~year-end
+2026-12-21,04:22,COTY,VETO,8,"judgment: Goldman Sell, $3.61 within 20% of $3 floor, strategic-review outcome due by year-end (event within 10 trading days)"
+2026-12-21,04:22,SLN,VETO,9,gate FAIL non-US HQ (UK)
+2026-12-21,04:22,GDYN,VETO,10,Tech sector cap: VIA/APPN/AMPL held
+2026-12-21,04:22,RSKD,VETO,11,non-US incorporation (Israel) + Tech cap
+2026-12-21,04:22,BOX,VETO,12,Tech sector cap
+2026-12-21,04:22,CERT,VETO,13,HC sector cap
+2026-12-21,04:22,LILAK,VETO,14,gate FAIL non-US HQ (Bermuda)
+2026-12-21,04:22,LILA,VETO,15,gate FAIL non-US HQ (Bermuda)
+2026-12-21,04:22,BLKB,VETO,16,Tech sector cap
+2026-12-21,04:22,EPAM,VETO,18,Tech sector cap
+2026-12-21,04:22,PCTY,VETO,19,Tech sector cap
+2026-12-21,04:22,ALRM,VETO,21,Tech sector cap
+2026-12-21,04:22,AZTA,VETO,22,HC sector cap
+2026-12-21,04:22,HAE,VETO,23,HC sector cap
+2026-12-21,04:22,INTA,VETO,24,Tech sector cap
+2026-12-21,04:22,BILL,VETO,25,Tech sector cap
+2026-12-21,07:46,MTW,EXIT,82,rank decay 82 > 25 at W51 review
+2026-12-21,07:46,OPRT,EXIT,35,rank decay 35 > 25 at W51 review
+2026-12-21,07:46,EXPO,BUY,20,"Q3 rev +18% beat, guide raised; DE, no dilution"
+2026-12-21,07:46,SBC,BUY,32,"Industrials/aesthetic clinic franchisor; DE, no takedown, shelf only"

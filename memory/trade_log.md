@@ -2520,3 +2520,30 @@ All: 25% trailing stop placed after fill. No targets; exits on stop, thesis brea
 ## 2026-12-19 — weekly_review (W51): no trades
 - Week: 4 trades (12/14), 2 closed. **Fill correction (Alpaca `filled_avg_price`; the 12/14 lines above quoted "~" prices):** CBRL 5 @ **$66.63** (not ~$66.80) → −$2.65, −0.8%, −0.03R; ELF 3 @ **$117.01** (not ~$117.20) → +$17.85, +5.4%, +0.21R. APPN 6 @ $56.80 and MTW 15 @ $23.19 confirmed. Realized +$15.20, win rate 1/2. Book +3.71% vs IWM +1.35% (+2.36 pts).
 - Rank decay (12/18 data): MTW 82, OPRT 35 > 25 → Mon 12/21 REPLACE MTW → EXPO (#20, 3 sh), OPRT → SBC (#32, 54 sh); alternate ARHS #34. VIX closed 17.39 → full size. See research_log W52.
+
+## 2026-12-21 — MTW SELL
+- Shares: 15 @ $23.41 (filled_avg_price). Entry $23.19 (+0.9%). Exit: rank decay 82 > 25 at W51 review. Stop cancelled first.
+
+## 2026-12-21 — OPRT SELL
+- Shares: 31 @ $10.80 (filled_avg_price). Entry $11.48 (−5.9%). Exit: rank decay 35 > 25 at W51 review. Stop cancelled first.
+
+## 2026-12-21 — EXPO BUY
+- Shares: 3 @ $94.78 (filled_avg_price; prior settled close $94.04, +0.8%)
+- Rank at pick: 20 | Sector: Industrials
+- Catalyst / story: Q3 rev +18.1% vs $155.5M consensus, FY26 guide + EBITDA margin raised
+- Stop: 25% trailing (~$71.09). No targets; exits on stop, thesis break, or weekly rank > 25
+- Thesis: Engineering/scientific consulting beat-and-raise, DE-incorporated, no S-1/S-3. VIX 17.3, full size.
+
+## 2026-12-21 — SBC BUY
+- Shares: 53 @ $6.55 (filled_avg_price; prior settled close $6.39, +2.5%)
+- Rank at pick: 32 (REPLACE OPRT) | Sector: Industrials (per ranker)
+- Catalyst / story: rank-driven; 12/17 8-K is director appointments; $20M buyback; S-3 shelf with no takedown
+- Stop: 25% trailing (~$4.91). No targets; exits on stop, thesis break, or weekly rank > 25
+- Thesis: Momentum rank 32 replacement; watch float 18% and ADV ~300k. Break: takedown, guide cut, holder sale.
+
+## 2026-12-21 — midday: no trades
+- All 8 satellites (AMPL, APPN, ATRC, CDNA, EXPO, RCEL, SBC, VIA) hold live 25% trailing stops (verified via `GET /v2/orders?status=open`); none fired, no slot opened, no refill. Own book -0.16% today vs IWM +0.01%. Bull positions not touched.
+- News check (SBC, EXPO inline, 2 searches): SBC (SBC Medical): shelf S-3 effective 12/30/25 with $20M buyback, 12/2026 director appointments and investor conferences; no takedown found, no thesis break. EXPO: nothing new (CEO small sale, UBS PT cut to $75 neutral); no dilution, guide cut or takeover. VIA -14.1% vs entry is the stop's job.
+
+## 2026-12-21 — market_close: no further trades
+- Held all 8 satellites (AMPL, APPN, ATRC, CDNA, EXPO, RCEL, SBC, VIA), 92.8% of slice (floor met), all 25% trailing stops verified open at the broker. No IWM held, target_core ≤ 0 → no rebalance; cash 7.2% (within buffer). Own book +0.50% vs IWM +0.29%. Since 7/20 +2.74% vs IWM -8.46% (+11.19 pts; picks +11.63, t +1.24). Realized today -$17.78 (MTW +$3.30, OPRT -$21.08). VIA -13% vs entry is the stop's job. Bull positions not touched.
