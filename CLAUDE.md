@@ -417,11 +417,17 @@ events are a hard veto.
 1. **Every premarket** saves the full ranking (`memory/ledger/ranks/<date>.csv`).
 2. **Every decision** is logged (`memory/ledger/decisions.csv`).
 3. **Every `weekly_review`** runs `python scripts/candidate_ledger.py score`
-   (writes `memory/ledger/scorecard.md`) and grades three things:
+   (writes `memory/ledger/scorecard.md`) and grades four things:
    - **Signal**: do top-8 names beat ranks 9–25, 26+ and IWM at 20 days?
    - **Judgment**: do BUYs beat VETOs? If VETO > BUY over ≥10 observations, your
      vetoes are costing money. Loosen the rule behind them, in writing.
    - **Picks**: do BUYs beat IWM at 20 days?
+   - **Book**: `python scripts/agent_performance.py` splits the gap vs IWM into *market
+     exposure* (what the book's beta alone earned) and *stock picks* (the rest). **Only stock
+     picks is skill; grade on it, never the raw gap.** A low-beta book "beats" a falling IWM and
+     lags a rising one without picking anything well. On 2026-12-02 Bull's +2.2 pts since 11/11
+     was called an improvement; it was beta 0.30 in a falling market, and the picks added ~0.
+     Quote the since-10/16 picks figure with its t. Read nothing into |t| < 2.
 4. **At most ONE change per week, and only with ledger numbers.** The score formula
    needs ≥ 6 non-overlapping 20-day windows (~6 months) and |t| ≥ 2 on the top-8-minus-26+ spread; a veto category needs ≥ 10 distinct names with 20-day results. Rows are not observations: the
    same names repeat daily (RESEARCH_GATES §1). The `strategy.md` changelog row

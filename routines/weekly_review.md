@@ -37,9 +37,14 @@ From `memory/trade_log.md`, calculate:
 - Total P&L this week
 - Average winner size vs average loser size (R-multiple)
 - IWM this week: `python scripts/market_data.py benchmark [MONDAY_DATE]`
-- **Rocket's own book vs IWM** (this week / since 10/6 / since 7/20): `python scripts/agent_performance.py`.
+- **Rocket's own book vs IWM** (this week / since 10/6 / since 10/16 / since 7/20): `python scripts/agent_performance.py`.
   Use these, never the snapshot's shared-account "since rebase" figure, which is the WHOLE
   account's return and identical for both agents.
+- **Market exposure vs stock picks** (the `└` line under each period of the same command). The gap vs IWM
+  has two parts: what the book's beta alone earned (*market*) and what the stocks did beyond it
+  (*picks*). **Grade on picks, never the raw gap.** A book with beta 1.2 beats IWM in any rally without
+  picking anything well; one with beta 0.7 "beats" a falling IWM the same way. Quote this week's split
+  and the since-10/16 split with its t in the review file. Read nothing into |t| < 2.
 
 ---
 
@@ -100,7 +105,8 @@ Look for patterns across the week's trades:
    - **Signal**: do top-8 names beat ranks 9–25 and IWM at 20 days?
    - **Judgment**: do BUYs beat VETOs? If VETO > BUY across ≥ 10 distinct names at 20d, name the veto category
      costing money and loosen it.
-   - **Picks**: do BUYs beat IWM at 20 days?
+   - **Picks**: do BUYs beat IWM at 20 days? And is the book's **stock-picks** figure since 10/16 positive,
+     with what t? (STEP 2's market-vs-picks split; the ledger cells above are raw, not beta-adjusted.)
 3. **Change at most ONE thing, and only with ledger evidence** (score formula: ≥ 6 non-overlapping 20-day windows (~6 months) and |t| ≥ 2 on the top-8-minus-26+ spread;
    a veto category: ≥ 10 distinct names with 20-day results). Quote `w` and `names` from the scorecard, never row counts.
    Also quote the **random-twin percentile**: only above the 95th is evidence of skill. Record it in `strategy.md`'s changelog **with the
@@ -187,6 +193,7 @@ python scripts/ntfy_notify.py \
   "Grade: [A/B/C/D/F]
 P&L: $[+/-XX.XX] | Win rate: X/X | Avg R: X.Xx
 IWM week: [+/-X.X%] | Rocket vs IWM: [+/-X.X%]
+Since 10/16: picks [+/-X.XX] pts · market [+/-X.XX] pts (beta X.XX, t +/-X.XX)
 Avg satellite deployment this week: XX% (floor 50%) | Sessions below floor: X/5
 
 $POSITIONS

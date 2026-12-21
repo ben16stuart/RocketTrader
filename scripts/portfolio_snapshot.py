@@ -76,7 +76,7 @@ def own_book_rows(agent, bench):
     Rocket, so they say nothing about either agent's own picks.
     """
     try:
-        from scripts.agent_performance import compute
+        from scripts.agent_performance import compute, split_text, REBUILD, RESET
         r = compute()
     except Exception as exc:
         return [f"| ⚠️ Own-book performance unavailable | {str(exc)[:60]} |"]
@@ -95,11 +95,19 @@ def own_book_rows(agent, bench):
                         + ("🚨 **HIT — no new positions today (never liquidate)**" if hit else "OK") + " |")
         except Exception:
             pass
-    for k, lab in (("since_rebase", "since 7/20"), ("since_reset", "since 10/6 (new rules)"), ("week", "this week")):
+    # Each gap is split into market exposure vs stock picks (2026-12-20): a low-beta book
+    # "beats" a falling benchmark without any skill. Grade on picks, never the raw gap.
+    periods = [("since_rebase", "since 7/20"), ("since_reset", "since 10/6 (new rules)")]
+    if REBUILD != RESET:
+        periods.append(("since_rebuild", f"since {REBUILD:%-m/%-d} (rank→judge)"))
+    periods.append(("week", "this week"))
+    for k, lab in periods:
         v = r.get(k)
         if v:
+            split = split_text(v, short=True)
             rows.append(f"| **{agent} own book {lab}** | **{100 * v['ret']:+.2f}%** vs {bench} "
-                        f"{100 * v['bench']:+.2f}% → **{100 * (v['ret'] - v['bench']):+.2f} pts** |")
+                        f"{100 * v['bench']:+.2f}% → **{100 * (v['ret'] - v['bench']):+.2f} pts**"
+                        + (f" = {split}" if split else "") + " |")
     return rows
 
 def build_snapshot() -> str:

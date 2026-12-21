@@ -43,6 +43,9 @@ PCT = {"Bull": 0.70, "Rocket": 0.30}
 BENCH = CORE[ME]
 REBASE = date(2026, 7, 20)        # shared-account rebase: returns are measured from this close
 RESET = date(2026, 10, 6)         # new rules for both agents (Bull rank->judge; Rocket uncapped IWM)
+REBUILD = {"Bull": date(2026, 10, 6), "Rocket": date(2026, 10, 16)}[ME]   # this agent's rank->judge start
+BETA_MIN_DAYS = 20                # fit beta on the period itself only with at least this many days...
+BETA_TRAIL_DAYS = 40              # ...otherwise use the book's beta over the last 40 trading days
 SIB_DIR = os.path.join(os.path.dirname(REPO), "RocketTrader" if IS_BULL else "OpusTrader")
 
 
@@ -202,11 +205,15 @@ def compute():
                          acct_pnl=eq.iloc[i] - eq.iloc[i - 1], both_pnl=pb + pr))
     df = pd.DataFrame(rows).set_index("day")
 
+    trail = df.tail(BETA_TRAIL_DAYS)
+
     def period(since):
         sub = df[df.index > since]
         if sub.empty:
             return None
-        return dict(ret=(1 + sub.ret).prod() - 1, bench=(1 + sub.bench).prod() - 1, days=len(sub))
+        out = dict(ret=(1 + sub.ret).prod() - 1, bench=(1 + sub.bench).prod() - 1, days=len(sub))
+        out.update(market_vs_picks(sub, trail, out["ret"], out["bench"]))
+        return out
 
     monday = today - timedelta(days=today.weekday())
     last = df.iloc[-1]
@@ -215,12 +222,59 @@ def compute():
         agent=ME, bench=BENCH, asof=df.index[-1], live=live,
         today=dict(ret=last.ret, bench=last.bench, pnl=last.pnl),
         week=period(monday - timedelta(days=3)) if df.index[-1] >= monday else None,
-        since_reset=period(RESET), since_rebase=period(REBASE),
+        since_reset=period(RESET), since_rebase=period(REBASE), since_rebuild=period(REBUILD),
         coverage=expl, unattributed=sorted(unattributed),
         fills=fills, owner=owner,
         fills_today=fills[(fills.day == df.index[-1]) & fills.sym.map(lambda s: owner.get(s) == ME)] if len(fills) else fills,
         daily=df,
     )
+
+
+def market_vs_picks(sub, trail, ret, bench):
+    """Split the gap vs the benchmark into market exposure and stock picks (added 2026-12-20).
+
+    Why: the 2026-12-02 review called Bull's +2.2 pts since 11/11 an improvement. Its
+    book (KO, JNJ, MRK, CVX, V, MA) had a beta of 0.30 to SPY while SPY fell 4.3%, so
+    low market exposure explained all of it and the picks added about nothing. The raw
+    gap cannot tell those apart.
+
+      beta    slope of the book's daily return on the benchmark's daily return
+      market  (beta - 1) x benchmark move: what the exposure alone gained or lost vs the benchmark
+      picks   gap - market: what the stocks did beyond their exposure. Only this is skill.
+      picks_t t-stat of the daily intercept. Read nothing into |t| < 2.
+
+    Periods under BETA_MIN_DAYS borrow the trailing-40-day beta and get no t.
+    """
+    own = len(sub) >= BETA_MIN_DAYS
+    fit = sub if own else trail
+    n = len(fit)
+    x, y = fit.bench, fit.ret
+    sxx = ((x - x.mean()) ** 2).sum()
+    if n < BETA_MIN_DAYS or not sxx:
+        return dict(beta=None)
+    beta = float(((x - x.mean()) * (y - y.mean())).sum() / sxx)
+    market = (beta - 1) * bench
+    out = dict(beta=beta, market=market, picks=(ret - bench) - market,
+               beta_basis="period" if own else "trailing", picks_t=None)
+    if own:
+        alpha = y.mean() - beta * x.mean()
+        s = ((y - alpha - beta * x) ** 2).sum() / (n - 2)
+        se = (s * (1 / n + x.mean() ** 2 / sxx)) ** 0.5
+        out["picks_t"] = float(alpha / se) if se else None
+    return out
+
+
+def split_text(v, short=False):
+    """'market +2.13 · picks -7.00 (t -0.83, beta 0.68)' for one period dict, or '' if no beta."""
+    if not v or v.get("beta") is None:
+        return ""
+    if v["beta_basis"] == "period":
+        basis = f"t {v['picks_t']:+.2f}, beta {v['beta']:.2f}" + ("" if short else f" over these {v['days']} days")
+    else:
+        basis = f"beta {v['beta']:.2f}, last {BETA_TRAIL_DAYS}d" + ("" if short else "; too few days here for a t")
+    if short:
+        return f"market {100 * v['market']:+.2f} · picks {100 * v['picks']:+.2f} ({basis})"
+    return (f"market exposure {100 * v['market']:+.2f} pts · stock picks {100 * v['picks']:+.2f} pts ({basis})")
 
 
 def pct(x, nd=2):
@@ -233,12 +287,19 @@ def main():
     a = ap.parse_args()
     r = compute()
     print(f"{r['agent']} vs {r['bench']} — as of {r['asof']}{' (live)' if r['live'] else ''}")
-    for k, lab in (("today", "Today"), ("week", "This week"), ("since_reset", f"Since {RESET:%m/%d} (new rules)"),
-                   ("since_rebase", f"Since {REBASE:%m/%d} (rebase)")):
+    periods = [("today", "Today"), ("week", "This week"), ("since_reset", f"Since {RESET:%m/%d} (new rules)")]
+    if REBUILD != RESET:
+        periods.append(("since_rebuild", f"Since {REBUILD:%m/%d} (rank→judge)"))
+    periods.append(("since_rebase", f"Since {REBASE:%m/%d} (rebase)"))
+    for k, lab in periods:
         v = r[k]
         if v:
             print(f"  {lab:26s} {r['agent']} {pct(v['ret']):>8s}   {r['bench']} {pct(v['bench']):>8s}   "
                   f"diff {100 * (v['ret'] - v['bench']):+.2f} pts")
+            if split_text(v):
+                print(f"      └ {split_text(v)}")
+    print(f"  market exposure = what the book's beta alone earned vs {r['bench']}; stock picks = the rest.\n"
+          f"  Grade on stock picks, never the raw diff, and read nothing into |t| < 2.")
     print(f"  attribution coverage: {pct(r['coverage'], 1)} of account P&L explained by Bull+Rocket fills"
           + (f"  ⚠️ unattributed: {', '.join(r['unattributed'])}" if r['unattributed'] else ""))
     if a.days:

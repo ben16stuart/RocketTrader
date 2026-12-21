@@ -27,6 +27,11 @@
 > weekly-cap counter now counts Rocket's "SYM BUY" headers (it read 0/5 with 2 bought); `price` handles several
 > tickers; `trailing_stop` refuses < 25%; personal-information rule in CLAUDE.md.
 
+> **2026-12-20 measurement change (no strategy change):** the gap vs IWM is now split into *market exposure*
+> (beta) and *stock picks* by `agent_performance.py`, the snapshot rows and weekly_review STEP 2/5/8. Grade on picks.
+> Rocket's lead is picks, not exposure: since 10/16 gap +10.57 pts = market −0.24 + **picks +10.81** (t +1.17,
+> beta 1.18). Bull's apparent 11/11–12/02 improvement was beta 0.30 in a falling market, which is why this exists.
+
 
 Last updated: 2026-10-10 (W41 review). **The binding constraint is still THROUGHPUT, specifically the
 SUPPLY of dated catalysts inside $50M–$2B.** Satellites averaged 8.8% (W39), 21.0% (W40), **0.0% (W41)**.
