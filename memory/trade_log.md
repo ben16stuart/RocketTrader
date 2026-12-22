@@ -2535,7 +2535,7 @@ All: 25% trailing stop placed after fill. No targets; exits on stop, thesis brea
 - Thesis: Engineering/scientific consulting beat-and-raise, DE-incorporated, no S-1/S-3. VIX 17.3, full size.
 
 ## 2026-12-21 — SBC BUY
-- Shares: 53 @ $6.55 (filled_avg_price; prior settled close $6.39, +2.5%)
+- Shares: 53 @ $6.55 (filled_avg_price; prior settled close $6.46, +1.4%; corrected 12/22, $6.39 was the 12/17 close)
 - Rank at pick: 32 (REPLACE OPRT) | Sector: Industrials (per ranker)
 - Catalyst / story: rank-driven; 12/17 8-K is director appointments; $20M buyback; S-3 shelf with no takedown
 - Stop: 25% trailing (~$4.91). No targets; exits on stop, thesis break, or weekly rank > 25
@@ -2547,3 +2547,10 @@ All: 25% trailing stop placed after fill. No targets; exits on stop, thesis brea
 
 ## 2026-12-21 — market_close: no further trades
 - Held all 8 satellites (AMPL, APPN, ATRC, CDNA, EXPO, RCEL, SBC, VIA), 92.8% of slice (floor met), all 25% trailing stops verified open at the broker. No IWM held, target_core ≤ 0 → no rebalance; cash 7.2% (within buffer). Own book +0.50% vs IWM +0.29%. Since 7/20 +2.74% vs IWM -8.46% (+11.19 pts; picks +11.63, t +1.24). Realized today -$17.78 (MTW +$3.30, OPRT -$21.08). VIA -13% vs entry is the stop's job. Bull positions not touched.
+
+## 2026-12-22 — midday: no trades
+- All 8 satellites (AMPL, APPN, ATRC, CDNA, EXPO, RCEL, SBC, VIA) hold live 25% trailing stops (verified via `GET /v2/orders?status=open`); no orders closed today, no slot opened, no refill. Own book -0.30% today vs IWM -0.95% (12:15 ET). Bull positions not touched.
+- News check (8 searches, one per holding): no offering, ATM, going-concern, failed trial, guide cut or takeover surfaced. Seen: CDNA inducement RSUs and ASH data; RCEL board change; SBC $50M S-3 shelf, no new takedown found; VIA CFO transition. VIA -13.6% vs entry is the stop's job.
+
+## 2026-12-22 — market_close: no trades
+- Held all 8 satellites (AMPL, APPN, ATRC, CDNA, EXPO, RCEL, SBC, VIA), 92.1% of slice (floor met), all 25% stops open. No IWM held, no rebalance. Own book -0.61% vs IWM -0.69%. Bull positions not touched.

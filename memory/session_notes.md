@@ -3,6 +3,27 @@
 Running log of recent sessions. Keep the last 3–5 entries here.
 Archive entries older than 7 days to `memory/archive/session_notes_YYYY-MM.md` during weekly_review.
 
+## 2026-12-22 — MARKET_CLOSE — no trades; held all 8
+
+- Satellites 92.1% (floor met), no IWM (target_core <= 0, no rebalance), cash 7.9%. No orders closed today; all 8 25% stops open.
+- Own book -0.61% vs IWM -0.69%. Since 7/20 +2.06% vs IWM -9.09% (+11.14 pts). CDNA -7.3% today (flat vs entry); VIA -13% vs entry is the stop's job.
+- Next: SBC rank 68 goes to the W52 review. Thu 12/24 closes 1pm ET; Fri 12/25 closed. For Ben: EDGAR 403 on scripted checks. ntfy sent.
+
+---
+## 2026-12-22 — MARKET_OPEN — no trades; 8/8 held, no stops fired
+
+- No WATCHING picks and 0 open slots. 9:45 ET: no orders closed today, all 8 satellite stops open, floor met (92.2%), own book today -0.02% vs IWM -0.60%. W52 entries 2/5. No ntfy.
+
+---
+## 2026-12-22 — PREMARKET (Tuesday, Week 52 day 2) — 8 held, 0 open slots, no thesis breaks; SBC rank 68
+
+- Book: 8 satellites (AMPL, APPN, ATRC, CDNA, EXPO, RCEL, SBC, VIA). **Floor met** (92.8% at the 12/21 close), no IWM. W52 entries 2/5. No orders planned for 9:35.
+- Holdings check (8 searches + Yahoo filings index): no thesis breaks. ⚠️ EDGAR gave scripts a 403 ("Undeclared Automated Tool"). It wants a declared contact, which Rocket may not supply, so filings are unconfirmed at the source. **For Ben:** the new-buy incorporation and dilution checks need a working EDGAR route.
+- `rank_screen.py` (12/21 data, 627 eligible): seven holdings rank ≤ 18; **SBC 68** (32 on 12/18, window roll). Weekly rule, so the W52 review decides. No VETOs logged: with 0 slots nothing was skipped (as on 12/15).
+- Fixed the SBC BUY line in trade_log: prior settled close was $6.46 (+1.4%), not $6.39.
+- Macro: VIX 17.62 live (17.00 close) → full size. RTY −0.20%, NQ −1.06%. Consumer confidence 10:00 ET today; GDP Wed 8:30. 9 searches. No trades. No ntfy.
+
+---
 ## 2026-12-21 — MARKET_CLOSE — held all 8; no trades at the close
 
 - Today: MTW → EXPO and OPRT → SBC (rank decay, filled at the open). Realized -$17.78. W52 entries 2/5.

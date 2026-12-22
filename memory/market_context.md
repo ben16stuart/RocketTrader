@@ -24,3 +24,5 @@ These are **Fri 2026-12-18 settled closes** (`market_data.py macro`). The prior 
 **Week 52 calendar:** a short holiday week. **Markets closed Fri 12/25; Thu 12/24 closes at 1pm ET (confirmed 12/21; CME equity futures 1:15pm).** Normal session Thu 12/31.
 
 **Mon 12/21 premarket (`macro`, LIVE, not closes):** VIX 17.71 · RTY +0.24% · ES +0.42% · NQ +0.56% (all rolled to H27 and corrected) · Brent 88.06 (BZH27; 87.80 prior close on the new contract) · gold 3,665. Nothing meaningful changed vs Friday. No held or incoming name reports before Feb 2027. COTY's strategic-review outcome is due by year-end (not held; vetoed). XNCR's XENITH-UC interim ("around year-end") is not held.
+
+**Mon 12/21 settled closes (`macro`, read Tue 12/22 premarket):** VIX **17.00** · 10-yr **5.01%** · SPY 731.48 (+0.56%) · IWM **267.59** (+0.29%). **Tue LIVE:** VIX 17.62 · RTY −0.20% · ES −0.29% · NQ −1.06% · Brent 89.47 (rolled, corrected). VIX is well under 25 → full size. **Calendar:** Conference Board consumer confidence today 10:00 ET; Q3 GDP (third estimate) Wed 12/23 8:30 ET; November PCE is also due this week (day not confirmed).

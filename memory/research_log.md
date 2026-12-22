@@ -32,14 +32,21 @@ After the swaps: HC = RCEL/CDNA/ATRC (full). Tech = VIA/APPN/AMPL (full). Indust
 - **Skipped while walking down (log as VETOs at Monday premarket against Monday's ranks):** XERS 4, XNCR 7 (also the pending XENITH-UC interim), CERT 13, AZTA 22, HAE 23 (HC cap). GDYN 10, RSKD 11 (also Israel, hard veto), BOX 12, BLKB 16, EPAM 18, PCTY 19, ALRM 21, INTA 24, BILL 25 (Tech cap). SLN 9, LILAK 14, LILA 15 (FAIL non-US HQ). **COTY 8: judgment VETO, renewed.** The 12/10 −17% now has a cause: a Goldman downgrade to Sell (high debt, share losses, the coming loss of the Gucci license). Fri close **$3.61**, within 20% of the $3 floor, and the strategic-review outcome is due "by end of calendar 2026" (≤ 10 trading days): an event that could pin or break the price. Ranks 26–31 are Tech/HC-capped or NIQ 27 (Irish, hard veto).
 - **Binary events, held names and picks, W52:** none. Every name reports Feb–Mar 2027. Short holiday week: markets closed Fri 12/25; Thu 12/24 is likely an early 1pm close (confirm at premarket).
 
+### Tue 12/22 premarket — 8/8 held, 0 open slots, so no picks and no VETOs owed (added 2026-12-22)
+- Ranks (`rank_screen.py`, **12/21 data**, 627 eligible): RCEL 1, VIA 2, CDNA 3, APPN 4, AMPL 6, ATRC 13, EXPO 18, **SBC 68** (was 32). SBC's price barely moved ($6.46 → $6.43); its 6-1 return fell from +113% to +82% as the window rolled. Rank decay is weekly, so **no action now**. The W52 review decides.
+- **No thesis breaks** in 8 news searches. Filings came from Yahoo's index: since 12/01 only RCEL 12/14, VIA 12/03 and SBC 12/17 8-Ks (board/officer changes). ⚠️ EDGAR returned 403 to scripts today, and Yahoo's index may omit prospectus forms (424B/S-3), so **"no offering" rests on news + Yahoo, not EDGAR**.
+- **If a stop fires:** HC and Tech drop to 2 only if the stopped name is in that sector. Highest-ranked names outside HC/Tech with no known veto: VNT, SLDE 38, ARHS 47 (vetted 12/19; re-check). VNT and SLDE are unvetted. COTY 10 keeps its judgment VETO until the strategic review resolves.
+
 ### Held satellites — thesis cards (break = specific news, never price)
 - **CDNA** (4 @ $86.10, HC): Q3 rev +39%, 3rd straight guide raise. Patent appeal heard 11/09 (≈$96M): no ruling found yet. Break: guide cut, Medicare/LCD hit, equity raise.
 - **RCEL** (21 @ $16.54, HC, bought 12/07): AVITA Medical. Q3 rev +53%, FY26 guide raised to $92–94M; CMS RECELL physician codes effective 1/1/27. Earnings 2027-02-11. Break: guide cut, equity raise, reimbursement reversal. ⚠️ **Search trap:** "RCEL" queries return Vericel (VCEL). Search "AVITA Medical".
 - **ATRC** (5 @ $63.68, HC, bought 12/07): AtriCure. Q3 rev +15%, profitable, FY26 guide $606–610M. ✅ **Rank driver found (W50):** ATRC jumped +23.9% on Fri 12/04 (53.28 → 65.98) when Edwards Lifesciences paused a rival device launch. The W49 card missed this; the buy came the session after the spike. Piper conference 12/01: open ablation up mid-teens YTD. Earnings 2027-02-16. Break: guide cut, dilution.
 - **AMPL** (20 @ $17.15, Tech): Q3 rev +25%, FY guide +1.9%. Break: guide cut, equity raise.
 - **APPN** (6 @ $56.80, Tech, re-bought 12/14): Q3 net ARR expansion 120%. Earnings 2027-02-18. Break: guide cut, equity raise.
-- **MTW** (15 @ $23.19, Industrials, bought 12/14): **EXIT Mon 12/21: rank 82 at the W51 review** (bought at rank 24; $23.64 on 12/18, +1.9%).
-- **OPRT** (31 @ $11.48, Financial, bought 12/07): **EXIT Mon 12/21: rank 35 at the W51 review** ($10.71 on 12/18, −6.7%). Oportun. Q3 beat, FY26 outlook raised. The 11/30 $372M ABS is loan funding, not equity. Earnings 2027-02-25. Break: guide cut, NCO spike, equity raise.
+- **EXPO** (3 @ $94.78, Industrials, bought 12/21): Exponent. Q3 rev +18.1%, FY26 guide raised. Earnings 2027-02-04. Break: guide cut, loss of a major client line.
+- **SBC** (53 @ $6.55, Industrials per ranker, bought 12/21): SBC Medical. $20M buyback; S-3 shelf, no takedown found. Earnings 2027-03-25. Break: shelf takedown/offering, guide cut, controlling-holder sale.
+- ~~MTW~~ (rank decay 12/21 @ $23.41, +0.9%).
+- ~~OPRT~~ (rank decay 12/21 @ $10.80, −5.9%).
 - ~~IOVA~~ (12/07 @ $7.22, −6.2%; $6.50 by 12/11, so the exit helped) · ~~TXG~~ (12/07 @ $59.78, +7.0%; $59.96, so the exit cost ≈ 5 pts vs IWM) · ~~APPN~~ (12/07 @ $56.21, +8.7%; $55.13 and back at rank 13, re-entry Mon 12/14): rank decay at W49.
 - **VIA** (7 @ $48.44, Tech): Q3 beat 11/09, Q4 platform-rev guide +26–28%. Earnings 2027-02-26. Break: guide cut, dilution, secondary.
 - ~~ELF~~ (rank decay 12/14 @ $117.01, +5.4%; $111.80 by 12/18, so the exit helped) · ~~CBRL~~ (rank decay 12/14 @ $66.63, −0.8%; $64.61 by 12/18, so the exit helped).
