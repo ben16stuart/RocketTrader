@@ -3,6 +3,33 @@
 Running log of recent sessions. Keep the last 3–5 entries here.
 Archive entries older than 7 days to `memory/archive/session_notes_YYYY-MM.md` during weekly_review.
 
+## 2026-12-23 — MARKET_CLOSE — no trades; held all 8
+
+- Satellites 91.3% (floor met), no IWM (target_core <= 0, no rebalance), cash 8.7%. No orders closed today; all 8 25% stops open.
+- Own book -1.49% vs IWM -0.29%. Since 7/20 +1.16% vs IWM -8.72% (+9.88 pts). VIA -13% vs entry is the stop's job.
+- Next: Thu 12/24 closes 1pm ET, Fri closed. SBC rank goes to the W52 review. ntfy sent.
+
+---
+## 2026-12-23 — MIDDAY (12:15 ET) — no trades; 8/8 held, all stops open
+
+- All 8 25% stops verified open (`GET /v2/orders?status=open`); no orders closed today, no slot, no refill. Satellites ~91% (floor met). Own book today -1.52% vs IWM -0.87%; daily loss cap OK.
+- News (8 searches): no offering, ATM, going-concern, failed trial, guide cut or takeover surfaced. CDNA re-check: the only new items are insider/director sales reported 12/21 (~$450k each); not confirmed as the cause of the 12/22 drop, not a thesis break. Filings still unchecked (EDGAR 403).
+- Tooling: sourcing `../.env` in zsh echoed two credential-like values into this session's output. **For Ben:** check lines 11–12 and consider rotating them.
+
+---
+## 2026-12-23 — MARKET_OPEN — no trades; 8/8 held, no stops fired
+
+- No WATCHING picks, 0 open slots. 9:45 ET: all 8 satellite stops open, books balanced, floor met, weekly entries 2/5. Own book today -1.03% vs IWM -0.46% (loss cap OK). CDNA $84.00 (-2.5% vs 86.16): midday re-check still owed. No ntfy.
+
+---
+## 2026-12-23 — PREMARKET (Wednesday, Week 52 day 3) — 8 held, 0 open slots, no thesis break found; PCE/GDP 8:30 ET
+
+- Book: 8 satellites (AMPL, APPN, ATRC, CDNA, EXPO, RCEL, SBC, VIA), 92.2% of the $2,923 slice (snapshot 11:20 UTC). No IWM, cash 7.8%. **Floor met.** Weekly entries 2/5. All 8 stops open. Books balanced.
+- **CDNA −7.2% on 12/22 has no cause I could find**; ordinary volume, no offering/ruling/LCD news seen. EDGAR 403, so an offering is not ruled out from filings. Midday: re-check.
+- Ranker still on 12/21 data (12/22 bar missing). SBC 68 → W52 review. 0 slots, so no picks and no VETOs owed.
+- Macro: VIX 17.17 live, RTY +0.26%. Nov PCE, Q3 GDP, durables and claims at 8:30 ET. Thu closes 1pm ET; Fri closed. 11 searches. No trades. No ntfy.
+
+---
 ## 2026-12-22 — MARKET_CLOSE — no trades; held all 8
 
 - Satellites 92.1% (floor met), no IWM (target_core <= 0, no rebalance), cash 7.9%. No orders closed today; all 8 25% stops open.

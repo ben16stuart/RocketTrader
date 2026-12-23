@@ -2554,3 +2554,9 @@ All: 25% trailing stop placed after fill. No targets; exits on stop, thesis brea
 
 ## 2026-12-22 — market_close: no trades
 - Held all 8 satellites (AMPL, APPN, ATRC, CDNA, EXPO, RCEL, SBC, VIA), 92.1% of slice (floor met), all 25% stops open. No IWM held, no rebalance. Own book -0.61% vs IWM -0.69%. Bull positions not touched.
+
+## 2026-12-23 — midday: no trades
+- All 8 satellites (AMPL, APPN, ATRC, CDNA, EXPO, RCEL, SBC, VIA) hold live 25% trailing stops; none fired, no slot opened, no refill. 8 news searches, no thesis break. Own book today -1.52% vs IWM -0.87%. Bull positions not touched.
+
+## 2026-12-23 — market_close: no trades
+- Held all 8 satellites (AMPL, APPN, ATRC, CDNA, EXPO, RCEL, SBC, VIA), 91.3% of slice (floor met), all 25% stops open. No IWM held, no rebalance. Own book -1.49% vs IWM -0.29%. Bull positions not touched.

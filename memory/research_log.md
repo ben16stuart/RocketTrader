@@ -37,6 +37,12 @@ After the swaps: HC = RCEL/CDNA/ATRC (full). Tech = VIA/APPN/AMPL (full). Indust
 - **No thesis breaks** in 8 news searches. Filings came from Yahoo's index: since 12/01 only RCEL 12/14, VIA 12/03 and SBC 12/17 8-Ks (board/officer changes). ⚠️ EDGAR returned 403 to scripts today, and Yahoo's index may omit prospectus forms (424B/S-3), so **"no offering" rests on news + Yahoo, not EDGAR**.
 - **If a stop fires:** HC and Tech drop to 2 only if the stopped name is in that sector. Highest-ranked names outside HC/Tech with no known veto: VNT, SLDE 38, ARHS 47 (vetted 12/19; re-check). VNT and SLDE are unvetted. COTY 10 keeps its judgment VETO until the strategic review resolves.
 
+### Wed 12/23 premarket — 8/8 held, 0 open slots, so no picks and no VETOs owed (added 2026-12-23)
+- Ranks: `rank_screen.py` is on **12/21 data** (629 eligible; the 12/22 bar was dropped as a feed gap), so this is **not a fresh read**: RCEL 1, VIA 2, CDNA 3, APPN 4, AMPL 6, ATRC 13, EXPO 18, **SBC 68** (→ W52 review; rank decay is weekly).
+- **No thesis break found** in one news search per name (CDNA got three). **CDNA −7.2% on 12/22 (92.89 → 86.16): no cause found.** Volume was ordinary (1.41M vs 1.3–2.5M on most recent days; 12/18 was 8.9M). Seen: insider sales (reported 12/18–12/21) and TD Cowen starting at Buy, $110. No patent-appeal ruling found. Midday: re-check CDNA for an offering or LCD news.
+- ⚠️ EDGAR returned 403 for CDNA (the only name tried). Yahoo's filing index shows nothing new since the 12/17 SBC 8-K, but may omit 424B/S-3, so **"no offering" rests on news + Yahoo, not EDGAR**.
+- **If a stop fires:** use the 12/22 refill note above (SLDE, ARHS, VNT; all need checks before a buy).
+
 ### Held satellites — thesis cards (break = specific news, never price)
 - **CDNA** (4 @ $86.10, HC): Q3 rev +39%, 3rd straight guide raise. Patent appeal heard 11/09 (≈$96M): no ruling found yet. Break: guide cut, Medicare/LCD hit, equity raise.
 - **RCEL** (21 @ $16.54, HC, bought 12/07): AVITA Medical. Q3 rev +53%, FY26 guide raised to $92–94M; CMS RECELL physician codes effective 1/1/27. Earnings 2027-02-11. Break: guide cut, equity raise, reimbursement reversal. ⚠️ **Search trap:** "RCEL" queries return Vericel (VCEL). Search "AVITA Medical".
