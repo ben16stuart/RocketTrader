@@ -4,6 +4,14 @@ Append-only record of all Rocket trades. Never delete entries.
 
 ---
 
+## 2026-12-24 — NO TRADE (market_close, 1pm ET early close) — 8 held overnight, no fills, no rebalance
+
+- Run after the bell. No orders closed today; all 8 25% trailing stops open (GTC). No satellite closed: price alone is the stop's job.
+- Satellites 91.4% (floor met), no IWM (target_core <= 0), cash 8.6%.
+- Own book +0.59% (+$17) vs IWM +0.42% (snapshot/agent_performance). Since 7/20 +1.73% vs IWM -8.35% (+10.08 pts; picks +10.48, t +1.12).
+
+---
+
 ## 2026-10-10 — WEEK 41 SUMMARY (weekly review) — 0 satellites opened, 1 closed (RARE stop), 0/1 win rate
 
 - **Fills this week:** RARE SELL 31 @ $14.42 (10/05, trailing stop) = **−$20.46 / −4.4% / −0.63R** (planned risk $32.72).
@@ -2560,3 +2568,6 @@ All: 25% trailing stop placed after fill. No targets; exits on stop, thesis brea
 
 ## 2026-12-23 — market_close: no trades
 - Held all 8 satellites (AMPL, APPN, ATRC, CDNA, EXPO, RCEL, SBC, VIA), 91.3% of slice (floor met), all 25% stops open. No IWM held, no rebalance. Own book -1.49% vs IWM -0.29%. Bull positions not touched.
+
+## 2026-12-24 — midday: no trades
+- All 8 satellites (AMPL, APPN, ATRC, CDNA, EXPO, RCEL, SBC, VIA) hold live 25% trailing stops; none fired, no slot opened, no refill. 8 news searches, no thesis break found. Own book today +0.61% vs IWM +0.64%. Bull positions not touched.

@@ -3,6 +3,32 @@
 Running log of recent sessions. Keep the last 3–5 entries here.
 Archive entries older than 7 days to `memory/archive/session_notes_YYYY-MM.md` during weekly_review.
 
+## 2026-12-24 — MARKET_CLOSE (ran after the 1pm ET close) — no trades; held all 8
+
+- No fills; all 8 25% stops open. Satellites 91.4% (floor met), no IWM, no rebalance owed, cash 8.6%.
+- Own book +0.59% vs IWM +0.42%; week -0.48% vs +0.41%. ntfy sent.
+- Next: Fri 12/25 closed; W52 weekly review Sat 12/26 (SBC rank/volume eligibility).
+
+---
+## 2026-12-24 — MIDDAY (12:15 ET, 1pm close) — no trades; 8/8 held, all stops open
+
+- All 8 25% stops verified open (`GET /v2/orders?status=open`); nothing closed today, no slot, no refill. Satellites ~91.5% (floor met). Own book today +0.61% vs IWM +0.64%; loss cap OK.
+- News (8 searches): no offering, ATM, going-concern, failed trial, guide cut or takeover surfaced. Search results only, filings not checked. CDNA $83.05 (+0.5% vs 82.67 settled); re-check done, the 12/22 drop remains unexplained. No ntfy.
+
+---
+## 2026-12-24 — MARKET_OPEN — no trades; 8/8 held, no stops fired
+
+- No WATCHING picks, 0 open slots. 9:45 ET: no orders closed since the 12/23 close, all 8 satellite stops open, books balanced, satellites 91.8% (floor met), cash 8.2%, weekly entries 2/5. Own book today +1.16% vs IWM +0.59% (live, intraday). CDNA $83.22 (+0.7% vs 82.67 settled): midday re-check still owed. 1pm ET close. No ntfy.
+
+---
+## 2026-12-24 — PREMARKET (Thursday, Week 52 day 4, 1pm ET close) — 8 held, 0 open slots, no thesis break found; SBC now ineligible on volume
+
+- Book: 8 satellites (AMPL, APPN, ATRC, CDNA, EXPO, RCEL, SBC, VIA), 91.2% of the $2,929 slice (snapshot 11:20 UTC). No IWM, cash 8.8%. **Floor met.** Weekly entries 2/5. All 8 stops open. Books balanced. No orders planned for 9:35.
+- Ranker on fresh 12/23 data: seven holdings rank ≤ 19; **SBC NOT ELIGIBLE (ADV 299k)** → W52 review. CDNA −4.1% on 12/23 after −7.2% on 12/22, no cause found; midday re-check.
+- ⚠️ **Correction to the 12/23 day figures.** The close logged own book −1.49% vs IWM −0.29%. `macro` now shows IWM **+0.45%** on 12/23 (265.58 → 266.77); −0.3% is the move from the 12/21 close (267.59). From the snapshot's settled closes, our 8 names lost ≈ $25 (**≈ −0.9%**), not −$44. Likely cause: the 12/22 bar was missing from the feed, so "TODAY" spanned two sessions (inferred, script not checked). Wednesday was still a bad day, ≈ −1.3 pts vs IWM. The loss cap was never close.
+- Macro: VIX 15.58 live (15.68 close) → full size. RTY +0.25%. **Market closes 1pm ET today; closed Fri 12/25.** A `market_close` run at its usual time lands after the bell: no rebalance is owed (no IWM), but nothing could trade. 9 searches. No trades. No ntfy.
+
+---
 ## 2026-12-23 — MARKET_CLOSE — no trades; held all 8
 
 - Satellites 91.3% (floor met), no IWM (target_core <= 0, no rebalance), cash 8.7%. No orders closed today; all 8 25% stops open.
