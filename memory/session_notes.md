@@ -3,6 +3,31 @@
 Running log of recent sessions. Keep the last 3–5 entries here.
 Archive entries older than 7 days to `memory/archive/session_notes_YYYY-MM.md` during weekly_review.
 
+## 2026-12-25 — MARKET_CLOSE (market closed) — no trades
+
+- No fills, no rebalance owed (no IWM), 8/8 stops open, satellites 91.3% (floor met), cash 8.7%, books balanced. ntfy sent.
+- The ntfy "today" line (+0.00% vs IWM -0.06%, green) is not a real session: `daily_notify.py` has no holiday check. `benchmark-today` also printed +0.49% (not today's).
+- Next: W52 weekly review Sat 12/26 (SBC rank/volume eligibility); market reopens Mon 12/28.
+
+---
+## 2026-12-25 — MIDDAY (market closed) — no trades
+
+- Clock closed, next open Mon 12/28 9:30 ET. All 8 satellite 25% stops open. No slot, no orders. News searches skipped: premarket ran them today and nothing can trade before Monday. No ntfy.
+
+---
+## 2026-12-25 — MARKET_OPEN (market closed) — no orders possible
+
+- Alpaca clock: closed, next open Mon 12/28 9:30 ET. No trades, no stops fired, all 8 satellite stops open, books balanced. 8/8 held. No ntfy.
+
+---
+## 2026-12-25 — PREMARKET (Friday, MARKET CLOSED for Christmas) — 8 held, 0 open slots, no thesis break found
+
+- Alpaca calendar: closed today, next open **Mon 12/28 9:30 ET**. Nothing to place at 9:35; later routines today have nothing to trade.
+- Book: 8 satellites, 91.3% of the $2,936 slice (12/24 closes). No IWM, cash 8.7%. **Floor met.** Weekly entries 2/5. All 8 stops open. Books balanced. Week: own book −0.69% vs IWM +0.41% (snapshot; the 12/24 close note had −0.48%).
+- Ranker on fresh 12/24 data: seven holdings rank ≤ 21; **SBC still ineligible (ADV 299k)** → W52 review Sat 12/26. The replacement pool is thin: nothing unvetoed outside HC/Tech ranks ≤ 25, and VNT turns out to be Tech (capped). See research_log.
+- Macro (12/24 closes): VIX 14.82 → full size. 8 searches. No trades. No ntfy.
+
+---
 ## 2026-12-24 — MARKET_CLOSE (ran after the 1pm ET close) — no trades; held all 8
 
 - No fills; all 8 25% stops open. Satellites 91.4% (floor met), no IWM, no rebalance owed, cash 8.6%.
