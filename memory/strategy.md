@@ -85,7 +85,10 @@ construction.** Every basis point of "Rocket vs IWM" comes from satellites plus 
 | **W47 (11/16–11/20)** | **−5.80%** | **−7.54%** | **+1.74%** | **92.4%** | Risk-off week (VIX 19 → 36). Mon rotation paid: 4 exits −7.1% avg after sale vs 4 buys −2.0%. GTLB stop −$80. ~7.6% cash buffer ≈ +0.6 pts |
 | **W48 (11/23–11/27)** | **+6.60%** | **+6.69%** | **−0.10%** | **86.5%** | Relief rally (VIX 36 → 24). Book = beta. PAYS exit +$27, then +10% after the sale (≈ −7 pts on that name). CDNA/IOVA still red from entry; CBRL +14%, APPN +8.5%. ~10% cash buffer ≈ −0.7 pts in a +6.7% week |
 | **W49 (11/30–12/04)** | **+2.99%** | **+0.73%** | **+2.25%** | **94.3%** | Real excess in a flat tape. CBRL beat-and-raise (FY27 EBITDA +7.7% midpoint), AMPL +14% and ELF +11% from entry. NQ −2.6% Fri and the book held. CAKE exit +2.4 pts vs holding, INTA exit −5.4 pts. Realized −$16 |
-| Since rebase 7/20 | +4.19% | −5.65% | **+9.84%** | | `agent_performance.py` (from fills, as of 12/04). Since 10/06: +7.44% vs −1.97% = +9.41 pts |
+| **W50 (12/07–12/11)** | **−5.40%** | **−4.55%** | **−0.85%** | **92.6%** | Rotation a wash; ATRC bought after its spike |
+| **W51 (12/14–12/18)** | **+3.71%** | **+1.35%** | **+2.36%** | **93.7%** | RCEL, CDNA, ATRC |
+| **W52 (12/21–12/24)** | **−0.69%** | **+0.47%** | **−1.16%** | **91.9%** | Market +0.06, picks −1.22. CDNA −$22, ATRC −$15, SBC −$12 vs RCEL +$18, APPN +$12. The 12/21 swap cost ≈ 0.9 pt |
+| Since rebase 7/20 | +1.52% | −8.29% | **+9.82%** | | `agent_performance.py`, as of 12/24: market −0.38, picks +10.20 (t +1.09). Since 10/16: +9.35 = market −0.15, picks +9.50 (t +1.02) |
 
 Pre-W36 attribution vs SPY (W30–W35) lives in `archive/strategy_history.md`. Stock picking
 was +0.68% cumulative through W35, ≈ −0.24% in W39, ≈ +0.54% in W40 (RARE + AGEN).
@@ -191,6 +194,13 @@ median ADV (46) · issuer filing over any secondary source (57b/65) · 8-K Item 
 - 🧪 **Ledger W51 (no change):** Signal 5d top 8 +1.74% / 9–25 +0.06% / 26+ +0.16% (w=8); top8−26+ +1.57%, **t +0.82**. 10d w=4 (+2.34%, t +0.82). 20d w=2 (+6.44%, t needs ≥ 3 windows). **Bar (≥ 6 windows at 20d, |t| ≥ 2) not met.**
   Judgment: BUY 5d +0.75% (26 names), 10d +1.87%, **20d +3.43% (20)**; VETO 20d **−5.50% (17)**; EXIT 10d −1.52% (16), 20d −3.41% (10). Twins: 5d 59th, 10d 81st, **20d 84th (n=20)**: still inside 5th–95th, so chance.
   Vetoes keep helping (VETO < BUY at ≥ 10 names), so there is nothing to loosen. The W51 rotation helped: the CBRL/ELF exits fell −3.7% avg after sale vs the APPN/MTW buys −0.8%. Edge-of-band churn: **MTW joins the tally as a pending case** (bought at rank 24 on 12/14, rank 82 five sessions later; exits Mon 12/21 at +1.9%). The tally is now 3 (INTA, PAYS, MTW pending), against a bar of ≥ 10. ATRC spike tally: still 1 (ATRC is +6.6% this week, $63.09 vs the $63.68 entry). **No change.**
+- 🧪 **Ledger W52 (no change):** Signal 5d top 8 +1.65% / 9–25 +0.03% / 26+ +0.08% (w=9); top8−26+ +1.57%, **t +0.92**. 10d w=4 (+2.34%, t +0.83). 20d w=2 (+6.44%). **Bar (≥ 6 windows at 20d, |t| ≥ 2) not met.**
+  Judgment: BUY 5d +0.75%, 10d +1.87%, **20d +2.77% (21)**; VETO 20d **−6.28% (16)**; EXIT 10d −1.52% (16), **20d +2.75% (11)**. Twins: 5d 59th, 10d 81st, **20d 82nd (n=21)**: chance.
+  **Medians tell a weaker story:** 20d median BUY −6.4%, VETO −3.9%, EXIT +0.7%. The BUY mean rests on REPL (+99%) and PAYS (+43%), so "vetoes help" holds on the mean only.
+  **EXIT 20d turned positive on one name.** PAYS is +64% vs IWM since its sale; without it the other ten average −3.4%, and the median of all 11 is +0.7%. No case to widen the exit rank.
+  Edge-of-band churn: **INTA has reversed** (+2.7% at 5d, −5.6% at 10d), so it no longer counts against the early exit. PAYS does (+64% at 20d). MTW is pending (+4% in its first 4 sessions after the sale). Bar ≥ 10 names at 20d.
+  UTZ (a VETO) has dropped out of the price feed, which is why VETO 20d shows 16 observations, down from 17. Part of this week's move in that cell is that lost row.
+  🧪 **TESTING (W52): replacements bought at rank > 25.** Tally: SBC (−3.4% in 4 sessions, then ineligible); ANF pending. Bar ≥ 10 names at 20d. Conflict escalated (research_log #9). **No change.**
 - ✅ **Ruled W44: the cap gate is entry-only.** CLAUDE.md's exits are stop / thesis break / rank >25 / below 200d. Selling the #1 name for growing past $10B would sell a winner for winning. (TXG drifted back to $9.1B anyway.)
 
 - 32a: RARE held 9/25, 9/28, 9/29 with the stop <2% away; recovered to +0.9%. First data point positive.

@@ -760,3 +760,7 @@ Also archived at W44 (retired-checklist selection rules, advisory since 10/17; m
 
 # Archived at the W51 review (2026-12-19)
 - **W47 (11/16–11/20):** B. Book **−5.80%** vs IWM −7.54% (**+1.74 pts**). Satellites **92.4%**, 0/5 breaches. The Monday rotation paid (exits −7.1% avg after sale vs buys −2.0%). **A gate written in one routine does not bind the others.** The VIX rule (>25 half, >30 no new longs) lives only in premarket.md. Friday's premarket died (Mac slept), and midday refilled GTLB's slot with APPN at full size with VIX > 30 (close 35.89) and without the EDGAR incorporation check (DE, verified 11/21). Any routine that places a BUY reads the live VIX and applies 25/30 itself, and does the EDGAR check itself, whether or not premarket ran. Lets through: exits and rank-decay sells, which are never VIX-gated.
+
+
+# Archived at the W52 review (2026-12-26)
+- **W48 (11/23–11/27):** B−. Book **+6.60%** vs IWM +6.69% (**−0.10 pts**). Satellites **86.5%**, 0/4 breaches. The W47 lesson held: Monday's INTA buy read the live VIX (26.76) and went half size. **Names bought near the edge of the band churn fast.** INTA went from rank 10 to 77 in 5 sessions on real data (m6-1 1.31 → 0.75 as the window rolled). PAYS left at 29, then ran +10% (IWM +3%). The score gap between ranks 10 and 25 is ~0.02, so a rank-9–25 entry is one window-roll from the exit line. 🧪 TESTING only. EXIT 10d is −8.12% (6), so exits still dodge losses and the rule stays. Lets through: nothing; it is a measurement note, not a gate.

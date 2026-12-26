@@ -1,6 +1,6 @@
 # Portfolio State
 
-**Last Updated**: 2026-12-25 20:58 UTC
+**Last Updated**: 2026-12-26 16:20 UTC
 **Account**: Alpaca Paper Trading — SHARED with Bull (merged 2026-07-20)
 
 ---
@@ -14,11 +14,11 @@
 | Cash Available (shared, pooled) | $912.56 |
 | Total Invested (both agents) | $8,873.69 |
 | Unrealized P&L (shared) | $+0.00 |
-| **Rocket own book TODAY** | **+$0 (+0.00%)** vs IWM -0.06% · daily loss cap $147: OK |
-| **Rocket own book since 7/20** | **+1.52%** vs IWM -8.35% → **+9.87 pts** = market -0.39 · picks +10.26 (t +1.10, beta 1.05) |
-| **Rocket own book since 10/6 (new rules)** | **+4.69%** vs IWM -4.78% → **+9.47 pts** = market -0.73 · picks +10.20 (t +1.13, beta 1.15) |
-| **Rocket own book since 10/16 (rank→judge)** | **+8.48%** vs IWM -0.94% → **+9.42 pts** = market -0.16 · picks +9.58 (t +1.03, beta 1.17) |
-| **Rocket own book this week** | **-0.69%** vs IWM +0.41% → **-1.10 pts** = market +0.05 · picks -1.15 (beta 1.13, last 40d) |
+| **Rocket own book TODAY** | **+$11 (+0.39%)** vs IWM +0.49% · daily loss cap $147: OK |
+| **Rocket own book since 7/20** | **+1.52%** vs IWM -8.29% → **+9.82 pts** = market -0.38 · picks +10.20 (t +1.09, beta 1.05) |
+| **Rocket own book since 10/6 (new rules)** | **+4.69%** vs IWM -4.72% → **+9.41 pts** = market -0.72 · picks +10.13 (t +1.12, beta 1.15) |
+| **Rocket own book since 10/16 (rank→judge)** | **+8.48%** vs IWM -0.88% → **+9.35 pts** = market -0.15 · picks +9.50 (t +1.02, beta 1.17) |
+| **Rocket own book this week** | **-0.69%** vs IWM +0.47% → **-1.16 pts** = market +0.06 · picks -1.22 (beta 1.13, last 40d) |
 | Rocket return since rebase (SHARED account, not own book) | -3.16% |
 | IWM return since rebase | -7.68% |
 | Shared account vs IWM (not Rocket's own — use the bold rows) | +4.52% |

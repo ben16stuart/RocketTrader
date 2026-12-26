@@ -2571,3 +2571,8 @@ All: 25% trailing stop placed after fill. No targets; exits on stop, thesis brea
 
 ## 2026-12-24 — midday: no trades
 - All 8 satellites (AMPL, APPN, ATRC, CDNA, EXPO, RCEL, SBC, VIA) hold live 25% trailing stops; none fired, no slot opened, no refill. 8 news searches, no thesis break found. Own book today +0.61% vs IWM +0.64%. Bull positions not touched.
+
+## 2026-12-26 — weekly_review (W52): no trades
+- Week: 4 trades (all 12/21), 2 closed. All fills match Alpaca `filled_avg_price`: MTW 15 @ $23.41 → +$3.30, +0.9%, +0.04R; OPRT 31 @ $10.80 → −$21.08, −5.9%, −0.24R; EXPO 3 @ $94.78; SBC 53 @ $6.55. Realized −$17.78, win rate 1/2. Book −0.69% vs IWM +0.47% (−1.16 pts; picks −1.22).
+- **Correction:** the 12/23 market_close line (−1.49% vs IWM −0.29%) spanned two sessions because the 12/22 bar was missing. Settled 12/23 figures: book −0.87% vs IWM +0.45%.
+- Rank decay (12/24 data): SBC ineligible (ADV < 300k) → Mon 12/28 REPLACE SBC → ANF (#42, 1 sh). VIX closed 14.82 → full size. See research_log W53.
