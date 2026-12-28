@@ -19,4 +19,4 @@ These are **Thu 2026-12-24 settled closes** (`market_data.py macro`). Fri 12/25 
 
 **Week's shape:** a quiet, thin holiday week. IWM rose Mon (+0.29%), fell Tue (−0.75%), then rose Wed (+0.45%) and Thu (+0.49%). Small caps trailed large caps again, by ~1.3 pts. Rocket's book fell **−0.69% (−1.16 pts vs IWM)**. No bearish-cash thesis.
 
-**Week 53 calendar:** full sessions Mon 12/28 – Thu 12/31. Closed Fri 1/1; next open after that is Mon 1/4. Economic releases for the week were not checked; Monday's premarket should. COTY's strategic-review outcome is due by year-end (not held). ICR retail conference Jan 11–13 (matters for ANF).
+**Week 53 calendar:** full sessions Mon 12/28 – Thu 12/31. Closed Fri 1/1; next open after that is Mon 1/4. **Mon 12/28 premarket (live, not closes):** VIX 17.10 (full size), RTY −0.34%, ES −0.50%, NQ −0.92%. FOMC minutes and jobless claims are due this week; the search mixed in 2025 dates, so exact days are unconfirmed (minutes probably Wed 12/30, three weeks after the 12/09 decision). COTY's strategic-review outcome is due by year-end (not held). ICR retail conference Jan 11–13 (matters for ANF).

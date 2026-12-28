@@ -2576,3 +2576,23 @@ All: 25% trailing stop placed after fill. No targets; exits on stop, thesis brea
 - Week: 4 trades (all 12/21), 2 closed. All fills match Alpaca `filled_avg_price`: MTW 15 @ $23.41 → +$3.30, +0.9%, +0.04R; OPRT 31 @ $10.80 → −$21.08, −5.9%, −0.24R; EXPO 3 @ $94.78; SBC 53 @ $6.55. Realized −$17.78, win rate 1/2. Book −0.69% vs IWM +0.47% (−1.16 pts; picks −1.22).
 - **Correction:** the 12/23 market_close line (−1.49% vs IWM −0.29%) spanned two sessions because the 12/22 bar was missing. Settled 12/23 figures: book −0.87% vs IWM +0.45%.
 - Rank decay (12/24 data): SBC ineligible (ADV < 300k) → Mon 12/28 REPLACE SBC → ANF (#42, 1 sh). VIX closed 14.82 → full size. See research_log W53.
+
+## 2026-12-28 — SBC SELL
+- Shares: 53 @ $5.95 (filled_avg_price; entry $6.55; prior settled close $6.33, -6.0%)
+- P&L: -$31.80 (-9.2%)
+- Reason: ineligible on the ranker (ADV < 300k) at the W52 review. Trailing stop cancelled first.
+
+## 2026-12-28 — ANF BUY
+- Shares: 1 @ $193.58 (filled_avg_price; prior settled close $186.39, +3.9%)
+- Rank at pick: 42 (score 0.935) | Sector: Consumer Cyclical
+- Catalyst / story: Q3 record sales and FY26 guide raise (11/24); no new red flag this morning
+- Stop: 25% trailing (~$145.28). No targets; exits on stop, thesis break, or weekly rank > 25
+- Thesis: 6-1 momentum replacement for SBC with HC and Tech full. Break: holiday/FY guide cut (ICR week ~1/11), equity raise.
+
+## 2026-12-28 — midday: no trades
+- All 8 satellites (AMPL, ANF, APPN, ATRC, CDNA, EXPO, RCEL, VIA) hold live 25% trailing stops (verified via `GET /v2/orders?status=open`); none fired. SBC → ANF already filled at the open, so no slot is open. 8 news searches, no thesis break found (search results only, EDGAR not checked). Own book today -0.34% vs IWM -0.33% (12:15 ET). Bull positions not touched.
+
+## 2026-12-28 — IWM BUY — CORE REBALANCE (market_close)
+- 0.4368 sh @ $267.178 (filled_avg_price, 15:58 ET, order bef74c3f). About $116.70; core, no stop, not counted in weekly entries.
+- Slice $2,934; satellites ~$2,523 (86%, floor met); target core = slice - satellites - 10%. All 8 held overnight, stops live.
+

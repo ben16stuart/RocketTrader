@@ -118,3 +118,24 @@ date,time,sym,decision,rank,reason
 2026-12-21,07:46,OPRT,EXIT,35,rank decay 35 > 25 at W51 review
 2026-12-21,07:46,EXPO,BUY,20,"Q3 rev +18% beat, guide raised; DE, no dilution"
 2026-12-21,07:46,SBC,BUY,32,"Industrials/aesthetic clinic franchisor; DE, no takedown, shelf only"
+2026-12-28,04:24,XNCR,VETO,4,HC sector cap: RCEL/CDNA/ATRC held
+2026-12-28,04:24,XERS,VETO,5,HC sector cap: RCEL/CDNA/ATRC held
+2026-12-28,04:24,GDYN,VETO,6,Tech sector cap: VIA/APPN/AMPL held
+2026-12-28,04:24,COTY,VETO,8,judgment: strategic-review outcome due by end of calendar 2026 per 11/4 release (within days); Goldman Sell PT 2.80; 3.56 near 3.00 floor
+2026-12-28,04:24,KOD,VETO,9,HC sector cap
+2026-12-28,04:24,RSKD,VETO,10,non-US incorporation (Israel) + Tech cap
+2026-12-28,04:24,BOX,VETO,12,Tech sector cap
+2026-12-28,04:24,EPAM,VETO,13,Tech sector cap
+2026-12-28,04:24,ECO,VETO,14,gate FAIL non-US HQ (Greece)
+2026-12-28,04:24,EXLS,VETO,16,Tech sector cap
+2026-12-28,04:24,VNT,VETO,17,Tech sector cap
+2026-12-28,04:25,BLKB,VETO,18,Tech sector cap
+2026-12-28,04:25,PCTY,VETO,19,Tech sector cap
+2026-12-28,04:25,CERT,VETO,20,HC sector cap
+2026-12-28,04:25,CON,VETO,22,HC sector cap
+2026-12-28,04:25,ALRM,VETO,23,Tech sector cap
+2026-12-28,04:25,BGIN,VETO,24,gate FAIL non-US HQ
+2026-12-28,04:25,EMBC,VETO,25,HC sector cap
+2026-12-28,04:25,ADT,VETO,41,pinned takeover: 10.00 cash deal announced 10/29
+2026-12-28,07:46,SBC,EXIT,,ineligible: ADV < 300k (rank 68 on 12/21 data) at W52 review
+2026-12-28,07:46,ANF,BUY,42,"Q3 record sales, FY26 guide raise; replaces SBC, HC/Tech full"

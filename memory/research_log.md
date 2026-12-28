@@ -21,7 +21,7 @@ Book (12/24 close): 8 satellites = 91.3% of a $2,936 slice. No IWM. Cash 8.7% (p
 Ranking (`rank_screen.py --no-save`, **12/24 data**, 628 eligible): RCEL 1, VIA 2, APPN 3, CDNA 7, AMPL 11, ATRC 15, EXPO 21, **SBC NOT ELIGIBLE** (avg volume 298k vs the 300k floor; it ranked 68 on 12/21 data) → 1 replaced.
 After the swap: HC = RCEL/CDNA/ATRC (full). Tech = VIA/APPN/AMPL (full). Industrials = EXPO. Cons Cyc = ANF.
 
-### Mon 12/28 — REPLACE SBC → ANF (rank 42). Status: WATCHING (added 2026-12-26)
+### Mon 12/28 — REPLACE SBC → ANF (rank 42). Status: DONE 12/28 (SBC sold 53 @ $5.95, ANF 1 @ $193.58)
 **🚦 VIX closed 14.82 (12/24) → full size.** Re-read at the open: 25–30 → half (ANF is 1 share, so skip it), > 30 → sell SBC anyway and carry the buy.
 **Order:** cancel SBC's trailing stop (8a153e79…), `sell SBC 53`, log `candidate_ledger.py log SBC EXIT "ineligible: ADV < 300k (rank 68 on 12/21 data) at W52 review"`. Then BUY ANF 1 sh, 25% trailing stop, `log ANF BUY "..." --rank 42`. One trade_log header per name; fills from `filled_avg_price`. The SBC exit stands even if its volume ticks back over 300k.
 **At the close:** satellites will be ≈ 86% and cash ≈ 14%, so the normal sweep should put the excess over the 10% buffer (≈ $110) in **IWM**. That is a fractional core buy, no stop.
@@ -32,6 +32,19 @@ After the swap: HC = RCEL/CDNA/ATRC (full). Tech = VIA/APPN/AMPL (full). Industr
 - **Skipped on the way down (log as VETOs Monday premarket against Monday's ranks):** XNCR 4, XERS 5, KOD 9, CERT 20, CON 22, EMBC 25 (HC cap). GDYN 6, BOX 12, EPAM 13, EXLS 16, VNT 17, BLKB 18, PCTY 19, ALRM 23 (Tech cap). RSKD 10 (Israel). ECO 14, BGIN 24 (FAIL non-US HQ). **COTY 8: judgment VETO, renewed.** Its strategic review is still due by the end of calendar 2026, so the outcome can land this week. Goldman Sell with a $2.80 target; $3.56 close, near the $3 floor. **Once the outcome is out, re-judge it: that reason expires.**
 - Ranks 26–40 are HC/Tech-capped, FAIL on HQ, or NIQ 34 (Irish). **ADT 41: judgment VETO, pinned takeover** (Thrive Holdings, $10.00 cash, announced 10/29; the stock closed $10.00).
 - **Binary events, held names, W53:** none found. Earnings all fall Feb 4 or later. CDNA's patent-appeal ruling has no date.
+
+### ✅ Premarket re-check Mon 12/28 (06:20 ET): SBC → ANF CONFIRMED
+- Ranker still on 12/24 data (627 eligible), same ranks as the review. SBC still ineligible (volume < 300k) → sell 53. One open slot after the sale; weekly entries 0/5.
+- **ANF — Abercrombie & Fitch (rank 42, score 0.935). Status: BOUGHT 12/28, 1 @ $193.58, 25% trail.**
+  - Why it ranks: 6-1 +84%, vol 65%, 57% above 200d.
+  - Story: Q3 record sales and FY guide raise (11/24). No news found since then.
+  - Break: holiday/FY guide cut, or an equity raise.
+  - Entry: market at 9:35 | Stop: 25% trailing | Size: **1 sh** ($186.39 = 6.3%). Skip if it opens > 8% above $186.39 (> $201.30) on no news.
+  - Checks: `eligibility` PASS ($7.8B, 1.25M volume, earnings 3/03). Yahoo index: no S-1/S-3/424B; latest are a 10-Q (12/04), an 8-K/A (11/24) and an S-8 (9/04, not an offering). EDGAR not checked at the source. Last 8 bars: no ±15% day.
+  - ⚠️ No 2027 holiday-update date found. In 2026 it came with ICR week (Jan 12), and that cut hit the stock ~17%. Expect the same window, ~Jan 11 (9 trading days out). Not a listed hard veto; the 1-share size limits it.
+- **COTY 8: VETO stands, now sourced.** Coty's 11/04 release: "completing the strategic review by the end of calendar 2026". No outcome found as of today. Re-judge when it lands.
+- Holdings news (7 searches; SBC skipped, exiting): no thesis break found. APPN +4.3% on 12/22 and EXPO's new 52-week high on 12/24 are price only. CDNA presents at JPM Jan 11.
+- 19 VETOs logged (ranks 4–25 plus ADT 41).
 
 ### Held satellites — thesis cards (break = specific news, never price)
 - **CDNA** (4 @ $86.10, HC): Q3 rev +39%, 3rd straight guide raise. Patent appeal heard 11/09 (≈$96M): no ruling found yet. **−11% on 12/22–12/23: likely the index-inclusion unwind** (S&P SmallCap 600 before the 12/21 open; 8.9M shares on 12/18). Break: guide cut, Medicare/LCD hit, equity raise.

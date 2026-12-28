@@ -3,6 +3,31 @@
 Running log of recent sessions. Keep the last 3–5 entries here.
 Archive entries older than 7 days to `memory/archive/session_notes_YYYY-MM.md` during weekly_review.
 
+## 2026-12-28 — MARKET_CLOSE — CORE REBALANCE: bought 0.4368 IWM @ $267.18; 8 held
+- Satellites 86% (floor met), IWM ~4%, cash ~10%. All 8 25% stops open; no stops fired, no closes. Weekly entries 1/5.
+- Own book about -1.18% vs IWM -0.33%; most of the gap is SBC's exit (about -$20 vs Thursday's close).
+
+---
+## 2026-12-28 — MIDDAY — no trades
+
+- 8/8 satellites held, all 25% stops live, none fired; no open slot. 8 searches, no thesis break. Own book -0.34% vs IWM -0.33% (12:15 ET). Weekly entries 1/5.
+- **market_close:** still owed: sweep cash above the 10% buffer into IWM. No ntfy at midday.
+
+---
+## 2026-12-28 — MARKET_OPEN — SBC → ANF swap filled
+- SELL SBC 53 @ $5.95 (-$31.80, -9.2%). BUY ANF 1 @ $193.58 (+3.9% vs $186.39 close), 25% trail live (~$145.28). VIX 16.88.
+- No IWM funding sale needed. At the close: sweep cash above the 10% buffer into IWM. Weekly entries 1/5.
+
+## 2026-12-28 — PREMARKET (Monday, Week 53 day 1) — 1 swap confirmed for 9:35: SBC → ANF (#42, 1 sh)
+
+- Book: 8 satellites, no IWM. **Floor met** (91.3% at the 12/24 close). Weekly entries 0/5. Books' "TODAY" line is Thursday's print; not recorded.
+- Holdings: no thesis break found (7 searches; SBC skipped, exiting). Search results only, EDGAR not checked.
+- ANF passes `eligibility`; no offering on Yahoo's index. Risk: holiday update around ICR (~Jan 11). COTY veto re-verified against the issuer's 11/04 release (review due by end of calendar 2026).
+- 19 VETOs logged. VIX 17.10 live (14.82 close) → full size. RTY −0.34%.
+- **market_open:** cancel SBC stop 8a153e79…, sell 53, log EXIT; buy 1 ANF, 25% trail, log BUY. **market_close:** excess cash over 10% goes to IWM.
+- No trades. No ntfy.
+
+---
 ## 2026-12-26 — WEEKLY REVIEW (Week 52, Saturday) — Grade C+; satellites 91.9% avg; 1 swap Monday (SBC → ANF)
 
 - Book **−0.69%** vs IWM +0.47% (**−1.16 pts** = market +0.06, **picks −1.22**). Since 10/16 picks +9.50 (t +1.02: not evidence). Floor met 4/4 sessions.

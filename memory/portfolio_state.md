@@ -1,6 +1,6 @@
 # Portfolio State
 
-**Last Updated**: 2026-12-26 16:20 UTC
+**Last Updated**: 2026-12-28 20:59 UTC
 **Account**: Alpaca Paper Trading — SHARED with Bull (merged 2026-07-20)
 
 ---
@@ -9,27 +9,27 @@
 
 | Metric | Value |
 |--------|-------|
-| Shared Account Value (Bull + Rocket) | $9,786.25 |
-| Rocket's Allocated Slice (30%) | $2,935.88 |
-| Cash Available (shared, pooled) | $912.56 |
-| Total Invested (both agents) | $8,873.69 |
+| Shared Account Value (Bull + Rocket) | $9,782.19 |
+| Rocket's Allocated Slice (30%) | $2,934.66 |
+| Cash Available (shared, pooled) | $1,135.30 |
+| Total Invested (both agents) | $8,646.89 |
 | Unrealized P&L (shared) | $+0.00 |
-| **Rocket own book TODAY** | **+$11 (+0.39%)** vs IWM +0.49% · daily loss cap $147: OK |
-| **Rocket own book since 7/20** | **+1.52%** vs IWM -8.29% → **+9.82 pts** = market -0.38 · picks +10.20 (t +1.09, beta 1.05) |
-| **Rocket own book since 10/6 (new rules)** | **+4.69%** vs IWM -4.72% → **+9.41 pts** = market -0.72 · picks +10.13 (t +1.12, beta 1.15) |
-| **Rocket own book since 10/16 (rank→judge)** | **+8.48%** vs IWM -0.88% → **+9.35 pts** = market -0.15 · picks +9.50 (t +1.02, beta 1.17) |
-| **Rocket own book this week** | **-0.69%** vs IWM +0.47% → **-1.16 pts** = market +0.06 · picks -1.22 (beta 1.13, last 40d) |
-| Rocket return since rebase (SHARED account, not own book) | -3.16% |
-| IWM return since rebase | -7.68% |
-| Shared account vs IWM (not Rocket's own — use the bold rows) | +4.52% |
+| **Rocket own book TODAY** | **-$35 (-1.20%)** vs IWM -0.32% · daily loss cap $147: OK |
+| **Rocket own book since 7/20** | **+0.30%** vs IWM -8.59% → **+8.89 pts** = market -0.41 · picks +9.30 (t +1.00, beta 1.05) |
+| **Rocket own book since 10/6 (new rules)** | **+3.43%** vs IWM -5.02% → **+8.45 pts** = market -0.78 · picks +9.23 (t +1.03, beta 1.15) |
+| **Rocket own book since 10/16 (rank→judge)** | **+7.17%** vs IWM -1.19% → **+8.37 pts** = market -0.21 · picks +8.58 (t +0.93, beta 1.17) |
+| **Rocket own book this week** | **-1.20%** vs IWM -0.32% → **-0.88 pts** = market -0.04 · picks -0.84 (beta 1.13, last 40d) |
+| Rocket return since rebase (SHARED account, not own book) | -3.20% |
+| IWM return since rebase | -7.97% |
+| Shared account vs IWM (not Rocket's own — use the bold rows) | +4.77% |
 
 ### Deployment — Satellite Floor
 
 | Sleeve | % of slice | Rule |
 |--------|-----------|------|
-| **Satellites (stock picks)** | 91.3% | must be >= 50.0% |
-| Core (IWM) | 0.0% | absorbs the leftover (no cap since 2026-10-06) |
-| Cash | 8.7% | buffer only (<= 10%) |
+| **Satellites (stock picks)** | 85.9% | must be >= 50.0% |
+| Core (IWM) | 4.0% | absorbs the leftover (no cap since 2026-10-06) |
+| Cash | 10.1% | buffer only (<= 10%) |
 
 ✅ **Satellite floor met.**
 
@@ -46,32 +46,26 @@ is available if Bull has open positions consuming shared cash.
 
 Ownership is reconciled below — do not re-derive it from the trade log.
 
-| Symbol | Shares | Entry Price | Price (⚠️ NOT a settled close) | Prior Settled Close | Unrealized P&L | P&L % |
+| Symbol | Shares | Entry Price | Price (LIVE, session open) | Prior Settled Close | Unrealized P&L | P&L % |
 |--------|--------|-------------|---------------|---------------------|----------------|-------|
-| AMPL | 20 ($383) | $17.15 | $19.17 | $19.17 | $+40.40 | +11.8% |
-| APPN | 6 ($340) | $56.80 | $56.74 | $56.74 | $-0.36 | -0.1% |
-| ATRC | 5 ($301) | $63.68 | $60.19 | $60.19 | $-17.45 | -5.5% |
-| CDNA | 4 ($331) | $86.10 | $82.63 | $82.63 | $-13.88 | -4.0% |
-| CVX | 4 ($839) | $210.70 | $209.73 | $209.73 | $-3.88 | -0.5% |
-| EXPO | 3 ($283) | $94.78 | $94.36 | $94.36 | $-1.26 | -0.4% |
-| ILMN | 4 ($931) | $195.98 | $232.75 | $232.75 | $+147.08 | +18.8% |
-| JNJ | 3 ($773) | $277.80 | $257.76 | $257.76 | $-60.12 | -7.2% |
-| KO | 8 ($753) | $95.22 | $94.07 | $94.07 | $-9.21 | -1.2% |
-| MA | 1 ($685) | $662.52 | $685.49 | $685.49 | $+22.97 | +3.5% |
-| MRK | 5 ($694) | $148.46 | $138.86 | $138.86 | $-47.99 | -6.5% |
-| RCEL | 21 ($411) | $16.54 | $19.57 | $19.57 | $+63.63 | +18.3% |
-| SBC | 53 ($335) | $6.55 | $6.33 | $6.33 | $-11.66 | -3.4% |
-| SPY | 0.38 ($281) | $699.01 | $740.23 | $740.23 | $+15.66 | +5.9% |
-| TGT | 5 ($790) | $152.86 | $157.95 | $157.95 | $+25.45 | +3.3% |
-| V | 1 ($447) | $436.51 | $447.41 | $447.41 | $+10.90 | +2.5% |
-| VIA | 7 ($295) | $48.44 | $42.12 | $42.12 | $-44.24 | -13.0% |
-
-⚠️ **The market is CLOSED. The price column is the last trade, which outside
-regular hours can be a single thin pre/post-market print — it is NOT a settled
-close and must never be recorded as one, quoted as a session move, or used to
-decide whether a trailing stop has fired.** Alpaca trailing stops evaluate on
-regular-hours trades only. Use the **Prior Settled Close** column for anything
-written into memory; re-read live at `market_open`.
+| AMPL | 20 ($378) | $17.15 | $18.93 | $19.17 | $+35.50 | +10.3% |
+| ANF | 1 ($193) | $193.58 | $192.82 | $186.39 | $-0.76 | -0.4% |
+| APPN | 6 ($342) | $56.80 | $57.02 | $56.74 | $+1.32 | +0.4% |
+| ATRC | 5 ($293) | $63.68 | $58.58 | $60.19 | $-25.50 | -8.0% |
+| CDNA | 4 ($325) | $86.10 | $81.31 | $82.63 | $-19.16 | -5.6% |
+| CVX | 4 ($853) | $210.70 | $213.35 | $209.73 | $+10.60 | +1.3% |
+| EXPO | 3 ($283) | $94.78 | $94.33 | $94.36 | $-1.35 | -0.5% |
+| IWM | 0.4368 ($117) | $267.18 | $267.19 | $268.07 | $+0.01 | +0.0% |
+| JNJ | 3 ($777) | $277.80 | $259.15 | $257.76 | $-55.95 | -6.7% |
+| KO | 8 ($759) | $95.22 | $94.90 | $94.07 | $-2.57 | -0.3% |
+| MA | 1 ($682) | $662.52 | $682.12 | $685.49 | $+19.60 | +3.0% |
+| MRK | 5 ($692) | $148.46 | $138.33 | $138.86 | $-50.64 | -6.8% |
+| MRNA | 3 ($705) | $234.58 | $235.03 | $250.86 | $+1.36 | +0.2% |
+| RCEL | 21 ($411) | $16.54 | $19.59 | $19.57 | $+64.05 | +18.4% |
+| SPY | 0.38 ($281) | $699.01 | $738.80 | $740.23 | $+15.12 | +5.7% |
+| TGT | 5 ($812) | $152.86 | $162.38 | $157.95 | $+47.62 | +6.2% |
+| V | 1 ($447) | $436.51 | $446.87 | $447.41 | $+10.36 | +2.4% |
+| VIA | 7 ($296) | $48.44 | $42.31 | $42.12 | $-42.88 | -12.6% |
 
 ---
 
@@ -79,9 +73,9 @@ written into memory; re-read live at `market_open`.
 
 ✅ **Balanced.** Every live position is attributed.
 
-- **Rocket's core** (0): none  — benchmark sleeve; no stop, exempt from position limits
-- **Rocket's satellites** (8): AMPL ($383), APPN ($340), ATRC ($301), CDNA ($331), EXPO ($283), RCEL ($411), SBC ($335), VIA ($295)
-- **Bull's positions** (9): CVX ($839), ILMN ($931), JNJ ($773), KO ($753), MA ($685), MRK ($694), SPY ($281), TGT ($790), V ($447)
+- **Rocket's core** (1): IWM ($117)  — benchmark sleeve; no stop, exempt from position limits
+- **Rocket's satellites** (8): AMPL ($378), ANF ($193), APPN ($342), ATRC ($293), CDNA ($325), EXPO ($283), RCEL ($411), VIA ($296)
+- **Bull's positions** (9): CVX ($853), JNJ ($777), KO ($759), MA ($682), MRK ($692), MRNA ($705), SPY ($281), TGT ($812), V ($447)
 
 
 ---
@@ -90,7 +84,8 @@ written into memory; re-read live at `market_open`.
 
 | Order ID | Symbol | Side | Qty | Type | Status |
 |----------|--------|------|-----|------|--------|
-| 8a153e79… | SBC | sell | 53 | trailing_stop | new |
+| 9e39fb47… | ANF | sell | 1 | trailing_stop | new |
+| 1ab2fcf6… | MRNA | sell | 3 | trailing_stop | new |
 | 8eb2e5f0… | EXPO | sell | 3 | trailing_stop | new |
 | 81af57ee… | APPN | sell | 6 | trailing_stop | new |
 | 4e91a8da… | MA | sell | 1 | trailing_stop | new |
@@ -98,7 +93,6 @@ written into memory; re-read live at `market_open`.
 | 5252342b… | RCEL | sell | 21 | trailing_stop | new |
 | 1149ce66… | V | sell | 1 | trailing_stop | new |
 | cd469620… | VIA | sell | 7 | trailing_stop | new |
-| a2ae8b6b… | ILMN | sell | 4 | trailing_stop | new |
 | 28312c92… | KO | sell | 8 | trailing_stop | new |
 | 9bc10b9b… | AMPL | sell | 20 | trailing_stop | new |
 | bc4c3fd4… | CVX | sell | 4 | trailing_stop | new |
@@ -111,5 +105,5 @@ written into memory; re-read live at `market_open`.
 
 ## Weekly Trade Count
 
-Trades placed this week: 2 / 5 max
-Market open: No
+Trades placed this week: 1 / 5 max
+Market open: Yes
