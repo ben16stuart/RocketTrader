@@ -3,6 +3,30 @@
 Running log of recent sessions. Keep the last 3–5 entries here.
 Archive entries older than 7 days to `memory/archive/session_notes_YYYY-MM.md` during weekly_review.
 
+## 2026-12-29 — MARKET_CLOSE — no trades; 8/8 held
+
+- Satellites 86.2% (floor met), IWM in band, cash 9.9%. No fills; all 25% stops live. Own book +0.99% vs IWM -0.19%. Weekly entries 1/5.
+- Open: verify the date of the RCEL 424B5 seen at midday (possible dilution; unconfirmed). ANF rank goes to the W53 review.
+
+---
+## 2026-12-29 — MIDDAY — no trades; 8/8 held, all 25% stops live, none fired
+
+- 12:15 ET: no orders filled today, no slot open, no refill. Own book today +0.63% vs IWM -0.22%. Weekly entries 1/5. No ntfy.
+- News (9 searches, search results only, EDGAR not checked): no new thesis break found. RCEL search surfaced a 424B5 (up to 500k shs, "perceptive_warra" filename); accession -26-000010 suggests early 2026, **date not verified**. VIA -12.3% is the stop's job.
+
+---
+## 2026-12-29 — MARKET_OPEN — no trades; 8/8 held, no stops fired
+
+- 9:45 ET: all 8 trailing stops open, books balanced, floor met. No open slot and no WATCHING picks, so no orders. Own book today +0.18% vs IWM +0.01%. Weekly entries 1/5. No ntfy.
+
+---
+## 2026-12-29 — PREMARKET (Tuesday, Week 53 day 2) — 8 held, 0 open slots, no thesis break found
+
+- Book: 8 satellites (AMPL, ANF, APPN, ATRC, CDNA, EXPO, RCEL, VIA) = 85.9% of the $2,931 slice, IWM 4.0%, cash 10.1%. **Floor met.** Weekly entries 1/5. All 8 stops open. Books balanced. No orders planned for 9:35.
+- Ranker (12/28 data): seven holdings rank ≤ 20; **ANF 26** (from 42) → W53 review decides. 0 slots, so no picks and no VETOs owed.
+- Macro: VIX 15.92 live (15.43 close) → full size. RTY −0.39%. FOMC minutes Wed 12/30 2pm ET. 11 searches (search results only, EDGAR not checked). No trades. No ntfy.
+
+---
 ## 2026-12-28 — MARKET_CLOSE — CORE REBALANCE: bought 0.4368 IWM @ $267.18; 8 held
 - Satellites 86% (floor met), IWM ~4%, cash ~10%. All 8 25% stops open; no stops fired, no closes. Weekly entries 1/5.
 - Own book about -1.18% vs IWM -0.33%; most of the gap is SBC's exit (about -$20 vs Thursday's close).

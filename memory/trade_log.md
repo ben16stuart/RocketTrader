@@ -2596,3 +2596,8 @@ All: 25% trailing stop placed after fill. No targets; exits on stop, thesis brea
 - 0.4368 sh @ $267.178 (filled_avg_price, 15:58 ET, order bef74c3f). About $116.70; core, no stop, not counted in weekly entries.
 - Slice $2,934; satellites ~$2,523 (86%, floor met); target core = slice - satellites - 10%. All 8 held overnight, stops live.
 
+
+## 2026-12-29 — NO TRADE (market_close) — 8 held overnight, no fills, no rebalance
+- No orders filled today (`/v2/orders?status=closed` empty); all 8 25% trailing stops live. No satellite closed: price alone is the stop's job.
+- Slice $2,959; satellites $2,550 (86.2%, floor met); IWM $116 vs target ~$114 (inside 3% band, no trade); cash 9.9%.
+- Own book +0.99% vs IWM -0.19% (agent_performance). Since 7/20 +1.30% vs IWM -8.76% (+10.06 pts; picks +10.47, t +1.11).

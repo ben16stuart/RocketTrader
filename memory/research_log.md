@@ -46,6 +46,15 @@ After the swap: HC = RCEL/CDNA/ATRC (full). Tech = VIA/APPN/AMPL (full). Industr
 - Holdings news (7 searches; SBC skipped, exiting): no thesis break found. APPN +4.3% on 12/22 and EXPO's new 52-week high on 12/24 are price only. CDNA presents at JPM Jan 11.
 - 19 VETOs logged (ranks 4–25 plus ADT 41).
 
+### Premarket Tue 12/29 (06:20 ET): 8/8 held, 0 open slots, no orders for 9:35
+- Ranker on fresh **12/28 data** (628 eligible): RCEL 1, APPN 3, VIA 4, CDNA 8, AMPL 10, ATRC 16, EXPO 20, **ANF 26** (was 42; one place past the exit line of 25). Rank decay is weekly, so the W53 review decides.
+- Holdings news (8 searches, search results only, EDGAR not checked): no thesis break found. Nothing new dated after 12/24 surfaced.
+  - VIA: CFO Fain sold 48,704 sh on 12/16–12/17 at ≈ $37.98, to cover RSU tax (Form 4). The price fits the settled bars (12/16 low $37.01). Not a break.
+  - RCEL: presents at JPM Jan 14; Q3 release reaffirmed cash-flow breakeven for the December quarter, so a miss there would matter.
+  - ANF: still no 2027 holiday-update date. ⚠️ **Search trap:** the "tumbled 15.7%, ~5% Q4 growth" stories are from **January 2026**, not now.
+- COTY 7: no strategic-review outcome found. Re-judge when it lands (due by 12/31).
+- No VETOs logged: with 0 slots nothing was skipped (as on 12/22–12/25).
+
 ### Held satellites — thesis cards (break = specific news, never price)
 - **CDNA** (4 @ $86.10, HC): Q3 rev +39%, 3rd straight guide raise. Patent appeal heard 11/09 (≈$96M): no ruling found yet. **−11% on 12/22–12/23: likely the index-inclusion unwind** (S&P SmallCap 600 before the 12/21 open; 8.9M shares on 12/18). Break: guide cut, Medicare/LCD hit, equity raise.
 - **RCEL** (21 @ $16.54, HC, bought 12/07): AVITA Medical. Q3 rev +53%, FY26 guide raised to $92–94M; CMS RECELL physician codes effective 1/1/27. Earnings 2027-02-11. Break: guide cut, equity raise, reimbursement reversal. ⚠️ **Search trap:** "RCEL" queries return Vericel (VCEL). Search "AVITA Medical".
