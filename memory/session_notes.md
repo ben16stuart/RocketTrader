@@ -3,6 +3,31 @@
 Running log of recent sessions. Keep the last 3–5 entries here.
 Archive entries older than 7 days to `memory/archive/session_notes_YYYY-MM.md` during weekly_review.
 
+## 2026-12-30 — MARKET_CLOSE — no trades; 8/8 held overnight
+
+- Satellites 86.4% (floor met), IWM 3.9% (in band), cash 9.7%. No fills; all 25% stops live. No closes: price alone is the stop's job.
+- Own book -0.15% vs IWM -1.57% (live, 15:59 ET). Since 7/20 picks +11.73 pts (t +1.24: not evidence). Weekly entries 1/5.
+
+---
+## 2026-12-30 — MIDDAY — no trades; 8/8 held, all 25% stops live, none fired
+
+- 12:15 ET: no orders filled today, no slot open, no refill. Own book today -0.27% vs IWM -1.53%. Weekly entries 1/5. No ntfy.
+- News (8 searches, search results only, EDGAR not checked): no new thesis break found. VIA CFO sale on 12/16-17 was to cover RSU tax; VIA -11.0% is the stop's job.
+
+---
+## 2026-12-30 — MARKET_OPEN — no trades; 8/8 held, no stops fired
+
+- 9:45 ET: all 8 satellite trailing stops open, books balanced, floor met. No open slot and no WATCHING picks, so no orders. Own book today +0.58% vs IWM -0.28%. Weekly entries 1/5. No ntfy.
+
+---
+## 2026-12-30 — PREMARKET (Wednesday, Week 53 day 3) — 8 held, 0 open slots, no thesis break found
+
+- Book: 8 satellites (AMPL, ANF, APPN, ATRC, CDNA, EXPO, RCEL, VIA) = 86.5% of the $2,959 slice, IWM 3.9%, cash 9.6%. **Floor met.** Weekly entries 1/5. All 8 stops open. Books balanced. No orders planned for 9:35.
+- **RCEL 424B5 closed:** an April 2026 supplement for a lender warrant (≤ 650k shares), not new dilution. Source is a search summary of the filing.
+- Ranker (12/29 data): seven holdings rank ≤ 19; **ANF 27** → W53 review. 0 slots, so no picks and no VETOs owed.
+- Macro: VIX 15.71 live (15.55 close) → full size. RTY +0.01%. Chicago PMI 9:45 ET, FOMC minutes 2:00 pm ET. 11 searches. No trades. No ntfy.
+
+---
 ## 2026-12-29 — MARKET_CLOSE — no trades; 8/8 held
 
 - Satellites 86.2% (floor met), IWM in band, cash 9.9%. No fills; all 25% stops live. Own book +0.99% vs IWM -0.19%. Weekly entries 1/5.

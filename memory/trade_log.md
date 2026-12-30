@@ -2601,3 +2601,11 @@ All: 25% trailing stop placed after fill. No targets; exits on stop, thesis brea
 - No orders filled today (`/v2/orders?status=closed` empty); all 8 25% trailing stops live. No satellite closed: price alone is the stop's job.
 - Slice $2,959; satellites $2,550 (86.2%, floor met); IWM $116 vs target ~$114 (inside 3% band, no trade); cash 9.9%.
 - Own book +0.99% vs IWM -0.19% (agent_performance). Since 7/20 +1.30% vs IWM -8.76% (+10.06 pts; picks +10.47, t +1.11).
+
+## 2026-12-30 — midday: no trades
+- All 8 satellites (AMPL, ANF, APPN, ATRC, CDNA, EXPO, RCEL, VIA) hold live 25% trailing stops (verified via open orders); none fired, no slot opened, no refill. 8 news searches, no thesis break found. Own book today -0.27% vs IWM -1.53% (12:15 ET). Bull positions not touched.
+
+## 2026-12-30 — NO TRADE (market_close) — 8 held overnight, no fills, no rebalance
+- No orders filled today; all 8 25% trailing stops live.
+- Satellites 86.4% (floor met); IWM in band; cash 9.7%.
+- Own book -0.15% vs IWM -1.57% (live, 15:59 ET).

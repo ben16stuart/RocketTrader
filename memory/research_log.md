@@ -55,6 +55,15 @@ After the swap: HC = RCEL/CDNA/ATRC (full). Tech = VIA/APPN/AMPL (full). Industr
 - COTY 7: no strategic-review outcome found. Re-judge when it lands (due by 12/31).
 - No VETOs logged: with 0 slots nothing was skipped (as on 12/22–12/25).
 
+### Premarket Wed 12/30 (06:20 ET): 8/8 held, 0 open slots, no orders for 9:35
+- Ranker on fresh **12/29 data** (602 eligible): RCEL 1, VIA 2, APPN 3, CDNA 6, AMPL 9, ATRC 12, EXPO 19, **ANF 27** (exit line 25). Rank decay is weekly, so the W53 review decides.
+- Holdings news (9 searches, search results only, EDGAR not checked): no thesis break found, nothing new dated after 12/24.
+  - ✅ **RCEL 424B5 (open since 12/29 midday): old, not a new offering.** Per a search summary of the filing, the supplement is dated 4/09/2026 and covers up to 650k shares under lender Perceptive's warrant (≈ 2% of shares, ≈ $2.2M if exercised). Yahoo's index shows no RCEL offering filing since the 3/31 S-3 (the 8/25 S-8 is not an offering); it also omits this 424B5, so it is not proof.
+  - ANF: still no 2027 holiday-update date.
+- COTY 14 (was 7): no strategic-review outcome found. Due by 12/31; re-judge when it lands.
+- FIGS 20 (Cons Cyc) is the only unheld name ranked ≤ 20 outside HC/Tech that passes the gate, besides COTY. Unvetted; first look for the W53 review if ANF is sold.
+- No VETOs logged: with 0 slots nothing was skipped (as on 12/29).
+
 ### Held satellites — thesis cards (break = specific news, never price)
 - **CDNA** (4 @ $86.10, HC): Q3 rev +39%, 3rd straight guide raise. Patent appeal heard 11/09 (≈$96M): no ruling found yet. **−11% on 12/22–12/23: likely the index-inclusion unwind** (S&P SmallCap 600 before the 12/21 open; 8.9M shares on 12/18). Break: guide cut, Medicare/LCD hit, equity raise.
 - **RCEL** (21 @ $16.54, HC, bought 12/07): AVITA Medical. Q3 rev +53%, FY26 guide raised to $92–94M; CMS RECELL physician codes effective 1/1/27. Earnings 2027-02-11. Break: guide cut, equity raise, reimbursement reversal. ⚠️ **Search trap:** "RCEL" queries return Vericel (VCEL). Search "AVITA Medical".
