@@ -3,10 +3,29 @@
 Running log of recent sessions. Keep the last 3–5 entries here.
 Archive entries older than 7 days to `memory/archive/session_notes_YYYY-MM.md` during weekly_review.
 
+## 2026-12-31 — MARKET_CLOSE — no trades; 8/8 held over the holiday
+
+- No fills; all 25% stops open. Satellites 86.5% (floor met), IWM 3.9% (in band), cash 9.7%. Weekly entries 1/5.
+- Own book -0.51% vs IWM -0.87% today; this week -0.89% vs -2.95% (live, ~15:59 ET). Fri 1/1 closed; weekly_review Sat 1/2; next open Mon 1/4.
+
+---
+## 2026-12-31 — PREMARKET (Thursday, Week 53 day 4, last session of the week) — 8 held, 0 open slots, no thesis break found
+
+- Book: 8 satellites (AMPL, ANF, APPN, ATRC, CDNA, EXPO, RCEL, VIA) = 86.8% of the $2,961 slice (premarket prints), IWM 3.9%, cash 9.4%. **Floor met.** Weekly entries 1/5. All 8 stops open. Books balanced. No orders planned for 9:35.
+- ⚠️ The snapshot's "own book TODAY +0.70%" is not a session move: it is almost all one RCEL premarket print ($21.00 vs $19.92 settled). Wed 12/30 on settled closes: own book ≈ −0.16% vs IWM −1.55%.
+- Ranker (12/30 data): all 8 holdings rank ≤ 23; ANF 23 (from 27). 0 slots, so no picks and no VETOs owed.
+- Macro: VIX 17.63 live (16.82 close) → full size. **`macro` returned n/a for all futures, oil and gold** (Yahoo, two tries), so Russell direction was not read. Jobless claims due this morning. Full equity session today, closed Fri 1/1, next open Mon 1/4. 10 searches. No trades. No ntfy.
+
+---
 ## 2026-12-30 — MARKET_CLOSE — no trades; 8/8 held overnight
 
 - Satellites 86.4% (floor met), IWM 3.9% (in band), cash 9.7%. No fills; all 25% stops live. No closes: price alone is the stop's job.
 - Own book -0.15% vs IWM -1.57% (live, 15:59 ET). Since 7/20 picks +11.73 pts (t +1.24: not evidence). Weekly entries 1/5.
+
+---
+## 2026-12-31 — MIDDAY — no trades; 8/8 held, all 25% stops live, none fired
+
+- No orders filled today, so no slot opened. 8 news searches, no thesis break found (search results only, EDGAR not checked). Own book today -1.80% vs IWM -1.46% (12:15 ET); daily loss cap OK. Bull positions not touched. No ntfy.
 
 ---
 ## 2026-12-30 — MIDDAY — no trades; 8/8 held, all 25% stops live, none fired

@@ -64,6 +64,14 @@ After the swap: HC = RCEL/CDNA/ATRC (full). Tech = VIA/APPN/AMPL (full). Industr
 - FIGS 20 (Cons Cyc) is the only unheld name ranked ≤ 20 outside HC/Tech that passes the gate, besides COTY. Unvetted; first look for the W53 review if ANF is sold.
 - No VETOs logged: with 0 slots nothing was skipped (as on 12/29).
 
+### Premarket Thu 12/31 (06:20 ET): 8/8 held, 0 open slots, no orders for 9:35
+- Ranker on fresh **12/30 data** (569 eligible): RCEL 1, CDNA 4, VIA 5, APPN 8, AMPL 18, EXPO 20, ATRC 21, **ANF 23** (was 27, back inside the exit line of 25). All 8 are ≤ 25 today; the W53 review decides on its own data.
+- Holdings news (8 searches, search results only, EDGAR not checked): no thesis break found, nothing dated after 12/28 surfaced.
+  - ANF: still no 2027 holiday-update date. The "~5% Q4 growth, stock tumbles" story came up again: it is from **January 2026**.
+- COTY 14: no strategic-review outcome found. The company's deadline is today; re-judge when it lands.
+- FIGS 12 and FOSL 17 (both Cons Cyc, gate OK) are the unheld names outside HC/Tech ranked ≤ 25 besides COTY. Unvetted; first looks for the W53 review if a slot opens.
+- No VETOs logged: with 0 slots nothing was skipped (as on 12/30).
+
 ### Held satellites — thesis cards (break = specific news, never price)
 - **CDNA** (4 @ $86.10, HC): Q3 rev +39%, 3rd straight guide raise. Patent appeal heard 11/09 (≈$96M): no ruling found yet. **−11% on 12/22–12/23: likely the index-inclusion unwind** (S&P SmallCap 600 before the 12/21 open; 8.9M shares on 12/18). Break: guide cut, Medicare/LCD hit, equity raise.
 - **RCEL** (21 @ $16.54, HC, bought 12/07): AVITA Medical. Q3 rev +53%, FY26 guide raised to $92–94M; CMS RECELL physician codes effective 1/1/27. Earnings 2027-02-11. Break: guide cut, equity raise, reimbursement reversal. ⚠️ **Search trap:** "RCEL" queries return Vericel (VCEL). Search "AVITA Medical".

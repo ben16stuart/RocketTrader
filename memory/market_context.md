@@ -23,4 +23,6 @@ These are **Thu 2026-12-24 settled closes** (`market_data.py macro`). Fri 12/25 
 
 **Update, Tue 2026-12-29 settled closes:** VIX 15.55 · 10-yr 5.06% · SPY 736.27 (−0.31%) · IWM 266.58 (−0.24%) · Brent 87.18 · WTI 78.93 · Gold 3,564.20 · Dollar 106.81. Wed 12/30 premarket (live, not closes): VIX 15.71 (full size), RTY +0.01%, ES +0.02%, NQ +0.29%, Brent −2.24%. Today: Chicago PMI 9:45 ET, FOMC minutes 2:00 pm ET (most sources; one says 12/31).
 
+**Update, Wed 2026-12-30 settled closes:** VIX 16.82 · 10-yr 5.06% · SPY 729.61 (−0.90%) · IWM 262.45 (−1.55%) · Dollar 107.00. Futures, oil and gold were unavailable (Yahoo returned no data). Thu 12/31 premarket (live, not closes): VIX 17.63 (full size). Today: jobless claims; full equity session.
+
 **Week 53 calendar:** full sessions Mon 12/28 – Thu 12/31. Closed Fri 1/1; next open after that is Mon 1/4. **Mon 12/28 premarket (live, not closes):** VIX 17.10 (full size), RTY −0.34%, ES −0.50%, NQ −0.92%. **FOMC minutes (12/08–09 meeting): Wed 12/30, 2:00 pm ET** per a search summary of the Fed's calendar (one news site says 12/31). Chicago PMI Wed 12/30; jobless claims reported for Thu 12/31. COTY's strategic-review outcome is due by year-end (not held). ICR retail conference Jan 11–13 (matters for ANF).

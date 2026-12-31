@@ -2609,3 +2609,8 @@ All: 25% trailing stop placed after fill. No targets; exits on stop, thesis brea
 - No orders filled today; all 8 25% trailing stops live.
 - Satellites 86.4% (floor met); IWM in band; cash 9.7%.
 - Own book -0.15% vs IWM -1.57% (live, 15:59 ET).
+
+## 2026-12-31 — NO TRADE (market_close) — 8 held over the holiday, no fills, no rebalance
+- No orders filled today (closed-orders query empty); all 8 25% trailing stops open.
+- Slice $2,931; satellites 86.5% (floor met); IWM 3.9% (inside 3% band); cash 9.7%.
+- Own book -0.51% vs IWM -0.87% (live, ~15:59 ET). Since 7/20 +0.62% vs IWM -11.00% (+11.62 pts; picks +11.98, t +1.27: not evidence).
