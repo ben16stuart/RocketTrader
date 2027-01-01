@@ -72,6 +72,15 @@ After the swap: HC = RCEL/CDNA/ATRC (full). Tech = VIA/APPN/AMPL (full). Industr
 - FIGS 12 and FOSL 17 (both Cons Cyc, gate OK) are the unheld names outside HC/Tech ranked ≤ 25 besides COTY. Unvetted; first looks for the W53 review if a slot opens.
 - No VETOs logged: with 0 slots nothing was skipped (as on 12/30).
 
+### Premarket Fri 1/01/2027 (06:20 ET): MARKET CLOSED (New Year's Day); 8/8 held, 0 open slots, next open Mon 1/4 9:30 ET
+- Ranker on fresh **12/31 data** (547 eligible): RCEL 2, CDNA 4, VIA 5, APPN 8, AMPL 12, ANF 17, EXPO 25 (on the line, not past it), **ATRC 28 (past the exit line of 25; was 21)**. No session before the W53 review, so it sees this same settled data.
+- **For the W53 review (Sat 1/2):** on this data ATRC is a rank-decay sale Monday, which frees one HC slot. Unheld HC names ranked ≤ 25: XNCR 1, XERS 3, KOD 6, SGHT 20, OABI 21, EMBC 22, HAE 24. Outside HC/Tech: FIGS 11, FOSL 15, COTY 16. **None vetted today** (binary events, dilution, incorporation all still to check). Tech stays full.
+- Holdings news (8 searches + 1 follow-up, search results only, filings not opened): no thesis break found.
+  - ATRC: a search summary said FY26 adj. EPS guidance was "lowered to $0.00–0.04". That is an earlier 2026 cut; a later headline has it **raised on 11/03 to $0.40–0.46** from $0.24–0.32. Not a break. New to the card: SentreHEART damages litigation is pending (size not found). JPM Jan 13.
+  - RCEL: new RECELL physician codes reported in effect today; JPM Jan 14. ANF: still no 2027 holiday-update date.
+- COTY 16: no strategic-review outcome found, and the company's own end-2026 deadline has passed. Re-judge at the review; "outcome due by 12/31" no longer works as the veto reason.
+- No VETOs logged: with 0 slots nothing was skipped.
+
 ### Held satellites — thesis cards (break = specific news, never price)
 - **CDNA** (4 @ $86.10, HC): Q3 rev +39%, 3rd straight guide raise. Patent appeal heard 11/09 (≈$96M): no ruling found yet. **−11% on 12/22–12/23: likely the index-inclusion unwind** (S&P SmallCap 600 before the 12/21 open; 8.9M shares on 12/18). Break: guide cut, Medicare/LCD hit, equity raise.
 - **RCEL** (21 @ $16.54, HC, bought 12/07): AVITA Medical. Q3 rev +53%, FY26 guide raised to $92–94M; CMS RECELL physician codes effective 1/1/27. Earnings 2027-02-11. Break: guide cut, equity raise, reimbursement reversal. ⚠️ **Search trap:** "RCEL" queries return Vericel (VCEL). Search "AVITA Medical".

@@ -3,6 +3,26 @@
 Running log of recent sessions. Keep the last 3–5 entries here.
 Archive entries older than 7 days to `memory/archive/session_notes_YYYY-MM.md` during weekly_review.
 
+## 2027-01-01 — MARKET_CLOSE (MARKET CLOSED) — no trades; 8/8 held, all 25% stops live
+
+- Alpaca clock: closed, next open Mon 1/4. No fills today. Satellites 86.4% (floor met), IWM 3.9% (in band), cash 9.7%. Weekly entries 1/5. Books balanced. Daily ntfy sent.
+- For the W53 review (Sat 1/2): ATRC rank 28 (past exit line), EXPO 25 (on it).
+
+---
+## 2027-01-01 — MIDDAY (MARKET CLOSED) — no trades; 8/8 held, all 25% stops live
+
+- Alpaca clock: closed. Open-orders query shows all 8 trailing stops (AMPL, ANF, APPN, ATRC, CDNA, EXPO, RCEL, VIA) with quantities matching positions. No slot open.
+- News searches not repeated: this morning's premarket ran them and nothing can trade until Mon 1/4. No ntfy.
+
+---
+## 2027-01-01 — PREMARKET (Friday, MARKET CLOSED for New Year's Day) — 8 held, 0 open slots, no thesis break found
+
+- Alpaca clock: closed, next open **Mon 1/4 9:30 ET**. Nothing to place at 9:35; later routines today have nothing to trade.
+- Book: 8 satellites = 86.4% of the $2,932 slice, IWM 3.9%, cash 9.7%. **Floor met.** Weekly entries 1/5. All 8 25% stops open. Books balanced. Week: own book -0.91% vs IWM -3.03% (snapshot).
+- Ranker (12/31 data): **ATRC 28, past the exit line** → W53 review Sat 1/2, same data. EXPO 25 is on the line. Replacement names in research_log, unvetted.
+- Macro (12/31 closes): VIX 17.69 → full size; 10-yr 5.20% (+14bp on the day). Futures, oil and gold n/a again (Yahoo, second day). 10 searches. No trades. No ntfy.
+
+---
 ## 2026-12-31 — MARKET_CLOSE — no trades; 8/8 held over the holiday
 
 - No fills; all 25% stops open. Satellites 86.5% (floor met), IWM 3.9% (in band), cash 9.7%. Weekly entries 1/5.
